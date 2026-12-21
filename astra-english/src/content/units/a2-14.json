@@ -1,0 +1,60 @@
+{
+  "id": "a2-14",
+  "title": "I don't feel well",
+  "titleUk": "Я почуваюся зле",
+  "goal": "Say how you feel and understand simple advice.",
+  "grammarFocus": [
+    "should / shouldn't",
+    "parts of the body"
+  ],
+  "vocabulary": [
+    {
+      "word": "headache",
+      "translationUk": "головний біль",
+      "exampleEn": "I have a headache."
+    },
+    {
+      "word": "sore throat",
+      "translationUk": "біль у горлі",
+      "exampleEn": "She has a sore throat."
+    },
+    {
+      "word": "temperature",
+      "translationUk": "температура",
+      "exampleEn": "He has a high temperature."
+    },
+    {
+      "word": "medicine",
+      "translationUk": "ліки",
+      "exampleEn": "Take this medicine twice a day."
+    },
+    {
+      "word": "rest",
+      "translationUk": "відпочинок; відпочивати",
+      "exampleEn": "You should rest at home."
+    },
+    {
+      "word": "hurt",
+      "translationUk": "боліти",
+      "exampleEn": "My leg hurts."
+    },
+    {
+      "word": "doctor",
+      "translationUk": "лікар",
+      "exampleEn": "You should see a doctor."
+    },
+    {
+      "word": "better",
+      "translationUk": "краще",
+      "exampleEn": "I feel better today, thanks."
+    }
+  ],
+  "scenario": "You feel ill at school. Tell the teacher, who plays the school nurse, what hurts, answer her questions, and understand her advice.",
+  "successCriteria": [
+    "Can describe two or three symptoms",
+    "Understands advice with should",
+    "Can give simple advice to a friend"
+  ],
+  "level": "A2",
+  "status": "full"
+}

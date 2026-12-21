@@ -1,0 +1,60 @@
+{
+  "id": "a2-11",
+  "title": "At the hotel",
+  "titleUk": "У готелі",
+  "goal": "Check in at a hotel and ask for things politely.",
+  "grammarFocus": [
+    "polite requests: Can I...? Could you...?",
+    "have got"
+  ],
+  "vocabulary": [
+    {
+      "word": "book",
+      "translationUk": "бронювати",
+      "exampleEn": "I booked a room for two nights."
+    },
+    {
+      "word": "reception",
+      "translationUk": "рецепція",
+      "exampleEn": "Please wait at the reception."
+    },
+    {
+      "word": "key",
+      "translationUk": "ключ",
+      "exampleEn": "Here is your key, room 12."
+    },
+    {
+      "word": "towel",
+      "translationUk": "рушник",
+      "exampleEn": "Could you bring more towels?"
+    },
+    {
+      "word": "quiet",
+      "translationUk": "тихий",
+      "exampleEn": "I'd like a quiet room, please."
+    },
+    {
+      "word": "breakfast included",
+      "translationUk": "сніданок включено",
+      "exampleEn": "Is breakfast included?"
+    },
+    {
+      "word": "luggage",
+      "translationUk": "багаж",
+      "exampleEn": "My luggage is very heavy."
+    },
+    {
+      "word": "problem",
+      "translationUk": "проблема",
+      "exampleEn": "There is a problem with the shower."
+    }
+  ],
+  "scenario": "You arrive at a small hotel. Check in with the receptionist, ask two questions about the hotel, and report one small problem in your room politely.",
+  "successCriteria": [
+    "Can check in and give personal details",
+    "Makes polite requests with Can/Could",
+    "Can describe a simple problem"
+  ],
+  "level": "A2",
+  "status": "full"
+}

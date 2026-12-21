@@ -1,0 +1,61 @@
+{
+  "id": "a2-04",
+  "title": "At the shop",
+  "titleUk": "У магазині",
+  "goal": "Ask about prices and buy everyday things.",
+  "grammarFocus": [
+    "How much is / are...?",
+    "this / these",
+    "numbers and prices"
+  ],
+  "vocabulary": [
+    {
+      "word": "cost",
+      "translationUk": "коштувати",
+      "exampleEn": "How much does it cost?"
+    },
+    {
+      "word": "cheap",
+      "translationUk": "дешевий",
+      "exampleEn": "This T-shirt is cheap."
+    },
+    {
+      "word": "expensive",
+      "translationUk": "дорогий",
+      "exampleEn": "The shoes are too expensive."
+    },
+    {
+      "word": "size",
+      "translationUk": "розмір",
+      "exampleEn": "Do you have this in size M?"
+    },
+    {
+      "word": "try on",
+      "translationUk": "приміряти",
+      "exampleEn": "Can I try on this jacket?"
+    },
+    {
+      "word": "pay",
+      "translationUk": "платити",
+      "exampleEn": "I want to pay by card."
+    },
+    {
+      "word": "change",
+      "translationUk": "решта",
+      "exampleEn": "Here is your change."
+    },
+    {
+      "word": "customer",
+      "translationUk": "покупець",
+      "exampleEn": "The shop is full of customers."
+    }
+  ],
+  "scenario": "You want to buy a present for your friend. Ask the shop assistant, played by the teacher, about prices, sizes and colours, and decide what to buy with a budget of 500 hryvnias.",
+  "successCriteria": [
+    "Can ask about price and size politely",
+    "Understands and says prices correctly",
+    "Can compare two things when choosing"
+  ],
+  "level": "A2",
+  "status": "full"
+}

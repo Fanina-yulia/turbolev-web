@@ -1,0 +1,60 @@
+{
+  "id": "a2-13",
+  "title": "Weather and seasons",
+  "titleUk": "Погода і пори року",
+  "goal": "Talk about the weather and compare seasons.",
+  "grammarFocus": [
+    "comparatives: -er / more",
+    "superlatives: the -est"
+  ],
+  "vocabulary": [
+    {
+      "word": "sunny",
+      "translationUk": "сонячно",
+      "exampleEn": "It is sunny today."
+    },
+    {
+      "word": "rainy",
+      "translationUk": "дощовий",
+      "exampleEn": "Autumn is often rainy."
+    },
+    {
+      "word": "snow",
+      "translationUk": "сніг; сніжити",
+      "exampleEn": "It snows a lot in winter."
+    },
+    {
+      "word": "warm",
+      "translationUk": "теплий",
+      "exampleEn": "Spring is warmer than winter."
+    },
+    {
+      "word": "cold",
+      "translationUk": "холодний",
+      "exampleEn": "January is the coldest month."
+    },
+    {
+      "word": "windy",
+      "translationUk": "вітряно",
+      "exampleEn": "It is too windy for a picnic."
+    },
+    {
+      "word": "forecast",
+      "translationUk": "прогноз погоди",
+      "exampleEn": "The forecast says rain tomorrow."
+    },
+    {
+      "word": "season",
+      "translationUk": "пора року",
+      "exampleEn": "Summer is my favourite season."
+    }
+  ],
+  "scenario": "Compare summer and winter with the teacher: weather, clothes and activities. Decide together which season is better and why.",
+  "successCriteria": [
+    "Forms comparatives and superlatives correctly",
+    "Can describe today's weather",
+    "Gives a simple reason with because"
+  ],
+  "level": "A2",
+  "status": "full"
+}

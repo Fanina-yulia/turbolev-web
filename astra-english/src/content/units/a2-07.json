@@ -1,0 +1,60 @@
+{
+  "id": "a2-07",
+  "title": "Free time",
+  "titleUk": "Вільний час",
+  "goal": "Talk about hobbies and say what you like doing.",
+  "grammarFocus": [
+    "like / love / hate + -ing",
+    "can for ability"
+  ],
+  "vocabulary": [
+    {
+      "word": "hobby",
+      "translationUk": "хобі",
+      "exampleEn": "My hobby is drawing."
+    },
+    {
+      "word": "draw",
+      "translationUk": "малювати",
+      "exampleEn": "I draw every evening."
+    },
+    {
+      "word": "dance",
+      "translationUk": "танцювати",
+      "exampleEn": "She dances very well."
+    },
+    {
+      "word": "watch",
+      "translationUk": "дивитися",
+      "exampleEn": "We watch films on Fridays."
+    },
+    {
+      "word": "play",
+      "translationUk": "грати",
+      "exampleEn": "I play volleyball at school."
+    },
+    {
+      "word": "boring",
+      "translationUk": "нудний",
+      "exampleEn": "This game is boring."
+    },
+    {
+      "word": "interesting",
+      "translationUk": "цікавий",
+      "exampleEn": "The book is very interesting."
+    },
+    {
+      "word": "spend time",
+      "translationUk": "проводити час",
+      "exampleEn": "I spend time with my friends."
+    }
+  ],
+  "scenario": "The teacher invites you to join a school club. Talk about what you like and hate doing, what you can do well, and choose a club together.",
+  "successCriteria": [
+    "Uses like/love/hate + -ing correctly",
+    "Can say what she can and cannot do",
+    "Can ask a partner about their hobbies"
+  ],
+  "level": "A2",
+  "status": "full"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a2-08",
+  "title": "Yesterday",
+  "titleUk": "Вчора",
+  "goal": "Say what you did yesterday using regular verbs.",
+  "grammarFocus": [
+    "Past Simple: regular verbs",
+    "time words: yesterday, last week, ago"
+  ],
+  "vocabulary": [
+    {
+      "word": "visit",
+      "translationUk": "відвідувати",
+      "exampleEn": "I visited my grandmother yesterday."
+    },
+    {
+      "word": "help",
+      "translationUk": "допомагати",
+      "exampleEn": "I helped my mum at home."
+    },
+    {
+      "word": "clean",
+      "translationUk": "прибирати",
+      "exampleEn": "We cleaned the flat on Saturday."
+    },
+    {
+      "word": "cook",
+      "translationUk": "готувати",
+      "exampleEn": "My dad cooked dinner last night."
+    },
+    {
+      "word": "walk",
+      "translationUk": "гуляти, йти пішки",
+      "exampleEn": "We walked in the park."
+    },
+    {
+      "word": "listen",
+      "translationUk": "слухати",
+      "exampleEn": "I listened to music all evening."
+    },
+    {
+      "word": "tired",
+      "translationUk": "втомлений",
+      "exampleEn": "I was tired after the lesson."
+    },
+    {
+      "word": "stay",
+      "translationUk": "залишатися",
+      "exampleEn": "I stayed at home on Sunday."
+    }
+  ],
+  "scenario": "Tell the teacher about your day yesterday from morning to night. She will ask extra questions about details.",
+  "successCriteria": [
+    "Forms regular past forms with -ed correctly",
+    "Uses was/were correctly",
+    "Can ask a question in the past: Did you...?"
+  ],
+  "level": "A2",
+  "status": "full"
+}

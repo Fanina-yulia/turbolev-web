@@ -1,0 +1,60 @@
+{
+  "id": "a2-10",
+  "title": "Holiday plans",
+  "titleUk": "Плани на канікули",
+  "goal": "Talk about future plans with going to.",
+  "grammarFocus": [
+    "be going to",
+    "future time words: tomorrow, next week"
+  ],
+  "vocabulary": [
+    {
+      "word": "trip",
+      "translationUk": "поїздка",
+      "exampleEn": "We are planning a trip to the sea."
+    },
+    {
+      "word": "pack",
+      "translationUk": "пакувати",
+      "exampleEn": "I need to pack my bag."
+    },
+    {
+      "word": "ticket",
+      "translationUk": "квиток",
+      "exampleEn": "The train tickets are cheap."
+    },
+    {
+      "word": "beach",
+      "translationUk": "пляж",
+      "exampleEn": "We are going to swim at the beach."
+    },
+    {
+      "word": "mountain",
+      "translationUk": "гора",
+      "exampleEn": "I want to see the mountains."
+    },
+    {
+      "word": "relax",
+      "translationUk": "відпочивати",
+      "exampleEn": "I am going to relax all week."
+    },
+    {
+      "word": "plan",
+      "translationUk": "план; планувати",
+      "exampleEn": "What are your plans for summer?"
+    },
+    {
+      "word": "abroad",
+      "translationUk": "за кордоном",
+      "exampleEn": "She wants to study abroad."
+    }
+  ],
+  "scenario": "Plan your perfect holiday with the teacher: where you are going to go, what you are going to do there, and what you need to take.",
+  "successCriteria": [
+    "Uses be going to correctly in all persons",
+    "Can name at least five holiday activities",
+    "Can ask about another person's plans"
+  ],
+  "level": "A2",
+  "status": "full"
+}

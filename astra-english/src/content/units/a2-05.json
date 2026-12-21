@@ -1,0 +1,60 @@
+{
+  "id": "a2-05",
+  "title": "My home",
+  "titleUk": "Мій дім",
+  "goal": "Describe your home and say where things are.",
+  "grammarFocus": [
+    "there is / there are",
+    "prepositions of place: in, on, under, next to"
+  ],
+  "vocabulary": [
+    {
+      "word": "flat",
+      "translationUk": "квартира",
+      "exampleEn": "We live in a small flat."
+    },
+    {
+      "word": "kitchen",
+      "translationUk": "кухня",
+      "exampleEn": "My mum is in the kitchen."
+    },
+    {
+      "word": "bedroom",
+      "translationUk": "спальня",
+      "exampleEn": "My bedroom is not very big."
+    },
+    {
+      "word": "furniture",
+      "translationUk": "меблі",
+      "exampleEn": "We need new furniture."
+    },
+    {
+      "word": "comfortable",
+      "translationUk": "зручний",
+      "exampleEn": "This sofa is very comfortable."
+    },
+    {
+      "word": "floor",
+      "translationUk": "підлога; поверх",
+      "exampleEn": "My books are on the floor."
+    },
+    {
+      "word": "window",
+      "translationUk": "вікно",
+      "exampleEn": "The window is open."
+    },
+    {
+      "word": "share",
+      "translationUk": "ділити, користуватися разом",
+      "exampleEn": "I share a room with my sister."
+    }
+  ],
+  "scenario": "Describe your dream room to the teacher: what is in it and where everything stands. Then answer questions about your real home.",
+  "successCriteria": [
+    "Uses there is / there are correctly",
+    "Can place at least five objects with prepositions",
+    "Can name the main rooms of a home"
+  ],
+  "level": "A2",
+  "status": "full"
+}

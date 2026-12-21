@@ -1,0 +1,61 @@
+{
+  "id": "a2-06",
+  "title": "My family and friends",
+  "titleUk": "Моя сім'я і друзі",
+  "goal": "Talk about your family and describe people.",
+  "grammarFocus": [
+    "possessive 's",
+    "possessive adjectives: my, her, his",
+    "have got"
+  ],
+  "vocabulary": [
+    {
+      "word": "parents",
+      "translationUk": "батьки",
+      "exampleEn": "My parents work a lot."
+    },
+    {
+      "word": "younger",
+      "translationUk": "молодший",
+      "exampleEn": "My younger brother is six."
+    },
+    {
+      "word": "look like",
+      "translationUk": "бути схожим",
+      "exampleEn": "I look like my mother."
+    },
+    {
+      "word": "kind",
+      "translationUk": "добрий",
+      "exampleEn": "My grandmother is very kind."
+    },
+    {
+      "word": "funny",
+      "translationUk": "смішний, веселий",
+      "exampleEn": "My best friend is really funny."
+    },
+    {
+      "word": "together",
+      "translationUk": "разом",
+      "exampleEn": "We spend weekends together."
+    },
+    {
+      "word": "tall",
+      "translationUk": "високий",
+      "exampleEn": "My father is tall."
+    },
+    {
+      "word": "hair",
+      "translationUk": "волосся",
+      "exampleEn": "She has long dark hair."
+    }
+  ],
+  "scenario": "Show an imaginary family photo to the teacher and tell her who is who: names, ages, jobs and what each person is like.",
+  "successCriteria": [
+    "Uses possessive 's correctly",
+    "Can describe a person's look and character with four adjectives",
+    "Can answer questions about family members"
+  ],
+  "level": "A2",
+  "status": "full"
+}

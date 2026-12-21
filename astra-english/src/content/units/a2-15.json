@@ -1,0 +1,60 @@
+{
+  "id": "a2-15",
+  "title": "Jobs and work",
+  "titleUk": "Професії і робота",
+  "goal": "Talk about jobs and what people are doing now.",
+  "grammarFocus": [
+    "Present Continuous",
+    "Present Simple vs Continuous"
+  ],
+  "vocabulary": [
+    {
+      "word": "job",
+      "translationUk": "робота, професія",
+      "exampleEn": "My mum has an interesting job."
+    },
+    {
+      "word": "teacher",
+      "translationUk": "вчитель",
+      "exampleEn": "My aunt is a teacher."
+    },
+    {
+      "word": "engineer",
+      "translationUk": "інженер",
+      "exampleEn": "He works as an engineer."
+    },
+    {
+      "word": "earn",
+      "translationUk": "заробляти",
+      "exampleEn": "Doctors earn good money."
+    },
+    {
+      "word": "office",
+      "translationUk": "офіс",
+      "exampleEn": "She is working in the office now."
+    },
+    {
+      "word": "difficult",
+      "translationUk": "складний",
+      "exampleEn": "His job is difficult but interesting."
+    },
+    {
+      "word": "dream job",
+      "translationUk": "робота мрії",
+      "exampleEn": "My dream job is a designer."
+    },
+    {
+      "word": "right now",
+      "translationUk": "просто зараз",
+      "exampleEn": "Right now I am studying English."
+    }
+  ],
+  "scenario": "Talk about jobs in your family and your own dream job. Then describe an imaginary picture: say what five people in it are doing right now.",
+  "successCriteria": [
+    "Forms Present Continuous correctly",
+    "Can contrast usually vs now",
+    "Can explain why a job is interesting"
+  ],
+  "level": "A2",
+  "status": "full"
+}

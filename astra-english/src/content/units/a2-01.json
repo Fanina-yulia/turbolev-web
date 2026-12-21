@@ -1,0 +1,60 @@
+{
+  "id": "a2-01",
+  "title": "Nice to meet you",
+  "titleUk": "Приємно познайомитися",
+  "goal": "Introduce yourself and ask simple questions about another person.",
+  "grammarFocus": [
+    "to be (am/is/are)",
+    "question words: what, where, who"
+  ],
+  "vocabulary": [
+    {
+      "word": "meet",
+      "translationUk": "зустрічати, знайомитися",
+      "exampleEn": "Nice to meet you, Anna."
+    },
+    {
+      "word": "name",
+      "translationUk": "ім'я",
+      "exampleEn": "My name is Sofia."
+    },
+    {
+      "word": "from",
+      "translationUk": "з, із (про походження)",
+      "exampleEn": "I am from Ukraine."
+    },
+    {
+      "word": "live",
+      "translationUk": "жити",
+      "exampleEn": "I live in Kyiv."
+    },
+    {
+      "word": "student",
+      "translationUk": "учениця, студентка",
+      "exampleEn": "I am a student."
+    },
+    {
+      "word": "friend",
+      "translationUk": "друг, подруга",
+      "exampleEn": "This is my friend Olha."
+    },
+    {
+      "word": "speak",
+      "translationUk": "розмовляти",
+      "exampleEn": "I speak Ukrainian and a little English."
+    },
+    {
+      "word": "nice",
+      "translationUk": "приємний, милий",
+      "exampleEn": "She is a very nice person."
+    }
+  ],
+  "scenario": "You meet a new classmate at an international online club. Introduce yourself, say where you are from, and ask the teacher three questions about her life.",
+  "successCriteria": [
+    "Can introduce herself with name, age and city",
+    "Can ask at least three questions with correct word order",
+    "Uses am/is/are correctly in short answers"
+  ],
+  "level": "A2",
+  "status": "full"
+}

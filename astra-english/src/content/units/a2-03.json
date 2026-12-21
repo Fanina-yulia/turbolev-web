@@ -1,0 +1,61 @@
+{
+  "id": "a2-03",
+  "title": "Food I like",
+  "titleUk": "Їжа, яку я люблю",
+  "goal": "Talk about food you like and order something simple.",
+  "grammarFocus": [
+    "countable and uncountable nouns",
+    "some / any",
+    "I'd like..."
+  ],
+  "vocabulary": [
+    {
+      "word": "hungry",
+      "translationUk": "голодний",
+      "exampleEn": "I am hungry after school."
+    },
+    {
+      "word": "delicious",
+      "translationUk": "смачний",
+      "exampleEn": "This soup is delicious."
+    },
+    {
+      "word": "vegetables",
+      "translationUk": "овочі",
+      "exampleEn": "I eat vegetables every day."
+    },
+    {
+      "word": "chicken",
+      "translationUk": "курка",
+      "exampleEn": "My favourite dish is chicken with rice."
+    },
+    {
+      "word": "juice",
+      "translationUk": "сік",
+      "exampleEn": "Can I have some orange juice?"
+    },
+    {
+      "word": "order",
+      "translationUk": "замовляти",
+      "exampleEn": "Let's order a pizza."
+    },
+    {
+      "word": "menu",
+      "translationUk": "меню",
+      "exampleEn": "The menu is on the table."
+    },
+    {
+      "word": "sweet",
+      "translationUk": "солодкий",
+      "exampleEn": "I love sweet things like cakes."
+    }
+  ],
+  "scenario": "You are in a small cafe with a friend. Look at the menu, say what you like and do not like, and order food and a drink from the teacher, who plays the waiter.",
+  "successCriteria": [
+    "Can order food politely with I'd like",
+    "Uses some/any correctly in questions and negatives",
+    "Can name at least ten food words"
+  ],
+  "level": "A2",
+  "status": "full"
+}

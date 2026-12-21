@@ -1,0 +1,61 @@
+{
+  "id": "a2-02",
+  "title": "My day",
+  "titleUk": "Мій день",
+  "goal": "Talk about your daily routine and times of the day.",
+  "grammarFocus": [
+    "Present Simple",
+    "telling the time",
+    "adverbs of frequency: always, usually, sometimes"
+  ],
+  "vocabulary": [
+    {
+      "word": "wake up",
+      "translationUk": "прокидатися",
+      "exampleEn": "I wake up at seven o'clock."
+    },
+    {
+      "word": "breakfast",
+      "translationUk": "сніданок",
+      "exampleEn": "I have breakfast with my family."
+    },
+    {
+      "word": "school",
+      "translationUk": "школа",
+      "exampleEn": "I go to school by bus."
+    },
+    {
+      "word": "homework",
+      "translationUk": "домашнє завдання",
+      "exampleEn": "I do my homework in the evening."
+    },
+    {
+      "word": "usually",
+      "translationUk": "зазвичай",
+      "exampleEn": "I usually get up early."
+    },
+    {
+      "word": "never",
+      "translationUk": "ніколи",
+      "exampleEn": "I never drink coffee at night."
+    },
+    {
+      "word": "busy",
+      "translationUk": "зайнятий",
+      "exampleEn": "Mondays are always busy."
+    },
+    {
+      "word": "go to bed",
+      "translationUk": "лягати спати",
+      "exampleEn": "I go to bed at ten."
+    }
+  ],
+  "scenario": "Tell the teacher about a normal school day from morning to evening. She will ask what you do at different times and how often.",
+  "successCriteria": [
+    "Can describe a full day with at least six actions",
+    "Uses third-person -s correctly when talking about others",
+    "Can say times of day correctly"
+  ],
+  "level": "A2",
+  "status": "full"
+}

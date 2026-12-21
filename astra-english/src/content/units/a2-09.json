@@ -1,0 +1,59 @@
+{
+  "id": "a2-09",
+  "title": "A little story",
+  "titleUk": "Маленька історія",
+  "goal": "Tell a short story in the past with common irregular verbs.",
+  "grammarFocus": [
+    "Past Simple: irregular verbs (go, see, eat, buy, have, make)"
+  ],
+  "vocabulary": [
+    {
+      "word": "went",
+      "translationUk": "пішов (past від go)",
+      "exampleEn": "Yesterday I went to the shop."
+    },
+    {
+      "word": "saw",
+      "translationUk": "побачив (past від see)",
+      "exampleEn": "I saw my friend there."
+    },
+    {
+      "word": "bought",
+      "translationUk": "купив (past від buy)",
+      "exampleEn": "I bought some bread."
+    },
+    {
+      "word": "ate",
+      "translationUk": "з'їв (past від eat)",
+      "exampleEn": "We ate pizza together."
+    },
+    {
+      "word": "made",
+      "translationUk": "зробив (past від make)",
+      "exampleEn": "I made a big mistake."
+    },
+    {
+      "word": "took",
+      "translationUk": "взяв (past від take)",
+      "exampleEn": "I took the bus home."
+    },
+    {
+      "word": "suddenly",
+      "translationUk": "раптом",
+      "exampleEn": "Suddenly it started to rain."
+    },
+    {
+      "word": "happen",
+      "translationUk": "траплятися",
+      "exampleEn": "What happened next?"
+    }
+  ],
+  "scenario": "Tell the teacher a short true or invented story about a funny day. Use at least five irregular verbs. The teacher will ask what happened next.",
+  "successCriteria": [
+    "Uses at least five irregular past forms correctly",
+    "Story has a beginning, middle and end",
+    "Self-corrects go/went type mistakes after a hint"
+  ],
+  "level": "A2",
+  "status": "full"
+}

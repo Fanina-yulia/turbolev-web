@@ -1,0 +1,60 @@
+{
+  "id": "a2-12",
+  "title": "Around town",
+  "titleUk": "Містом",
+  "goal": "Ask for and give simple directions.",
+  "grammarFocus": [
+    "imperatives: turn, go, take",
+    "prepositions of movement"
+  ],
+  "vocabulary": [
+    {
+      "word": "straight",
+      "translationUk": "прямо",
+      "exampleEn": "Go straight for two minutes."
+    },
+    {
+      "word": "turn left",
+      "translationUk": "поверніть ліворуч",
+      "exampleEn": "Turn left at the bank."
+    },
+    {
+      "word": "corner",
+      "translationUk": "ріг (вулиці)",
+      "exampleEn": "The cafe is on the corner."
+    },
+    {
+      "word": "near",
+      "translationUk": "біля",
+      "exampleEn": "The museum is near the park."
+    },
+    {
+      "word": "far",
+      "translationUk": "далеко",
+      "exampleEn": "Is it far from here?"
+    },
+    {
+      "word": "bridge",
+      "translationUk": "міст",
+      "exampleEn": "Cross the bridge and turn right."
+    },
+    {
+      "word": "get to",
+      "translationUk": "дістатися",
+      "exampleEn": "How do I get to the station?"
+    },
+    {
+      "word": "lost",
+      "translationUk": "загублений",
+      "exampleEn": "Excuse me, I am lost."
+    }
+  ],
+  "scenario": "You are a tourist in a new city and you are lost. Ask the teacher for directions to three places: the station, a pharmacy and a good cafe.",
+  "successCriteria": [
+    "Can ask for directions politely",
+    "Understands and repeats a three-step route",
+    "Can give simple directions herself"
+  ],
+  "level": "A2",
+  "status": "full"
+}
