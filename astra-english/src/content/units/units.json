@@ -9673,5 +9673,1132 @@
       "minWords": 55,
       "exampleAnswerEn": "This week I only have a little free time because of school, but I'm trying to use it well. I have enough energy for a short lesson every evening, though sometimes I try to learn too many words at once. Both my listening and my speaking have improved, even though neither of them is perfect yet. A few extra minutes of review each day really make a difference."
     }
+  },
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "title": "Never have I felt so confident — emphatic inversion",
+    "titleUk": "Емфатична інверсія з негативними прислівниками",
+    "goal": "Use inversion after negative/limiting adverbials for emphasis in spoken and written English: Never, Rarely, Not only...but also, No sooner...than, Little did I know, Only after/when/by.",
+    "grammarFocus": [
+      "Never/Rarely/Seldom + inverted auxiliary + subject for emphasis",
+      "Not only + inversion ...but (also)",
+      "No sooner + inversion ... than / Hardly ... when",
+      "Little did I know / Little did she realise",
+      "Only after/Only when/Only by + inversion in the main clause"
+    ],
+    "vocabulary": [
+      {
+        "word": "astonished",
+        "translationUk": "вражений, здивований",
+        "exampleEn": "I was astonished by how much I'd improved."
+      },
+      {
+        "word": "realise",
+        "translationUk": "усвідомлювати",
+        "exampleEn": "She didn't realise how far she'd come."
+      },
+      {
+        "word": "confidence",
+        "translationUk": "впевненість",
+        "exampleEn": "Her confidence grew with every lesson."
+      },
+      {
+        "word": "breakthrough",
+        "translationUk": "прорив",
+        "exampleEn": "This month felt like a real breakthrough."
+      },
+      {
+        "word": "hesitate",
+        "translationUk": "вагатися",
+        "exampleEn": "He no longer hesitates before speaking English."
+      },
+      {
+        "word": "fluent",
+        "translationUk": "вільний (про мовлення)",
+        "exampleEn": "She sounds more fluent every week."
+      },
+      {
+        "word": "reluctant",
+        "translationUk": "неохочий",
+        "exampleEn": "I was reluctant to speak at first."
+      },
+      {
+        "word": "milestone",
+        "translationUk": "важлива віха",
+        "exampleEn": "Passing B2 was a huge milestone."
+      },
+      {
+        "word": "overwhelmed",
+        "translationUk": "приголомшений",
+        "exampleEn": "At first the grammar overwhelmed her."
+      },
+      {
+        "word": "persistence",
+        "translationUk": "наполегливість",
+        "exampleEn": "Her persistence finally paid off."
+      }
+    ],
+    "scenario": "Ти розповідаєш Еммі історію свого прогресу у вивченні англійської, використовуючи емфатичну інверсію (Never have I..., Not only... but also..., No sooner... than..., Little did I know...), щоб підкреслити важливі моменти.",
+    "successCriteria": [
+      "Правильно інвертує допоміжне дієслово і підмет після Never/Rarely/Seldom на початку речення",
+      "Будує конструкцію Not only + інверсія ... but (also)",
+      "Використовує No sooner... than / Hardly... when з правильним інвертованим порядком і часом (Past Perfect)",
+      "Вживає Little did I know/realise на початку розповіді",
+      "Розрізняє, що інвертується саме головне речення після Only after/Only when/Only by, а не підрядне"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Ніколи я не почувалась настільки впевнено на уроці.",
+        "en": "Never have I felt so confident in a lesson.",
+        "acceptableVariants": [
+          "Never have I felt so confident in a lesson."
+        ],
+        "hintUk": "Never на початку речення → інверсія: допоміжне дієслово + підмет + дієслово.",
+        "commonMistakeUk": "Never I have felt so confident — після Never допоміжне дієслово йде перед підметом (have I), а не навпаки."
+      },
+      {
+        "uk": "Рідко вона пропускає урок без поважної причини.",
+        "en": "Rarely does she miss a lesson without a good reason.",
+        "acceptableVariants": [
+          "Rarely does she miss a lesson without a good reason."
+        ],
+        "hintUk": "Rarely + does/do + підмет + базова форма дієслова (інверсія у Present Simple через допоміжне does/do).",
+        "commonMistakeUk": "Rarely she misses a lesson — у Present Simple для інверсії потрібне допоміжне does/do, а не пряме дієслово misses."
+      },
+      {
+        "uk": "Не тільки вона здала іспит, але й отримала найвищий бал.",
+        "en": "Not only did she pass the exam, but she also got the highest score.",
+        "acceptableVariants": [
+          "Not only did she pass the exam, but she also got the highest score."
+        ],
+        "hintUk": "Not only + інверсія (did + підмет + дієслово) ..., but (also) — у другій частині інверсії вже немає.",
+        "commonMistakeUk": "Not only she passed the exam, but also got — після Not only потрібна інверсія (did she pass), а не прямий порядок слів."
+      },
+      {
+        "uk": "Щойно вона закінчила один урок, як одразу почала наступний.",
+        "en": "No sooner had she finished one lesson than she started the next.",
+        "acceptableVariants": [
+          "No sooner had she finished one lesson than she started the next."
+        ],
+        "hintUk": "No sooner + Past Perfect (інверсія had + підмет) ... than + Past Simple.",
+        "commonMistakeUk": "No sooner she had finished... than — після No sooner потрібна інверсія (had she finished), допоміжне дієслово перед підметом."
+      },
+      {
+        "uk": "Ледве вчителька зайшла, як почався дзвінок.",
+        "en": "Hardly had the teacher come in when the bell rang.",
+        "acceptableVariants": [
+          "Hardly had the teacher come in when the bell rang."
+        ],
+        "hintUk": "Hardly + Past Perfect (інверсія) ... when + Past Simple — синонім до no sooner...than.",
+        "commonMistakeUk": "Hardly the teacher had come in when — потрібна інверсія had the teacher come in."
+      },
+      {
+        "uk": "Я й гадки не мав, що цей урок зміниться стільки всього.",
+        "en": "Little did I know that this lesson would change so much.",
+        "acceptableVariants": [
+          "Little did I know that this lesson would change so much."
+        ],
+        "hintUk": "Little did I know/realise — емфатичний вислів 'я й не підозрював', з інверсією did I.",
+        "commonMistakeUk": "Little I knew that this lesson would change so much — після Little потрібна інверсія (did I know), а не прямий порядок."
+      },
+      {
+        "uk": "Лише після багатьох місяців практики вона відчула себе впевнено.",
+        "en": "Only after months of practice did she feel confident.",
+        "acceptableVariants": [
+          "Only after months of practice did she feel confident."
+        ],
+        "hintUk": "Only after + іменникова фраза, а інверсія (did she feel) — у головному реченні, не в after-фразі.",
+        "commonMistakeUk": "Only after months of practice she felt confident — інверсія потрібна в головному реченні (did she feel), бо Only after стоїть на початку."
+      },
+      {
+        "uk": "Лише коли вона почала дивитись фільми англійською, її розуміння на слух покращилось.",
+        "en": "Only when she started watching films in English did her listening improve.",
+        "acceptableVariants": [
+          "Only when she started watching films in English did her listening improve."
+        ],
+        "hintUk": "Only when + підрядне речення, інверсія (did her listening improve) — у головному реченні.",
+        "commonMistakeUk": "Only when she started watching films her listening improved — без допоміжного did перед підметом головного речення інверсія не виконана."
+      },
+      {
+        "uk": "Лише завдяки щоденній практиці він досяг рівня B2.",
+        "en": "Only by practising every day did he reach level B2.",
+        "acceptableVariants": [
+          "Only by practising every day did he reach level B2."
+        ],
+        "hintUk": "Only by + герундій, інверсія в головному реченні (did he reach).",
+        "commonMistakeUk": "Only by practising every day he reached level B2 — без інверсії (did he reach) речення звучить неправильно формально."
+      },
+      {
+        "uk": "Жодного разу вона не запізнилась на урок цього семестру.",
+        "en": "Not once has she been late for a lesson this term.",
+        "acceptableVariants": [
+          "Not once has she been late for a lesson this term."
+        ],
+        "hintUk": "Not once + інверсія (has she been) — емфатичне заперечення частоти.",
+        "commonMistakeUk": "Not once she has been late — допоміжне дієслово (has) має стояти перед підметом після Not once."
+      },
+      {
+        "uk": "Тільки тепер я розумію, наскільки важливою була практика щодня.",
+        "en": "Only now do I understand how important daily practice was.",
+        "acceptableVariants": [
+          "Only now do I understand how important daily practice was."
+        ],
+        "hintUk": "Only now + інверсія (do I understand) у Present Simple.",
+        "commonMistakeUk": "Only now I understand how important — потрібне допоміжне do перед підметом (do I understand)."
+      },
+      {
+        "uk": "В жодному разі вона не здасться, навіть якщо буде важко.",
+        "en": "Under no circumstances will she give up, even if it's hard.",
+        "acceptableVariants": [
+          "Under no circumstances will she give up, even if it's hard."
+        ],
+        "hintUk": "Under no circumstances + інверсія (will she) — емфатична заборона/рішучість.",
+        "commonMistakeUk": "Under no circumstances she will give up — допоміжне will має йти перед підметом після Under no circumstances."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Never have I felt so confident in a lesson.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Rarely does she miss a lesson without a good reason.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Not only did she pass the exam, but she also got the highest score.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "No sooner had she finished one lesson than she started the next.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Little did I know that this lesson would change so much.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Only after months of practice did she feel confident.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Not once has she been late for a lesson this term.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Under no circumstances will she give up, even if it's hard.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши момент прогресу у своєму навчанні (4-6 речень), використовуючи щонайменше дві емфатичні інверсії з цього уроку (наприклад, Never..., Not only..., No sooner..., Little did I know...).",
+      "promptEn": "Describe a moment of progress in your learning (4-6 sentences), using at least two emphatic inversions from this lesson (e.g. Never..., Not only..., No sooner..., Little did I know...).",
+      "minWords": 60,
+      "exampleAnswerEn": "Never have I felt so proud of myself as after my first full conversation in English. Little did I know at the start of the course how much my confidence would grow. Not only did I understand everything Emma said, but I also replied without translating in my head. Only after weeks of daily practice did this become possible, and under no circumstances will I stop now."
+    }
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "title": "Were I to start again — conditional inversion",
+    "titleUk": "Інверсія в умовних реченнях і просунуті гіпотетичні конструкції",
+    "goal": "Use formal inversion in conditional sentences (Were I to, Should you, Had it not been for) and advanced hypothetical expressions (if it hadn't been for / but for).",
+    "grammarFocus": [
+      "Were + subject + to + infinitive (inversion of If I were to...)",
+      "Should + subject + base verb, ... (inversion of If you should...)",
+      "Had + subject + (not) + past participle, ... (inversion of the third conditional If-clause)",
+      "Had it not been for / If it hadn't been for + noun phrase — 'had it not been for X, Y wouldn't have happened'",
+      "But for + noun phrase (formal equivalent of 'without')"
+    ],
+    "vocabulary": [
+      {
+        "word": "hesitation",
+        "translationUk": "вагання",
+        "exampleEn": "Without hesitation, she agreed to take the exam."
+      },
+      {
+        "word": "encouragement",
+        "translationUk": "заохочення",
+        "exampleEn": "Her progress was thanks to her mother's encouragement."
+      },
+      {
+        "word": "setback",
+        "translationUk": "невдача, перешкода",
+        "exampleEn": "A small setback didn't stop her."
+      },
+      {
+        "word": "determination",
+        "translationUk": "рішучість",
+        "exampleEn": "It took real determination to keep studying."
+      },
+      {
+        "word": "circumstances",
+        "translationUk": "обставини",
+        "exampleEn": "Under different circumstances, she might have given up."
+      },
+      {
+        "word": "assistance",
+        "translationUk": "допомога",
+        "exampleEn": "She improved quickly with Emma's assistance."
+      },
+      {
+        "word": "guidance",
+        "translationUk": "керівництво, наставництво",
+        "exampleEn": "She relied on her teacher's guidance."
+      },
+      {
+        "word": "resilience",
+        "translationUk": "стійкість",
+        "exampleEn": "His resilience helped him recover from mistakes."
+      },
+      {
+        "word": "commitment",
+        "translationUk": "відданість справі",
+        "exampleEn": "Her commitment to practice every day paid off."
+      },
+      {
+        "word": "outcome",
+        "translationUk": "результат",
+        "exampleEn": "The outcome was better than anyone expected."
+      }
+    ],
+    "scenario": "Ти обговорюєш з Еммою гіпотетичні ситуації про своє навчання — що було б, якби щось пішло інакше, — використовуючи формальну інверсію в умовних реченнях (Were I to..., Should you..., Had it not been for...) замість звичайного if.",
+    "successCriteria": [
+      "Будує формальну інверсію Were + підмет + to + інфінітив замість If + підмет + were + to",
+      "Будує Should + підмет + базова форма дієслова замість If + підмет + should",
+      "Будує Had + підмет + Past Participle замість If + підмет + had + Past Participle (третій умовний)",
+      "Використовує Had it not been for / If it hadn't been for + іменникова фраза для вираження 'якби не...'",
+      "Використовує But for + іменникова фраза у формальному стилі як синонім 'without'"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Якби мені довелося здавати іспит завтра, я була б готова.",
+        "en": "Were I to take the exam tomorrow, I would be ready.",
+        "acceptableVariants": [
+          "Were I to take the exam tomorrow, I would be ready."
+        ],
+        "hintUk": "Were I to + інфінітив — формальна інверсія замість If I were to.",
+        "commonMistakeUk": "If I were to take the exam tomorrow I would be ready — не помилка, але формальний варіант прибирає If і інвертує: Were I to."
+      },
+      {
+        "uk": "Якби ти колись сумнівався у своєму прогресі, перечитай старі звіти.",
+        "en": "Should you ever doubt your progress, read your old reports again.",
+        "acceptableVariants": [
+          "Should you ever doubt your progress, read your old reports again."
+        ],
+        "hintUk": "Should you + базова форма дієслова — формальна інверсія замість If you should.",
+        "commonMistakeUk": "Should you will ever doubt — після Should підмет + базова форма дієслова (doubt), без will чи to."
+      },
+      {
+        "uk": "Якби вона не практикувалась щодня, вона б не досягла такого прогресу.",
+        "en": "Had she not practised every day, she wouldn't have made such progress.",
+        "acceptableVariants": [
+          "Had she not practised every day, she wouldn't have made such progress."
+        ],
+        "hintUk": "Had + підмет + not + Past Participle — інверсія третього умовного замість If she hadn't practised.",
+        "commonMistakeUk": "Had she not practice every day — після Had + підмет потрібен Past Participle (practised), а не базова форма."
+      },
+      {
+        "uk": "Якби не допомога Емми, він би здався ще місяць тому.",
+        "en": "Had it not been for Emma's help, he would have given up a month ago.",
+        "acceptableVariants": [
+          "Had it not been for Emma's help, he would have given up a month ago."
+        ],
+        "hintUk": "Had it not been for + іменникова фраза — формальний варіант 'якби не...'.",
+        "commonMistakeUk": "If it wasn't been for Emma's help — правильна форма If it hadn't been for або Had it not been for, а не 'wasn't been'."
+      },
+      {
+        "uk": "Без постійної практики вона б не стала такою вільною в розмові.",
+        "en": "But for her constant practice, she wouldn't have become so fluent.",
+        "acceptableVariants": [
+          "But for her constant practice, she wouldn't have become so fluent."
+        ],
+        "hintUk": "But for + іменникова фраза — формальний синонім 'without'.",
+        "commonMistakeUk": "But for her constant practice she didn't become so fluent — у головному реченні після but for-умови потрібна форма wouldn't have become (третій умовний), а не didn't become."
+      },
+      {
+        "uk": "Якщо ти колись забудеш якесь правило, просто запитай мене знову.",
+        "en": "Should you ever forget a rule, just ask me again.",
+        "acceptableVariants": [
+          "Should you ever forget a rule, just ask me again."
+        ],
+        "hintUk": "Should you + базова форма — формальна інверсія для гіпотетичної можливості в майбутньому.",
+        "commonMistakeUk": "Should you ever forgot a rule — після Should потрібна базова форма дієслова (forget), а не форма минулого часу."
+      },
+      {
+        "uk": "Якби їй довелося переїхати за кордон, вона продовжила б навчання онлайн.",
+        "en": "Were she to move abroad, she would continue studying online.",
+        "acceptableVariants": [
+          "Were she to move abroad, she would continue studying online."
+        ],
+        "hintUk": "Were she to + інфінітив — формальна інверсія для малоймовірної майбутньої ситуації.",
+        "commonMistakeUk": "Were she move abroad, she would continue — після Were she потрібен інфінітив з to (to move), а не голий інфінітив."
+      },
+      {
+        "uk": "Якби не підтримка батьків, він би не наважився говорити англійською на публіці.",
+        "en": "Had it not been for his parents' support, he wouldn't have dared to speak English in public.",
+        "acceptableVariants": [
+          "Had it not been for his parents' support, he wouldn't have dared to speak English in public."
+        ],
+        "hintUk": "Had it not been for + іменникова фраза, у головному реченні — третій умовний (wouldn't have dared).",
+        "commonMistakeUk": "Had it not been for his parents' support he didn't dare — головне речення третього умовного потребує wouldn't have dared, а не Past Simple."
+      },
+      {
+        "uk": "Якщо колись виникнуть труднощі, звертайся по допомогу одразу.",
+        "en": "Should any difficulties arise, ask for help straight away.",
+        "acceptableVariants": [
+          "Should any difficulties arise, ask for help straight away."
+        ],
+        "hintUk": "Should + іменникова фраза (підмет) + базова форма дієслова — формальна умовна інверсія.",
+        "commonMistakeUk": "Should any difficulties will arise — після Should не потрібно will, лише базова форма дієслова (arise)."
+      },
+      {
+        "uk": "Без її наставництва прогрес був би значно повільнішим.",
+        "en": "But for her guidance, progress would have been much slower.",
+        "acceptableVariants": [
+          "But for her guidance, progress would have been much slower."
+        ],
+        "hintUk": "But for + іменникова фраза — 'якби не', у головному реченні третій умовний (would have been).",
+        "commonMistakeUk": "But for her guidance progress would be much slower — для минулої гіпотетичної ситуації потрібне would have been, а не would be."
+      },
+      {
+        "uk": "Якби вона мала зробити вибір знову, вона обрала б той самий підхід до навчання.",
+        "en": "Were she to make the choice again, she would choose the same approach to learning.",
+        "acceptableVariants": [
+          "Were she to make the choice again, she would choose the same approach to learning."
+        ],
+        "hintUk": "Were she to + інфінітив — формальна інверсія гіпотетичної майбутньої дії.",
+        "commonMistakeUk": "Were she make the choice again — потрібен інфінітив з to (to make), а не голий інфінітив."
+      },
+      {
+        "uk": "Якби не стійкість, яку вона виявила після невдачі, вона б не склала іспит цього разу.",
+        "en": "Had it not been for the resilience she showed after the setback, she wouldn't have passed the exam this time.",
+        "acceptableVariants": [
+          "Had it not been for the resilience she showed after the setback, she wouldn't have passed the exam this time."
+        ],
+        "hintUk": "Had it not been for + іменникова фраза з означенням — формальна умовна конструкція про минуле.",
+        "commonMistakeUk": "If it hadn't been for the resilience she showed, she didn't pass — головне речення має бути в третьому умовному (wouldn't have passed), а не Past Simple."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Were I to take the exam tomorrow, I would be ready.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Should you ever doubt your progress, read your old reports again.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Had she not practised every day, she wouldn't have made such progress.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Had it not been for Emma's help, he would have given up a month ago.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "But for her constant practice, she wouldn't have become so fluent.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Should any difficulties arise, ask for help straight away.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "But for her guidance, progress would have been much slower.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Were she to make the choice again, she would choose the same approach.",
+        "difficulty": "medium"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши гіпотетичну ситуацію про своє навчання (4-6 речень): що було б, якби щось пішло інакше, або що ти зробиш, якщо щось трапиться в майбутньому. Використай щонайменше дві конструкції з цього уроку (Were I to..., Should you..., Had it not been for..., But for...).",
+      "promptEn": "Describe a hypothetical situation about your learning (4-6 sentences): what would have happened if something had gone differently, or what you will do if something happens in the future. Use at least two structures from this lesson (Were I to..., Should you..., Had it not been for..., But for...).",
+      "minWords": 60,
+      "exampleAnswerEn": "Had it not been for my mistakes last month, I wouldn't have learned how to correct them so quickly. But for Emma's patient explanations, I would still be confused about conditionals. Should I ever forget this grammar, I'll come back to this unit. Were I to redo this month again, I would practise speaking even more."
+    }
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "title": "It's essential that you be on time — the subjunctive mood",
+    "titleUk": "Умовний спосіб (subjunctive): формальні пропозиції, вимоги та побажання",
+    "goal": "Use the mandative subjunctive after verbs/adjectives of suggestion, demand, and necessity (suggest, recommend, insist, demand, essential, important) and the subjunctive 'were' after as if/as though and wish.",
+    "grammarFocus": [
+      "Mandative subjunctive: verb (suggest, recommend, insist, demand, propose) + that + subject + base form (no -s, no past tense)",
+      "It's essential/important/vital/necessary + that + subject + base form",
+      "as if / as though + subjunctive 'were' (even with I/he/she) for hypothetical comparison",
+      "I wish / if only + were (subjunctive) for present unreal wishes",
+      "Formulaic subjunctive expressions (So be it, If need be)"
+    ],
+    "vocabulary": [
+      {
+        "word": "insist",
+        "translationUk": "наполягати",
+        "exampleEn": "The teacher insisted that he redo the exercise."
+      },
+      {
+        "word": "recommend",
+        "translationUk": "рекомендувати",
+        "exampleEn": "I recommend that she review the past tenses."
+      },
+      {
+        "word": "demand",
+        "translationUk": "вимагати",
+        "exampleEn": "The exam board demands that students arrive early."
+      },
+      {
+        "word": "propose",
+        "translationUk": "пропонувати",
+        "exampleEn": "I propose that we start with listening practice."
+      },
+      {
+        "word": "essential",
+        "translationUk": "необхідний, суттєвий",
+        "exampleEn": "It's essential that you practise speaking regularly."
+      },
+      {
+        "word": "vital",
+        "translationUk": "життєво важливий",
+        "exampleEn": "It's vital that she not give up now."
+      },
+      {
+        "word": "necessary",
+        "translationUk": "необхідний",
+        "exampleEn": "It's necessary that he submit the writing task on time."
+      },
+      {
+        "word": "pretend",
+        "translationUk": "вдавати",
+        "exampleEn": "He talks as if he were a native speaker."
+      },
+      {
+        "word": "formal",
+        "translationUk": "офіційний, формальний",
+        "exampleEn": "This structure is used mostly in formal writing."
+      },
+      {
+        "word": "requirement",
+        "translationUk": "вимога",
+        "exampleEn": "Regular practice is a requirement for fast progress."
+      }
+    ],
+    "scenario": "Ти обговорюєш з Еммою формальні поради й вимоги щодо навчання (що вчитель радить, наполягає чи вважає необхідним), використовуючи subjunctive mood (that + base form) і конструкції as if/as though + were.",
+    "successCriteria": [
+      "Будує mandative subjunctive після suggest/recommend/insist/demand/propose: that + підмет + базова форма дієслова без -s і без зміни за часом",
+      "Будує It's essential/important/vital/necessary + that + базова форма дієслова",
+      "Використовує as if/as though + were (навіть з I/he/she) для гіпотетичного порівняння",
+      "Розрізняє subjunctive were (формальний/гіпотетичний) від звичайного was у розмовному стилі",
+      "Розпізнає й коректно використовує сталі вирази з subjunctive (So be it, If need be)"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Вчителька наполягає, щоб він переробив це завдання.",
+        "en": "The teacher insists that he redo this exercise.",
+        "acceptableVariants": [
+          "The teacher insists that he redo this exercise."
+        ],
+        "hintUk": "insist + that + підмет + базова форма дієслова (redo, без -s) — mandative subjunctive.",
+        "commonMistakeUk": "The teacher insists that he redoes this exercise — після mandative subjunctive дієслово завжди в базовій формі (redo), без -s навіть при he/she/it."
+      },
+      {
+        "uk": "Я рекомендую, щоб вона переглянула минулі часи перед іспитом.",
+        "en": "I recommend that she review the past tenses before the exam.",
+        "acceptableVariants": [
+          "I recommend that she review the past tenses before the exam."
+        ],
+        "hintUk": "recommend + that + підмет + базова форма (review) — subjunctive, незалежно від часу основного дієслова.",
+        "commonMistakeUk": "I recommend that she reviews the past tenses — review має бути в базовій формі (без -s), а не reviews."
+      },
+      {
+        "uk": "Екзаменаційна комісія вимагає, щоб студенти приходили раніше.",
+        "en": "The exam board demands that students arrive early.",
+        "acceptableVariants": [
+          "The exam board demands that students arrive early."
+        ],
+        "hintUk": "demand + that + підмет + базова форма (arrive) — mandative subjunctive у формальному стилі.",
+        "commonMistakeUk": "The exam board demands that students will arrive early — після subjunctive that не потрібне will, лише базова форма дієслова."
+      },
+      {
+        "uk": "Я пропоную, щоб ми почали з практики аудіювання.",
+        "en": "I propose that we start with listening practice.",
+        "acceptableVariants": [
+          "I propose that we start with listening practice."
+        ],
+        "hintUk": "propose + that + підмет + базова форма (start).",
+        "commonMistakeUk": "I propose that we should start with listening practice — чистий subjunctive: that we start, без should."
+      },
+      {
+        "uk": "Необхідно, щоб ти регулярно практикував розмовну мову.",
+        "en": "It's essential that you practise speaking regularly.",
+        "acceptableVariants": [
+          "It's essential that you practise speaking regularly."
+        ],
+        "hintUk": "It's essential + that + підмет + базова форма (practise).",
+        "commonMistakeUk": "It's essential that you practising speaking regularly — після that потрібна базова форма дієслова (practise), а не герундій."
+      },
+      {
+        "uk": "Життєво важливо, щоб вона не здавалась зараз.",
+        "en": "It's vital that she not give up now.",
+        "acceptableVariants": [
+          "It's vital that she not give up now."
+        ],
+        "hintUk": "It's vital + that + підмет + not + базова форма — заперечення у subjunctive ставиться перед дієсловом, без does/didn't.",
+        "commonMistakeUk": "It's vital that she doesn't give up now — у формальному subjunctive заперечення: that she not give up, без допоміжного does."
+      },
+      {
+        "uk": "Необхідно, щоб він здав письмове завдання вчасно.",
+        "en": "It's necessary that he submit the writing task on time.",
+        "acceptableVariants": [
+          "It's necessary that he submit the writing task on time."
+        ],
+        "hintUk": "It's necessary + that + підмет + базова форма (submit).",
+        "commonMistakeUk": "It's necessary that he submits the writing task on time — submit має бути в базовій формі без -s."
+      },
+      {
+        "uk": "Він говорить так, ніби він носій мови.",
+        "en": "He talks as if he were a native speaker.",
+        "acceptableVariants": [
+          "He talks as if he were a native speaker."
+        ],
+        "hintUk": "as if + were (subjunctive) для гіпотетичного порівняння, навіть з he/she/it.",
+        "commonMistakeUk": "He talks as if he was a native speaker — у формальному/письмовому стилі для гіпотетичного порівняння використовують were, а не was, навіть з he."
+      },
+      {
+        "uk": "Вона поводиться так, ніби вже склала іспит.",
+        "en": "She behaves as though she had already passed the exam.",
+        "acceptableVariants": [
+          "She behaves as though she had already passed the exam."
+        ],
+        "hintUk": "as though + Past Perfect — гіпотетичне порівняння про подію, що (можливо) вже відбулась.",
+        "commonMistakeUk": "She behaves as though she already passed the exam — для гіпотетичного порівняння про минулу подію потрібен Past Perfect (had passed), а не Past Simple."
+      },
+      {
+        "uk": "Якби ж вона мала більше часу на практику!",
+        "en": "If only she had more time to practise!",
+        "acceptableVariants": [
+          "If only she had more time to practise!"
+        ],
+        "hintUk": "If only + Past Simple/were — гіпотетичне теперішнє побажання (сильніше за I wish).",
+        "commonMistakeUk": "If only she has more time to practise — для гіпотетичного теперішнього побажання потрібен Past Simple (had), а не Present Simple (has)."
+      },
+      {
+        "uk": "Хотілося б, щоб він був трохи впевненішим на уроках.",
+        "en": "I wish he were a bit more confident in lessons.",
+        "acceptableVariants": [
+          "I wish he were a bit more confident in lessons."
+        ],
+        "hintUk": "I wish + were (subjunctive) — гіпотетичне побажання про теперішнє, формально were навіть з he.",
+        "commonMistakeUk": "I wish he was a bit more confident — у формальному/письмовому стилі після I wish для гіпотетичного теперішнього краще were, хоча was теж трапляється в розмовній мові."
+      },
+      {
+        "uk": "Хай буде так — почнемо наступний рівень наступного тижня.",
+        "en": "So be it — we'll start the next level next week.",
+        "acceptableVariants": [
+          "So be it — we'll start the next level next week."
+        ],
+        "hintUk": "So be it — сталий вислів у subjunctive, що означає 'нехай буде так, погоджуюсь'.",
+        "commonMistakeUk": "So it be — порядок слів фіксований: So be it, а не So it be."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "The teacher insists that he redo this exercise.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I recommend that she review the past tenses before the exam.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The exam board demands that students arrive early.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It's essential that you practise speaking regularly.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "It's vital that she not give up now.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He talks as if he were a native speaker.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "If only she had more time to practise!",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I wish he were a bit more confident in lessons.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши формальну пораду другові про навчання (4-6 речень), використовуючи mandative subjunctive (I recommend/suggest/insist that... + базова форма) і хоча б одне as if/as though або I wish/If only.",
+      "promptEn": "Write formal advice to a friend about learning (4-6 sentences), using the mandative subjunctive (I recommend/suggest/insist that... + base form) and at least one as if/as though or I wish/If only.",
+      "minWords": 60,
+      "exampleAnswerEn": "I recommend that you practise speaking every single day, even for ten minutes. It's essential that you not skip the writing tasks, because they really help your grammar. Sometimes you sound as if you were already fluent, so keep going. If only I had started this early, I would be at your level by now."
+    }
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "title": "It is said to be effective — hedging and reporting verbs",
+    "titleUk": "Пом'якшення тверджень, академічне повідомлення та передача джерела інформації",
+    "goal": "Use hedging language and passive reporting structures to talk about claims, evidence, and uncertainty in a formal/academic register: It is said/believed/thought/reported that..., is said/believed/reported to be/have done, seem/appear/tend to, allegedly, supposedly, arguably.",
+    "grammarFocus": [
+      "It is said/believed/thought/reported/considered + that + clause (passive reporting structure)",
+      "Subject + is said/believed/reported/thought + to be / to have done (personal passive with infinitive)",
+      "seem/appear + to be / to have done; tend to + infinitive",
+      "Hedging adverbs: allegedly, supposedly, arguably, apparently, presumably",
+      "arguably + comparative/superlative for cautious strong claims"
+    ],
+    "vocabulary": [
+      {
+        "word": "evidence",
+        "translationUk": "докази, свідчення",
+        "exampleEn": "There is strong evidence that daily practice helps."
+      },
+      {
+        "word": "claim",
+        "translationUk": "твердження; стверджувати",
+        "exampleEn": "Some people claim that watching films is enough."
+      },
+      {
+        "word": "widely",
+        "translationUk": "широко (поширено)",
+        "exampleEn": "It is widely believed that mistakes help you learn."
+      },
+      {
+        "word": "controversial",
+        "translationUk": "суперечливий",
+        "exampleEn": "This method is somewhat controversial among teachers."
+      },
+      {
+        "word": "assumption",
+        "translationUk": "припущення",
+        "exampleEn": "That's just an assumption, not a fact."
+      },
+      {
+        "word": "effective",
+        "translationUk": "ефективний",
+        "exampleEn": "Daily short lessons are said to be more effective than long ones."
+      },
+      {
+        "word": "reliable",
+        "translationUk": "надійний",
+        "exampleEn": "Is this source reliable enough to quote?"
+      },
+      {
+        "word": "overstate",
+        "translationUk": "перебільшувати",
+        "exampleEn": "I don't want to overstate my progress."
+      },
+      {
+        "word": "underestimate",
+        "translationUk": "недооцінювати",
+        "exampleEn": "Don't underestimate how much listening helps."
+      },
+      {
+        "word": "perception",
+        "translationUk": "сприйняття",
+        "exampleEn": "Public perception of grammar study has changed."
+      }
+    ],
+    "scenario": "Ти обговорюєш з Еммою поширені твердження про вивчення мов (що кажуть дослідження, що вважають вчителі), використовуючи обережні, академічні конструкції передачі інформації (it is said/believed that..., is said to be..., seem to..., allegedly...), а не категоричні твердження.",
+    "successCriteria": [
+      "Будує безособову пасивну конструкцію It is said/believed/thought/reported + that + речення",
+      "Будує особову пасивну конструкцію Підмет + is said/believed/reported + to be/to have done",
+      "Використовує seem/appear + to be/to have done і tend to + інфінітив для обережних висновків",
+      "Доречно вживає хеджинг-прислівники (allegedly, supposedly, arguably, apparently, presumably)",
+      "Розрізняє to be (теперішнє/загальне) і to have done (минуле) у цих конструкціях"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Вважається, що щоденна практика покращує вимову швидше за все інше.",
+        "en": "It is believed that daily practice improves pronunciation faster than anything else.",
+        "acceptableVariants": [
+          "It is believed that daily practice improves pronunciation faster than anything else."
+        ],
+        "hintUk": "It is believed + that + речення — безособова пасивна конструкція передачі думки.",
+        "commonMistakeUk": "It is believing that daily practice improves pronunciation — потрібна пасивна форма is believed, а не активне believing."
+      },
+      {
+        "uk": "Кажуть, що цей метод ефективний для дорослих учнів.",
+        "en": "This method is said to be effective for adult learners.",
+        "acceptableVariants": [
+          "This method is said to be effective for adult learners."
+        ],
+        "hintUk": "Підмет + is said + to be — особова пасивна конструкція для теперішнього/загального твердження.",
+        "commonMistakeUk": "This method is said effective for adult learners — потрібен інфінітив to be після said (is said to be), а не просто прикметник."
+      },
+      {
+        "uk": "Кажуть, що вона здала іспит з найвищим балом за цей рік.",
+        "en": "She is said to have passed the exam with the highest score this year.",
+        "acceptableVariants": [
+          "She is said to have passed the exam with the highest score this year."
+        ],
+        "hintUk": "Підмет + is said + to have done — пасивна конструкція про минулу подію.",
+        "commonMistakeUk": "She is said to pass the exam with the highest score — для минулої події потрібен перфектний інфінітив (to have passed), а не простий (to pass)."
+      },
+      {
+        "uk": "Вважається, що регулярний відпочинок від навчання допомагає запам'ятовуванню.",
+        "en": "It is thought that regular breaks from studying help memory.",
+        "acceptableVariants": [
+          "It is thought that regular breaks from studying help memory."
+        ],
+        "hintUk": "It is thought + that + речення — синонім до it is believed.",
+        "commonMistakeUk": "It is thinking that regular breaks help memory — потрібна пасивна форма is thought, не активне thinking."
+      },
+      {
+        "uk": "Повідомляється, що нова методика дала хороші результати в інших школах.",
+        "en": "It is reported that the new method has produced good results in other schools.",
+        "acceptableVariants": [
+          "It is reported that the new method has produced good results in other schools."
+        ],
+        "hintUk": "It is reported + that + речення — для формальних повідомлень, часто з Present Perfect у підрядному.",
+        "commonMistakeUk": "It is reported that the new method produced good results — у контексті 'результати, що тривають досі', доречніше Present Perfect (has produced)."
+      },
+      {
+        "uk": "Здається, вона набагато впевненіше говорить цього місяця.",
+        "en": "She seems to be speaking much more confidently this month.",
+        "acceptableVariants": [
+          "She seems to be speaking much more confidently this month."
+        ],
+        "hintUk": "seem + to be + -ing — обережний висновок про поточну ситуацію.",
+        "commonMistakeUk": "She seems speaking much more confidently — після seem потрібен інфінітив (to be speaking), а не голе дієслово з -ing."
+      },
+      {
+        "uk": "Схоже, він уже вивчив усі неправильні дієслова.",
+        "en": "He appears to have learnt all the irregular verbs already.",
+        "acceptableVariants": [
+          "He appears to have learnt all the irregular verbs already."
+        ],
+        "hintUk": "appear + to have done — обережний висновок про завершену дію в минулому.",
+        "commonMistakeUk": "He appears learnt all the irregular verbs already — потрібен перфектний інфінітив (to have learnt), а не голе дієслово в минулому часі."
+      },
+      {
+        "uk": "Учні, як правило, роблять більше помилок у письмі, ніж у розмові.",
+        "en": "Students tend to make more mistakes in writing than in speaking.",
+        "acceptableVariants": [
+          "Students tend to make more mistakes in writing than in speaking."
+        ],
+        "hintUk": "tend to + інфінітив — вислів загальної тенденції.",
+        "commonMistakeUk": "Students tend making more mistakes in writing — після tend потрібен інфінітив з to (to make), а не герундій."
+      },
+      {
+        "uk": "Нібито вона вивчила весь рівень B2 менш ніж за три місяці.",
+        "en": "She allegedly learned the whole B2 level in less than three months.",
+        "acceptableVariants": [
+          "She allegedly learned the whole B2 level in less than three months."
+        ],
+        "hintUk": "allegedly — прислівник для передачі непідтвердженого твердження.",
+        "commonMistakeUk": "She is allegedly learned the whole B2 level — allegedly вживається як звичайний прислівник перед дієсловом (allegedly learned), без допоміжного is."
+      },
+      {
+        "uk": "Очевидно, він забув здати письмове завдання вчасно.",
+        "en": "He apparently forgot to submit the writing task on time.",
+        "acceptableVariants": [
+          "He apparently forgot to submit the writing task on time."
+        ],
+        "hintUk": "apparently — прислівник для висновку на основі непрямих доказів.",
+        "commonMistakeUk": "He is apparently forgot to submit the writing task — apparently стоїть перед звичайним дієсловом у минулому часі (apparently forgot), без допоміжного is."
+      },
+      {
+        "uk": "Можна стверджувати, що це найкорисніший урок у всьому курсі.",
+        "en": "Arguably, this is the most useful lesson in the whole course.",
+        "acceptableVariants": [
+          "Arguably, this is the most useful lesson in the whole course."
+        ],
+        "hintUk": "Arguably + твердження (часто з найвищим ступенем) — обережне, але впевнене твердження.",
+        "commonMistakeUk": "It is arguably that this is the most useful lesson — arguably вживається як прислівник перед твердженням (Arguably, this is...), а не в конструкції it is arguably that."
+      },
+      {
+        "uk": "Напевно, вона вже спить, адже зараз дуже пізно в її часовому поясі.",
+        "en": "She is presumably asleep already, since it's very late in her time zone.",
+        "acceptableVariants": [
+          "She is presumably asleep already, since it's very late in her time zone."
+        ],
+        "hintUk": "presumably — прислівник для логічного припущення на основі відомих фактів.",
+        "commonMistakeUk": "She presumably is asleep already — presumably зазвичай ставиться після дієслова-зв'язки be (is presumably asleep)."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "It is believed that daily practice improves pronunciation faster than anything else.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "This method is said to be effective for adult learners.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She is said to have passed the exam with the highest score this year.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "She seems to be speaking much more confidently this month.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He appears to have learnt all the irregular verbs already.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Students tend to make more mistakes in writing than in speaking.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She allegedly learned the whole B2 level in less than three months.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Arguably, this is the most useful lesson in the whole course.",
+        "difficulty": "easy"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши короткий, обережно сформульований коментар про вивчення мов (4-6 речень), використовуючи хоча б дві конструкції хеджингу з цього уроку (it is said/believed that..., is said/seems/appears to..., allegedly/arguably/apparently).",
+      "promptEn": "Write a short, carefully hedged comment about language learning (4-6 sentences), using at least two hedging structures from this lesson (it is said/believed that..., is said/seems/appears to..., allegedly/arguably/apparently).",
+      "minWords": 60,
+      "exampleAnswerEn": "It is widely believed that speaking from day one helps learners progress faster. This course is said to be effective for teenagers who already know some grammar. Arguably, the sentence constructor is the most useful part of each lesson, because it seems to build confidence quickly. Students allegedly improve fastest when they practise a little every day instead of a lot once a week."
+    }
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "title": "Whereas, albeit, and given that — advanced linking words",
+    "titleUk": "Просунуті сполучники й зв'язки для офіційного та академічного письма",
+    "goal": "Use advanced formal discourse connectors to express contrast, concession, reason, and extreme cases: whereas/while, albeit, given that/seeing that, notwithstanding, insofar as/in that, let alone, if anything.",
+    "grammarFocus": [
+      "whereas / while (formal contrast between two clauses, no 'but')",
+      "albeit + adjective/adverb/phrase (concession, meaning 'although it is')",
+      "given that / seeing that (formal reason, similar to 'since/because')",
+      "notwithstanding (formal 'despite', often before the noun phrase)",
+      "insofar as / in that (formal clarification/limitation)",
+      "let alone (emphatic 'not to mention', after a negative statement) and if anything (to correct/strengthen a previous statement)"
+    ],
+    "vocabulary": [
+      {
+        "word": "significant",
+        "translationUk": "значний, суттєвий",
+        "exampleEn": "There has been significant progress this term."
+      },
+      {
+        "word": "concession",
+        "translationUk": "поступка",
+        "exampleEn": "Albeit slowly, she is improving."
+      },
+      {
+        "word": "limitation",
+        "translationUk": "обмеження",
+        "exampleEn": "This method works well, insofar as the student practises daily."
+      },
+      {
+        "word": "despite",
+        "translationUk": "незважаючи на",
+        "exampleEn": "Despite the mistakes, her writing is strong."
+      },
+      {
+        "word": "extent",
+        "translationUk": "міра, ступінь",
+        "exampleEn": "To what extent has her speaking improved?"
+      },
+      {
+        "word": "contrast",
+        "translationUk": "контраст; протиставляти",
+        "exampleEn": "The contrast between her A2 and B2 writing is clear."
+      },
+      {
+        "word": "consistency",
+        "translationUk": "послідовність, стабільність",
+        "exampleEn": "Her consistency in practice explains the progress."
+      },
+      {
+        "word": "grasp",
+        "translationUk": "розуміння, володіння (чимось)",
+        "exampleEn": "She has a good grasp of conditionals now."
+      },
+      {
+        "word": "negligible",
+        "translationUk": "незначний",
+        "exampleEn": "The difference between the two scores is negligible."
+      },
+      {
+        "word": "compelling",
+        "translationUk": "переконливий",
+        "exampleEn": "This is a compelling reason to keep practising."
+      }
+    ],
+    "scenario": "Ти пишеш/обговорюєш офіційний відгук про свій прогрес у навчанні (наче для звіту), використовуючи просунуті формальні сполучники (whereas, albeit, given that, notwithstanding, insofar as, let alone, if anything) замість простих but/because/although.",
+    "successCriteria": [
+      "Будує контраст з whereas/while у формальному стилі (без but)",
+      "Використовує albeit + прикметник/прислівник/фраза як компактну концесію",
+      "Будує формальну причину з given that / seeing that",
+      "Правильно розташовує notwithstanding (перед іменниковою фразою) для значення 'незважаючи на'",
+      "Використовує insofar as/in that для уточнення чи обмеження твердження",
+      "Вживає let alone після заперечного твердження для ще екстремальнішого прикладу і if anything, щоб уточнити/посилити попереднє твердження"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Її розмовні навички покращились, тоді як граматика залишається слабкою стороною.",
+        "en": "Her speaking skills have improved, whereas her grammar remains a weak point.",
+        "acceptableVariants": [
+          "Her speaking skills have improved, whereas her grammar remains a weak point."
+        ],
+        "hintUk": "whereas + речення — формальний контраст між двома фактами, без but.",
+        "commonMistakeUk": "Her speaking skills have improved, but whereas her grammar — whereas вже саме по собі виражає контраст, тому but перед ним зайве."
+      },
+      {
+        "uk": "Хоча й повільно, вона досягає прогресу щотижня.",
+        "en": "Albeit slowly, she is making progress every week.",
+        "acceptableVariants": [
+          "Albeit slowly, she is making progress every week."
+        ],
+        "hintUk": "Albeit + прислівник/прикметник — компактна концесія, означає 'хоча (це) і...'.",
+        "commonMistakeUk": "Although slowly, she is making progress — albeit вживається з одним словом чи короткою фразою без дієслова (albeit slowly), на відміну від although, яке зазвичай потребує повного речення."
+      },
+      {
+        "uk": "З огляду на те, що в неї мало часу, вона робить дуже хороші результати.",
+        "en": "Given that she has little time, she is achieving very good results.",
+        "acceptableVariants": [
+          "Given that she has little time, she is achieving very good results."
+        ],
+        "hintUk": "Given that + речення — формальна причина, синонім 'since/because'.",
+        "commonMistakeUk": "Given she has little time — формально краще given that she has little time, з that."
+      },
+      {
+        "uk": "Незважаючи на труднощі, вона не кинула навчання.",
+        "en": "Notwithstanding the difficulties, she didn't give up on her studies.",
+        "acceptableVariants": [
+          "Notwithstanding the difficulties, she didn't give up on her studies."
+        ],
+        "hintUk": "Notwithstanding + іменникова фраза (на початку речення) — формальний синонім 'despite'.",
+        "commonMistakeUk": "Notwithstanding of the difficulties — notwithstanding вживається без прийменника of перед іменниковою фразою."
+      },
+      {
+        "uk": "Цей метод працює, за умови, що студент практикується щодня.",
+        "en": "This method works, insofar as the student practises daily.",
+        "acceptableVariants": [
+          "This method works, insofar as the student practises daily."
+        ],
+        "hintUk": "insofar as — 'тією мірою, в якій', формальне обмеження твердження.",
+        "commonMistakeUk": "This method works, insofar that the student practises daily — правильна форма insofar as, а не insofar that."
+      },
+      {
+        "uk": "У тому сенсі, що вона ніколи не пропускає урок, вона дуже дисциплінована.",
+        "en": "She is very disciplined, in that she never misses a lesson.",
+        "acceptableVariants": [
+          "She is very disciplined, in that she never misses a lesson."
+        ],
+        "hintUk": "in that + речення — 'у тому сенсі, що...', уточнення попереднього твердження.",
+        "commonMistakeUk": "She is very disciplined, in the sense she never misses a lesson — формальний академічний варіант тут — in that, коротший і без 'the sense'."
+      },
+      {
+        "uk": "Вона навіть не може запам'ятати п'ять нових слів, не кажучи вже про граматичне правило.",
+        "en": "She can't even remember five new words, let alone a grammar rule.",
+        "acceptableVariants": [
+          "She can't even remember five new words, let alone a grammar rule."
+        ],
+        "hintUk": "let alone — після заперечення, для ще екстремальнішого прикладу ('не кажучи вже про').",
+        "commonMistakeUk": "She can't even remember five new words, let alone remembering a grammar rule — після let alone зазвичай йде той самий тип, узгоджений із попередньою частиною: тут просто a grammar rule."
+      },
+      {
+        "uk": "Якщо вже на те пішло, цей урок виявився легшим, ніж я очікувала.",
+        "en": "If anything, this lesson turned out to be easier than I expected.",
+        "acceptableVariants": [
+          "If anything, this lesson turned out to be easier than I expected."
+        ],
+        "hintUk": "If anything — на початку речення, щоб уточнити/трохи скоригувати попереднє твердження.",
+        "commonMistakeUk": "If something, this lesson turned out to be easier — фіксований вислів if anything, а не if something, у цьому значенні."
+      },
+      {
+        "uk": "Її письмо дуже чітке, тоді як усне мовлення все ще потребує роботи.",
+        "en": "Her writing is very clear, while her spoken English still needs work.",
+        "acceptableVariants": [
+          "Her writing is very clear, while her spoken English still needs work."
+        ],
+        "hintUk": "while — формальний синонім whereas для контрасту (без значення 'поки').",
+        "commonMistakeUk": "Her writing is very clear, while her spoken English still need work — після підмета в однині потрібне дієслово needs, а не need."
+      },
+      {
+        "uk": "Незважаючи на обмежений час, результати іспиту були чудові.",
+        "en": "Notwithstanding the limited time, the exam results were excellent.",
+        "acceptableVariants": [
+          "Notwithstanding the limited time, the exam results were excellent."
+        ],
+        "hintUk": "Notwithstanding + іменникова фраза — формальний синонім despite/in spite of.",
+        "commonMistakeUk": "Notwithstanding the limited time results were excellent — зазвичай після вступної фрази з notwithstanding ставиться кома перед головним реченням."
+      },
+      {
+        "uk": "З огляду на те, що це був її перший іспит, результат справді вражаючий.",
+        "en": "Seeing that this was her first exam, the result is truly impressive.",
+        "acceptableVariants": [
+          "Seeing that this was her first exam, the result is truly impressive."
+        ],
+        "hintUk": "Seeing that + речення — ще один формальний синонім 'given that/since'.",
+        "commonMistakeUk": "Seeing as that this was her first exam — формальний варіант тут — seeing that (без as)."
+      },
+      {
+        "uk": "Якщо вже на те пішло, вона цього місяця практикувалась навіть більше, ніж зазвичай.",
+        "en": "If anything, she has practised even more than usual this month.",
+        "acceptableVariants": [
+          "If anything, she has practised even more than usual this month."
+        ],
+        "hintUk": "If anything + Present Perfect — уточнення, що ситуація насправді 'ще більше', ніж очікувалось.",
+        "commonMistakeUk": "If anything, she practised even more than usual this month — для акценту на зв'язку з теперішнім (досі триває цей місяць) тут доречніший Present Perfect (has practised)."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Her speaking skills have improved, whereas her grammar remains a weak point.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Albeit slowly, she is making progress every week.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Given that she has little time, she is achieving very good results.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Notwithstanding the difficulties, she didn't give up on her studies.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "This method works, insofar as the student practises daily.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "She can't even remember five new words, let alone a grammar rule.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "If anything, this lesson turned out to be easier than I expected.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Her writing is very clear, while her spoken English still needs work.",
+        "difficulty": "easy"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши короткий офіційний відгук про свій прогрес у навчанні (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (whereas/while, albeit, given that, notwithstanding, insofar as/in that, let alone, if anything).",
+      "promptEn": "Write a short formal comment on your learning progress (4-6 sentences), using at least two structures from this lesson (whereas/while, albeit, given that, notwithstanding, insofar as/in that, let alone, if anything).",
+      "minWords": 60,
+      "exampleAnswerEn": "Given that I only started this course a few months ago, my progress has been significant. My speaking has improved a lot, whereas my writing still needs more practice. Notwithstanding the occasional difficult lesson, I haven't missed a single week. If anything, I'm more motivated now than when I started, and I can discuss topics I couldn't even mention before, let alone explain in detail."
+    }
   }
 ]

@@ -62,6 +62,16 @@ describe("units content", () => {
     }
   });
 
+  it("has at least 5 full C1 units with 12 sentenceConstructor / 8 dictation items (Q7 done, Q8-Q9 add the rest)", () => {
+    const c1 = units.filter((u) => u.level === "C1");
+    expect(c1.length, "C1 units").toBeGreaterThanOrEqual(5);
+    for (const u of c1) {
+      expect(u.status, `${u.id} status`).toBe("full");
+      expect(u.sentenceConstructor?.length, `${u.id} sentenceConstructor`).toBe(12);
+      expect(u.dictation?.length, `${u.id} dictation`).toBe(8);
+    }
+  });
+
   it("no unit has fewer than 8 vocabulary items when status is full", () => {
     for (const u of units) {
       if (u.status === "full") {
