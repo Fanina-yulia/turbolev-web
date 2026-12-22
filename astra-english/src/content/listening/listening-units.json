@@ -1,0 +1,61 @@
+[
+  {
+    "id": "la2-01",
+    "level": "A2",
+    "title": "Ordering a coffee",
+    "titleUk": "Замовлення кави",
+    "topic": "ordering food and drinks in a cafe",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        { "id": "barista", "nameUk": "Бариста" },
+        { "id": "customer", "nameUk": "Клієнтка" }
+      ],
+      "lines": [
+        { "speakerId": "barista", "en": "Hi! What would you like to drink?" },
+        { "speakerId": "customer", "en": "A small coffee, please." },
+        { "speakerId": "barista", "en": "Would you like milk or sugar?" },
+        { "speakerId": "customer", "en": "Just a little milk, no sugar." },
+        { "speakerId": "barista", "en": "That's three dollars, please." },
+        { "speakerId": "customer", "en": "Here you are. Thank you!" }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що замовляє клієнтка?",
+        "options": ["Великий чай", "Маленьку каву", "Велику каву з цукром", "Сік"],
+        "correctIndex": 1,
+        "explanationUk": "Клієнтка каже: «A small coffee, please» — маленьку каву."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "A small ___, please. That's three ___, please.",
+        "gaps": [
+          { "answers": ["coffee"], "hintUk": "Напій, який замовляє клієнтка." },
+          { "answers": ["dollars"], "hintUk": "Валюта, якою платять у діалозі." }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "That's three dollars, please."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Клієнтка просить багато цукру.",
+        "answer": false,
+        "explanationUk": "Вона каже «no sugar» — без цукру, лише трохи молока."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи своїми словами, що сталося в кав'ярні.",
+        "keyPointsUk": [
+          "Клієнтка замовила маленьку каву",
+          "Вона попросила трохи молока, без цукру",
+          "Кава коштувала три долари"
+        ]
+      }
+    ]
+  }
+]
