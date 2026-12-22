@@ -10800,5 +10800,1135 @@
       "minWords": 60,
       "exampleAnswerEn": "Given that I only started this course a few months ago, my progress has been significant. My speaking has improved a lot, whereas my writing still needs more practice. Notwithstanding the occasional difficult lesson, I haven't missed a single week. If anything, I'm more motivated now than when I started, and I can discuss topics I couldn't even mention before, let alone explain in detail."
     }
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "title": "Having finished, I felt relieved — advanced participle clauses",
+    "titleUk": "Дієприкметникові звороти для часу, причини та результату",
+    "goal": "Use present, perfect and passive participle clauses to express time, reason, sequence and result more concisely and formally than full clauses with because/after/and so.",
+    "grammarFocus": [
+      "Present participle (-ing) clause for reason or simultaneous action: Feeling tired, she went to bed early.",
+      "Perfect participle clause (Having + past participle) for an action completed before another: Having finished her homework, she watched TV.",
+      "Negative participle clauses: 'not' goes before the participle — Not having studied, she failed the test.",
+      "Passive participle clause (Being + past participle / past participle alone): Asked about her plans, she smiled.",
+      "Participle clause at the end of a sentence for result: ..., leaving her exhausted / ..., making the lesson more interesting."
+    ],
+    "vocabulary": [
+      {
+        "word": "exhausted",
+        "translationUk": "виснажений",
+        "exampleEn": "She was exhausted after the long exam."
+      },
+      {
+        "word": "relieved",
+        "translationUk": "з полегшенням",
+        "exampleEn": "Having finished the test, she felt relieved."
+      },
+      {
+        "word": "determined",
+        "translationUk": "рішучий, сповнений рішучості",
+        "exampleEn": "She is determined to improve her English this year."
+      },
+      {
+        "word": "astonished",
+        "translationUk": "здивований, вражений",
+        "exampleEn": "Astonished by his question, she paused for a moment."
+      },
+      {
+        "word": "overwhelmed",
+        "translationUk": "приголомшений (кількістю чогось)",
+        "exampleEn": "She felt overwhelmed by all the new vocabulary at first."
+      },
+      {
+        "word": "reluctant",
+        "translationUk": "неохочий",
+        "exampleEn": "He was reluctant to speak in front of the class."
+      },
+      {
+        "word": "drained",
+        "translationUk": "виснажений, спустошений",
+        "exampleEn": "The long lesson left her feeling drained."
+      },
+      {
+        "word": "startled",
+        "translationUk": "приголомшений, зляканий несподіванкою",
+        "exampleEn": "Startled by the news, she sat down and cried."
+      },
+      {
+        "word": "encouraged",
+        "translationUk": "підбадьорений",
+        "exampleEn": "Encouraged by her teacher, she decided to try again."
+      },
+      {
+        "word": "persistent",
+        "translationUk": "наполегливий, завзятий",
+        "exampleEn": "Being persistent, she practised every day despite the difficulties."
+      }
+    ],
+    "scenario": "Ти описуєш події свого дня чи коротку історію, використовуючи дієприкметникові звороти (Having + дієслово, Being + дієслово, -ing-звороти) замість повних речень з because/after/and so, щоб писати стисліше й формальніше, як у книжках чи статтях.",
+    "successCriteria": [
+      "Будує -ing-зворот на початку речення для причини чи одночасної дії",
+      "Будує 'Having + past participle' зворот для дії, що сталася раніше за іншу",
+      "Правильно розташовує 'not' у заперечному дієприкметниковому звороті (Not having...)",
+      "Будує пасивний дієприкметниковий зворот (Being + past participle / сам past participle)",
+      "Використовує дієприкметниковий зворот у кінці речення для результату (leaving her..., making it...)",
+      "Розрізняє, коли дієприкметниковий зворот природний, а коли краще повне речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Закінчивши домашнє завдання, вона подивилась телевізор.",
+        "en": "Having finished her homework, she watched TV.",
+        "acceptableVariants": [
+          "Having finished her homework, she watched TV."
+        ],
+        "hintUk": "Having + past participle — дія, що сталася РАНІШЕ за іншу дію в реченні.",
+        "commonMistakeUk": "Finishing her homework, she watched TV. — для дії, завершеної до іншої, краще perfect participle (Having finished), а не просто -ing (Finishing), бо тут важлива послідовність."
+      },
+      {
+        "uk": "Відчуваючи втому, вона лягла спати рано.",
+        "en": "Feeling tired, she went to bed early.",
+        "acceptableVariants": [
+          "Feeling tired, she went to bed early."
+        ],
+        "hintUk": "-ing-зворот на початку речення — причина чи одночасна дія, коротший варіант 'Because she felt tired'.",
+        "commonMistakeUk": "Feeling tired, she has gone to bed early. — у головному реченні тут природніше Past Simple (went), бо йдеться про одноразову минулу подію."
+      },
+      {
+        "uk": "Не вивчивши матеріал, вона провалила тест.",
+        "en": "Not having studied, she failed the test.",
+        "acceptableVariants": [
+          "Not having studied, she failed the test."
+        ],
+        "hintUk": "Not стоїть ПЕРЕД дієприкметниковим зворотом: Not having + past participle.",
+        "commonMistakeUk": "Having not studied, she failed the test. — not має стояти перед having, а не після нього: Not having studied."
+      },
+      {
+        "uk": "Здивована його запитанням, вона трохи помовчала.",
+        "en": "Astonished by his question, she paused for a moment.",
+        "acceptableVariants": [
+          "Astonished by his question, she paused for a moment."
+        ],
+        "hintUk": "Past participle (пасивне значення) на початку речення — скорочення 'Because/As she was astonished...'.",
+        "commonMistakeUk": "Astonishing by his question, she paused — тут пасивне значення (її здивували), тому потрібен past participle (astonished), а не -ing (astonishing)."
+      },
+      {
+        "uk": "Будучи впевненою у відповіді, вона підняла руку.",
+        "en": "Being confident about the answer, she raised her hand.",
+        "acceptableVariants": [
+          "Being confident about the answer, she raised her hand."
+        ],
+        "hintUk": "Being + прикметник/past participle — формальний спосіб сказати 'Because she was...'.",
+        "commonMistakeUk": "Been confident about the answer, she raised her hand. — потрібна форма being (дієприкметник), а не been."
+      },
+      {
+        "uk": "Попрацювавши наполегливо весь семестр, вона значно покращила свою англійську.",
+        "en": "Having worked hard all semester, she improved her English a lot.",
+        "acceptableVariants": [
+          "Having worked hard all semester, she improved her English a lot."
+        ],
+        "hintUk": "Having + past participle для тривалої завершеної дії перед результатом у головному реченні.",
+        "commonMistakeUk": "Having work hard all semester — після having потрібен past participle (worked), а не базова форма (work)."
+      },
+      {
+        "uk": "Запитана про свої плани, вона посміхнулась і нічого не сказала.",
+        "en": "Asked about her plans, she smiled and said nothing.",
+        "acceptableVariants": [
+          "Asked about her plans, she smiled and said nothing."
+        ],
+        "hintUk": "Past participle (asked) — скорочена пасивна конструкція 'When/As she was asked...'.",
+        "commonMistakeUk": "Asking about her plans, she smiled — її запитали (пасивне значення), тому потрібен past participle (asked), а не активний -ing (asking)."
+      },
+      {
+        "uk": "Урок був дуже складним, через що вона почувалась виснаженою.",
+        "en": "The lesson was extremely difficult, leaving her drained.",
+        "acceptableVariants": [
+          "The lesson was extremely difficult, leaving her drained."
+        ],
+        "hintUk": "Дієприкметниковий зворот у КІНЦІ речення (leaving...) описує результат попередньої частини.",
+        "commonMistakeUk": "The lesson was extremely difficult, left her drained — для результату в кінці речення потрібен -ing (leaving), а не past participle (left)."
+      },
+      {
+        "uk": "Не маючи досвіду в публічних виступах, вона дуже нервувала.",
+        "en": "Not having any experience in public speaking, she was very nervous.",
+        "acceptableVariants": [
+          "Not having any experience in public speaking, she was very nervous."
+        ],
+        "hintUk": "Not having + іменник — заперечний дієприкметниковий зворот зі значенням 'because she didn't have'.",
+        "commonMistakeUk": "Not have any experience in public speaking — після not having йде форма have (сам дієприкметник), а not have граматично неправильно тут."
+      },
+      {
+        "uk": "Приголомшена новиною, вона сіла й заплакала.",
+        "en": "Startled by the news, she sat down and cried.",
+        "acceptableVariants": [
+          "Startled by the news, she sat down and cried."
+        ],
+        "hintUk": "Past participle на початку (startled) — 'Because she was startled by...'.",
+        "commonMistakeUk": "Startling by the news, she sat down — значення пасивне (новина її приголомшила), тому потрібен past participle (startled), не -ing (startling)."
+      },
+      {
+        "uk": "Підбадьорена вчителькою, вона вирішила спробувати ще раз.",
+        "en": "Encouraged by her teacher, she decided to try again.",
+        "acceptableVariants": [
+          "Encouraged by her teacher, she decided to try again."
+        ],
+        "hintUk": "Past participle (encouraged) — пасивне значення 'Because she was encouraged by...'.",
+        "commonMistakeUk": "Encouraging by her teacher, she decided to try again — її підбадьорили (пасив), тому потрібен past participle (encouraged), не -ing (encouraging)."
+      },
+      {
+        "uk": "Будучи наполегливою, вона практикувалась щодня, попри труднощі.",
+        "en": "Being persistent, she practised every day despite the difficulties.",
+        "acceptableVariants": [
+          "Being persistent, she practised every day despite the difficulties."
+        ],
+        "hintUk": "Being + прикметник (persistent) — формальне 'Because she was persistent'.",
+        "commonMistakeUk": "Been persistent, she practised every day — потрібна форма being, а не been, коли зворот означає причину в теперішньому/загальному сенсі."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Having finished her homework, she watched TV.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Not having studied, she failed the test.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Astonished by his question, she paused for a moment.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Being confident about the answer, she raised her hand.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The lesson was extremely difficult, leaving her drained.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Startled by the news, she sat down and cried.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Encouraged by her teacher, she decided to try again.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Being persistent, she practised every day despite the difficulties.",
+        "difficulty": "medium"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши якусь подію зі свого дня чи вигадану історію (4-6 речень), використовуючи щонайменше два дієприкметникові звороти з цього уроку (Having + past participle, Being + прикметник/past participle, -ing-зворот причини, зворот результату в кінці речення).",
+      "promptEn": "Describe an event from your day or a short story (4-6 sentences), using at least two participle clauses from this lesson (Having + past participle, Being + adjective/past participle, -ing clause of reason, result clause at the end of a sentence).",
+      "minWords": 60,
+      "exampleAnswerEn": "Having studied all week, I felt ready for the test. Feeling a bit nervous, I walked into the classroom slowly. Asked about the first question, I almost forgot the answer, but then I remembered everything. The test was long, leaving me quite tired by the end. Encouraged by my results, I decided to keep practising every day."
+    }
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "title": "So difficult was the exam that... — emphatic fronting",
+    "titleUk": "Виносимо прикметник чи обставину на початок речення заради емфази",
+    "goal": "Use fronting with so/such + inversion, and fronted concessive clauses with though/as, to add emphasis and a more formal, literary style.",
+    "grammarFocus": [
+      "So + adjective/adverb + auxiliary + subject + that... (So difficult was the exam that nobody finished it.)",
+      "Such + be + subject + that... (Such was her determination that she never gave up.)",
+      "Fronted concession: adjective/adverb + though + subject + verb (Difficult though it was, she finished it.)",
+      "Fronted concession with as: adjective/adverb + as + subject + verb (Hard as she tried, she couldn't remember.)",
+      "Choosing so (with an adjective/adverb) vs such (with a noun phrase) correctly."
+    ],
+    "vocabulary": [
+      {
+        "word": "determination",
+        "translationUk": "рішучість, наполегливість",
+        "exampleEn": "Such was her determination that she never gave up."
+      },
+      {
+        "word": "exhausting",
+        "translationUk": "виснажливий",
+        "exampleEn": "Exhausting though the test was, she didn't give up."
+      },
+      {
+        "word": "impressive",
+        "translationUk": "вражаючий",
+        "exampleEn": "Her progress this year has been truly impressive."
+      },
+      {
+        "word": "remarkable",
+        "translationUk": "визначний, надзвичайний",
+        "exampleEn": "She has made remarkable progress in just a few months."
+      },
+      {
+        "word": "intense",
+        "translationUk": "інтенсивний, напружений",
+        "exampleEn": "The competition was intense, but she stayed focused."
+      },
+      {
+        "word": "overwhelming",
+        "translationUk": "приголомшливий (за масштабом/силою)",
+        "exampleEn": "The support from her classmates was overwhelming."
+      },
+      {
+        "word": "admirable",
+        "translationUk": "гідний захоплення",
+        "exampleEn": "Her patience with difficult grammar is admirable."
+      },
+      {
+        "word": "demanding",
+        "translationUk": "вимогливий",
+        "exampleEn": "Demanding as she was, the students respected their teacher."
+      },
+      {
+        "word": "flawless",
+        "translationUk": "бездоганний",
+        "exampleEn": "So flawless was her performance that everyone gave a standing ovation."
+      },
+      {
+        "word": "astounding",
+        "translationUk": "приголомшливий, вражаючий",
+        "exampleEn": "Such was her astounding progress that the school newspaper wrote about her."
+      }
+    ],
+    "scenario": "Ти пишеш більш літературний, емфатичний опис події чи досягнення, виносячи прикметник чи обставину на початок речення (So..., Such..., Difficult though...) замість звичайного порядку слів, щоб звучати виразніше й формальніше.",
+    "successCriteria": [
+      "Будує so + прикметник + допоміжне дієслово + підмет + that (інверсія після so)",
+      "Будує such + be + підмет + that",
+      "Будує фронтову концесію з though (Difficult though it was, ...)",
+      "Будує фронтову концесію з as (Hard as she tried, ...)",
+      "Розрізняє so (з прикметником/прислівником) і such (з іменником чи іменниковою фразою)",
+      "Правильно вживає інверсію допоміжного дієслова після so/such на початку речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Іспит був настільки складним, що ніхто не закінчив його вчасно.",
+        "en": "So difficult was the exam that nobody finished it on time.",
+        "acceptableVariants": [
+          "So difficult was the exam that nobody finished it on time."
+        ],
+        "hintUk": "So + прикметник + was + підмет — інверсія порядку слів після So на початку речення.",
+        "commonMistakeUk": "So difficult the exam was that nobody finished it — після So + прикметник допоміжне дієслово йде ПЕРЕД підметом (was the exam), а не після."
+      },
+      {
+        "uk": "Її рішучість була настільки великою, що вона ніколи не здавалась.",
+        "en": "Such was her determination that she never gave up.",
+        "acceptableVariants": [
+          "Such was her determination that she never gave up."
+        ],
+        "hintUk": "Such + was + підмет + that — емфатичний зворот з іменником-абстракцією (determination).",
+        "commonMistakeUk": "So was her determination that she never gave up — з іменником (determination) вживається Such, а не So; So вживається з прикметником/прислівником."
+      },
+      {
+        "uk": "Хоч це й було важко, вона закінчила проєкт вчасно.",
+        "en": "Difficult though it was, she finished the project on time.",
+        "acceptableVariants": [
+          "Difficult though it was, she finished the project on time."
+        ],
+        "hintUk": "Прикметник + though + підмет + дієслово — фронтова концесія зі значенням 'Although it was difficult'.",
+        "commonMistakeUk": "Though difficult it was, she finished the project — у фронтовій концесії прикметник ставиться ПЕРЕД though (Difficult though), а не після нього."
+      },
+      {
+        "uk": "Як би наполегливо вона не намагалась, вона не могла згадати це слово.",
+        "en": "Hard as she tried, she couldn't remember the word.",
+        "acceptableVariants": [
+          "Hard as she tried, she couldn't remember the word."
+        ],
+        "hintUk": "Прислівник + as + підмет + дієслово — ще один варіант фронтової концесії зі значенням 'although'.",
+        "commonMistakeUk": "As hard she tried, she couldn't remember the word — прислівник/прикметник ставиться перед as (Hard as), а не після as."
+      },
+      {
+        "uk": "Урок був настільки захопливим, що час минув непомітно.",
+        "en": "So absorbing was the lesson that time flew by unnoticed.",
+        "acceptableVariants": [
+          "So absorbing was the lesson that time flew by unnoticed."
+        ],
+        "hintUk": "So + прикметник + was + підмет + that — ще один приклад інверсії для емфатичного результату.",
+        "commonMistakeUk": "So absorbing the lesson was that time flew by — порядок слів після So має бути was the lesson, а не the lesson was."
+      },
+      {
+        "uk": "Її прогрес був настільки вражаючим, що навіть вчителька здивувалась.",
+        "en": "Such was her progress that even the teacher was amazed.",
+        "acceptableVariants": [
+          "Such was her progress that even the teacher was amazed."
+        ],
+        "hintUk": "Such + was + іменникова фраза (her progress) + that.",
+        "commonMistakeUk": "Such her progress was that even the teacher was amazed — потрібен порядок Such was her progress, а не Such her progress was."
+      },
+      {
+        "uk": "Хоч тест і був виснажливим, вона не здалась.",
+        "en": "Exhausting though the test was, she didn't give up.",
+        "acceptableVariants": [
+          "Exhausting though the test was, she didn't give up."
+        ],
+        "hintUk": "Прикметник (exhausting) + though + the test + was — конструкція для контрасту/концесії.",
+        "commonMistakeUk": "Though exhausting the test was, she didn't give up — прикметник має стояти перед though (Exhausting though), а не після though."
+      },
+      {
+        "uk": "Наскільки б не було складно, вона продовжувала практикуватись.",
+        "en": "Difficult as it was, she kept on practising.",
+        "acceptableVariants": [
+          "Difficult as it was, she kept on practising."
+        ],
+        "hintUk": "Difficult as it was — ще один приклад прикметник + as для концесії.",
+        "commonMistakeUk": "As difficult it was, she kept on practising — правильний порядок — Difficult as it was, а не As difficult it was."
+      },
+      {
+        "uk": "Такими вражаючими були її результати, що батьки влаштували маленьке свято.",
+        "en": "Such were her results that her parents threw a small celebration.",
+        "acceptableVariants": [
+          "Such were her results that her parents threw a small celebration."
+        ],
+        "hintUk": "Such + were + підмет у множині (her results) + that.",
+        "commonMistakeUk": "Such was her results that her parents threw a celebration — з підметом у множині (results) потрібне were, а не was."
+      },
+      {
+        "uk": "Настільки бездоганним був її виступ, що всі аплодували стоячи.",
+        "en": "So flawless was her performance that everyone gave a standing ovation.",
+        "acceptableVariants": [
+          "So flawless was her performance that everyone gave a standing ovation."
+        ],
+        "hintUk": "So + прикметник (flawless) + was + підмет — емфатичний результат.",
+        "commonMistakeUk": "So flawlessly was her performance that everyone applauded — тут описується performance (іменник), тому потрібен прикметник flawless, а не прислівник flawlessly."
+      },
+      {
+        "uk": "Якою б вимогливою не була вчителька, учні її поважали.",
+        "en": "Demanding as she was, the students respected their teacher.",
+        "acceptableVariants": [
+          "Demanding as she was, the students respected their teacher."
+        ],
+        "hintUk": "Прикметник (demanding) + as + підмет + was — концесія ('Although she was demanding').",
+        "commonMistakeUk": "As demanding she was, the students respected their teacher — потрібен порядок Demanding as she was, прикметник перед as."
+      },
+      {
+        "uk": "Таким приголомшливим був її прогрес за рік, що про неї написали в шкільній газеті.",
+        "en": "Such was her astounding progress over the year that the school newspaper wrote about her.",
+        "acceptableVariants": [
+          "Such was her astounding progress over the year that the school newspaper wrote about her."
+        ],
+        "hintUk": "Such + was + іменникова фраза (her astounding progress) + that — для сильної емфази досягнення.",
+        "commonMistakeUk": "Such was astounding her progress — прикметник (astounding) має стояти перед іменником progress, а не окремо після was."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "So difficult was the exam that nobody finished it on time.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Such was her determination that she never gave up.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Difficult though it was, she finished the project on time.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Hard as she tried, she couldn't remember the word.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Exhausting though the test was, she didn't give up.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "So flawless was her performance that everyone gave a standing ovation.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Demanding as she was, the students respected their teacher.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Such were her results that her parents threw a small celebration.",
+        "difficulty": "medium"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши якесь своє досягнення чи складну ситуацію (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (So... that, Such... that, прикметник + though/as для концесії).",
+      "promptEn": "Describe an achievement or a difficult situation of yours (4-6 sentences), using at least two structures from this lesson (So... that, Such... that, adjective + though/as for concession).",
+      "minWords": 60,
+      "exampleAnswerEn": "So nervous was I before the exam that I could barely sleep. Difficult though the questions were, I managed to answer most of them. Such was my relief afterwards that I called my mum immediately. Demanding as the course is, I'm proud of how far I've come this year."
+    }
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "title": "I think so, and so do I — ellipsis and substitution",
+    "titleUk": "Еліпсис і заміна слів, щоб уникнути повторень у формальному мовленні",
+    "goal": "Avoid repeating whole clauses by using substitution (so/not, do so, that of, those of) and ellipsis (omitting repeated words) in a natural, more advanced style.",
+    "grammarFocus": [
+      "so/not after verbs of opinion: think, hope, believe, expect, suppose (I think so. / I hope not.)",
+      "so/neither/nor + inverted auxiliary for agreement (So do I. / Neither have I. / Nor does she.)",
+      "do so / did so as a substitute for a repeated verb phrase (He asked her to leave, and she did so immediately.)",
+      "that of / those of to avoid repeating a noun in comparisons (milder than that of my hometown).",
+      "Ellipsis after an auxiliary verb or to, omitting words already clear from context (She wanted to go, but couldn't.)"
+    ],
+    "vocabulary": [
+      {
+        "word": "agreement",
+        "translationUk": "згода",
+        "exampleEn": "They reached an agreement after a short discussion."
+      },
+      {
+        "word": "repetition",
+        "translationUk": "повторення",
+        "exampleEn": "Good learners aren't afraid of repetition."
+      },
+      {
+        "word": "substitute",
+        "translationUk": "замінник; замінювати",
+        "exampleEn": "You can use 'so' as a substitute for the whole clause."
+      },
+      {
+        "word": "comparison",
+        "translationUk": "порівняння",
+        "exampleEn": "In comparison with last year, her writing is much stronger."
+      },
+      {
+        "word": "hometown",
+        "translationUk": "рідне місто",
+        "exampleEn": "The climate here is much milder than that of my hometown."
+      },
+      {
+        "word": "climate",
+        "translationUk": "клімат",
+        "exampleEn": "The climate here is much milder than that of my hometown."
+      },
+      {
+        "word": "immediately",
+        "translationUk": "негайно, одразу",
+        "exampleEn": "She asked him to leave, and he did so immediately."
+      },
+      {
+        "word": "request",
+        "translationUk": "прохання; просити",
+        "exampleEn": "He made a polite request for more time."
+      },
+      {
+        "word": "achievement",
+        "translationUk": "досягнення",
+        "exampleEn": "Her achievements are impressive, and so are her sister's."
+      },
+      {
+        "word": "opinion",
+        "translationUk": "думка",
+        "exampleEn": "I think so, but it's just my opinion."
+      }
+    ],
+    "scenario": "Ти порівнюєш свою думку, досвід чи результати з думкою чи досвідом когось іншого (вчительки, подруги, сім'ї), уникаючи повторення тих самих слів — використовуючи so/neither/nor, do so, that of/those of та еліпсис.",
+    "successCriteria": [
+      "Вживає so/not після дієслів думки (think so, hope not)",
+      "Будує згоду через So + інверсія (So do I) і заперечну згоду через Neither/Nor + інверсія",
+      "Використовує do so як заміну повторюваної дієслівної фрази",
+      "Вживає that of/those of, щоб не повторювати іменник у порівнянні",
+      "Правильно опускає повторювані слова після допоміжного дієслова чи to (еліпсис)",
+      "Обирає правильну форму допоміжного дієслова (do/does/did/have/can...) відповідно до часу й особи"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "— Ти думаєш, що вона складе іспит? — Я так думаю.",
+        "en": "\"Do you think she'll pass the exam?\" \"I think so.\"",
+        "acceptableVariants": [
+          "\"Do you think she'll pass the exam?\" \"I think so.\""
+        ],
+        "hintUk": "think so — замінює цілу пропозицію 'that she'll pass the exam', щоб не повторювати її.",
+        "commonMistakeUk": "I think that. — у цьому значенні вживається think so, а не think that, коли ми замінюємо попереднє твердження."
+      },
+      {
+        "uk": "— Буде дощ? — Сподіваюсь, що ні.",
+        "en": "\"Will it rain?\" \"I hope not.\"",
+        "acceptableVariants": [
+          "\"Will it rain?\" \"I hope not.\""
+        ],
+        "hintUk": "hope not — заперечна заміна цілого речення 'that it won't rain'.",
+        "commonMistakeUk": "I don't hope so. — для заперечення після hope природна форма I hope not, а не I don't hope so."
+      },
+      {
+        "uk": "Вона любить читати, і я теж.",
+        "en": "She likes reading, and so do I.",
+        "acceptableVariants": [
+          "She likes reading, and so do I."
+        ],
+        "hintUk": "So + допоміжне дієслово + підмет — для згоди в ствердних реченнях (теж так).",
+        "commonMistakeUk": "She likes reading, and so I do. — після So порядок слів обертається: допоміжне дієслово йде ПЕРЕД підметом (so do I), а не після."
+      },
+      {
+        "uk": "Він не любить рано вставати, і я теж не люблю.",
+        "en": "He doesn't like getting up early, and neither do I.",
+        "acceptableVariants": [
+          "He doesn't like getting up early, and neither do I."
+        ],
+        "hintUk": "Neither/Nor + допоміжне дієслово + підмет — для згоди в заперечних реченнях.",
+        "commonMistakeUk": "He doesn't like getting up early, and I don't neither. — потрібна конструкція neither do I (на початку), а не I don't neither."
+      },
+      {
+        "uk": "Вона попросила його вийти, і він одразу це зробив.",
+        "en": "She asked him to leave, and he did so immediately.",
+        "acceptableVariants": [
+          "She asked him to leave, and he did so immediately."
+        ],
+        "hintUk": "did so — замінює повторювану дієслівну фразу 'left the room', щоб уникнути повторення.",
+        "commonMistakeUk": "She asked him to leave, and he did it so immediately. — правильна фіксована фраза тут did so, а не did it so."
+      },
+      {
+        "uk": "Клімат тут набагато м'якший, ніж клімат мого рідного міста.",
+        "en": "The climate here is much milder than that of my hometown.",
+        "acceptableVariants": [
+          "The climate here is much milder than that of my hometown."
+        ],
+        "hintUk": "that of + іменник — замінює повторюваний іменник (climate) у порівнянні.",
+        "commonMistakeUk": "The climate here is much milder than the climate of my hometown. — природніше замінити повторюваний іменник на that of, а не повторювати the climate."
+      },
+      {
+        "uk": "Її оцінки кращі, ніж оцінки її брата.",
+        "en": "Her grades are better than those of her brother.",
+        "acceptableVariants": [
+          "Her grades are better than those of her brother."
+        ],
+        "hintUk": "those of — множина від that of, для повторюваного іменника у множині (grades).",
+        "commonMistakeUk": "Her grades are better than that of her brother. — grades у множині, тому потрібне those of, а не that of (однина)."
+      },
+      {
+        "uk": "Вона хотіла піти на вечірку, але не змогла.",
+        "en": "She wanted to go to the party, but she couldn't.",
+        "acceptableVariants": [
+          "She wanted to go to the party, but she couldn't."
+        ],
+        "hintUk": "Еліпсис після модального дієслова (couldn't) — не повторюємо 'go to the party' вдруге.",
+        "commonMistakeUk": "She wanted to go to the party, but she couldn't go to the party. — природніше й коротше опустити повторювану частину: but she couldn't."
+      },
+      {
+        "uk": "Він уміє грати на гітарі, і вона теж уміє.",
+        "en": "He can play the guitar, and so can she.",
+        "acceptableVariants": [
+          "He can play the guitar, and so can she."
+        ],
+        "hintUk": "So + can + підмет — та сама структура, що so do I, але з модальним дієсловом can.",
+        "commonMistakeUk": "He can play the guitar, and she can so. — порядок слів тут So can she (на початку), а не she can so."
+      },
+      {
+        "uk": "— Ти ж не забудеш подзвонити мені? — Звісно, не забуду.",
+        "en": "\"You won't forget to call me, will you?\" \"Of course I won't.\"",
+        "acceptableVariants": [
+          "\"You won't forget to call me, will you?\" \"Of course I won't.\""
+        ],
+        "hintUk": "I won't — еліпсис, опускаємо повторюване 'forget to call you', залишається лише допоміжне дієслово.",
+        "commonMistakeUk": "Of course I won't forget to call you you. — коротка природна відповідь тут просто I won't, без повторення всієї фрази."
+      },
+      {
+        "uk": "Її досягнення вражають, і досягнення її сестри також вражають.",
+        "en": "Her achievements are impressive, and so are her sister's.",
+        "acceptableVariants": [
+          "Her achievements are impressive, and so are her sister's."
+        ],
+        "hintUk": "So + are + підмет — згода/подібність, допоміжне дієслово узгоджується з часом (are, бо Present Simple з be).",
+        "commonMistakeUk": "Her achievements are impressive, and so her sister's are. — правильний порядок — so are her sister's, з інверсією після so."
+      },
+      {
+        "uk": "— Ви вже закінчили проєкт? — Ми саме це й робимо.",
+        "en": "\"Have you finished the project?\" \"We're doing so right now.\"",
+        "acceptableVariants": [
+          "\"Have you finished the project?\" \"We're doing so right now.\""
+        ],
+        "hintUk": "doing so — замінює повторювану дієслівну фразу 'finishing the project' у теперішньому тривалому часі.",
+        "commonMistakeUk": "We're doing it so right now. — фіксована форма тут doing so, без it перед so."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "I think so.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "She likes reading, and so do I.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He doesn't like getting up early, and neither do I.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She asked him to leave, and he did so immediately.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The climate here is much milder than that of my hometown.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Her grades are better than those of her brother.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He can play the guitar, and so can she.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Her achievements are impressive, and so are her sister's.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Порівняй себе з кимось (другом, однокласником, сестрою/братом) або опиши коротку розмову-згоду (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (so do I / neither do I, do so, that of/those of, еліпсис після допоміжного дієслова).",
+      "promptEn": "Compare yourself to someone (a friend, classmate, sibling) or describe a short conversation of agreement (4-6 sentences), using at least two structures from this lesson (so do I / neither do I, do so, that of/those of, ellipsis after an auxiliary verb).",
+      "minWords": 60,
+      "exampleAnswerEn": "My best friend loves watching films, and so do I. She doesn't enjoy sports much, and neither do I, to be honest. Her English is better than that of most people in our class, and so is her French. When our teacher asks us to practise at home, we both do so every single day."
+    }
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "title": "This essay needs rewriting — passive gerund structures",
+    "titleUk": "Пасивний герундій після need/want/deserve/require та вислови з -ing зі значенням 'треба зробити'",
+    "goal": "Use the passive gerund (need/want/deserve/require + -ing) and related -ing structures (there's no + -ing, it's no use/good + -ing, can't help + -ing) to express obligation, impossibility and futility more naturally.",
+    "grammarFocus": [
+      "need + -ing = need to be + past participle (This essay needs rewriting = needs to be rewritten.)",
+      "deserve/require + -ing with the same passive meaning (Her work deserves praising. / The engine requires checking.)",
+      "There's no + -ing for impossibility or obviousness (There's no denying that she has improved.)",
+      "It's no use / It's no good + -ing for futility (It's no use arguing with her.)",
+      "can't help + -ing, meaning 'can't avoid or resist' (I can't help feeling nervous before exams.)"
+    ],
+    "vocabulary": [
+      {
+        "word": "rewrite",
+        "translationUk": "переписувати",
+        "exampleEn": "This essay needs rewriting before the deadline."
+      },
+      {
+        "word": "praise",
+        "translationUk": "похвала; хвалити",
+        "exampleEn": "Her work deserves praising."
+      },
+      {
+        "word": "deny",
+        "translationUk": "заперечувати",
+        "exampleEn": "There's no denying that she has improved a lot."
+      },
+      {
+        "word": "argue",
+        "translationUk": "сперечатися",
+        "exampleEn": "It's no use arguing with her about it."
+      },
+      {
+        "word": "avoidable",
+        "translationUk": "такий, якого можна уникнути",
+        "exampleEn": "That mistake was completely avoidable."
+      },
+      {
+        "word": "improvement",
+        "translationUk": "покращення",
+        "exampleEn": "There's no denying that her improvement this term is huge."
+      },
+      {
+        "word": "mistake",
+        "translationUk": "помилка",
+        "exampleEn": "It's no good worrying about a mistake you can't fix anymore."
+      },
+      {
+        "word": "feedback",
+        "translationUk": "зворотний зв'язок",
+        "exampleEn": "Her feedback deserves considering seriously."
+      },
+      {
+        "word": "nervous",
+        "translationUk": "нервовий, схвильований",
+        "exampleEn": "I can't help feeling nervous before exams."
+      },
+      {
+        "word": "pointless",
+        "translationUk": "безглуздий, марний",
+        "exampleEn": "Arguing about it now feels pointless."
+      }
+    ],
+    "scenario": "Ти обговорюєш роботу над чимось (есе, проєкт, кімната), використовуючи пасивний герундій (needs doing) і пов'язані вислови (there's no denying, it's no use, can't help) замість повних пасивних речень.",
+    "successCriteria": [
+      "Будує need/deserve/require + -ing зі значенням пасивного обов'язку",
+      "Розуміє, що need + -ing = need to be + past participle (однакове значення)",
+      "Будує There's no + -ing для неможливості/очевидності",
+      "Будує It's no use/no good + -ing для марності дії",
+      "Будує can't help + -ing зі значенням 'не може втриматись/уникнути'",
+      "Обирає правильну форму -ing (не плутає з to-infinitive) після цих виразів"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Це есе потребує переписування.",
+        "en": "This essay needs rewriting.",
+        "acceptableVariants": [
+          "This essay needs rewriting."
+        ],
+        "hintUk": "need + -ing = пасивне значення 'needs to be rewritten'.",
+        "commonMistakeUk": "This essay needs to rewrite. — у пасивному значенні потрібно needs rewriting або needs to be rewritten, а не needs to rewrite (активне значення)."
+      },
+      {
+        "uk": "Її робота заслуговує на похвалу.",
+        "en": "Her work deserves praising.",
+        "acceptableVariants": [
+          "Her work deserves praising."
+        ],
+        "hintUk": "deserve + -ing — пасивне значення 'deserves to be praised'.",
+        "commonMistakeUk": "Her work deserves to praising. — після deserves вживається або -ing (deserves praising), або to be + past participle, але не змішана форма to praising."
+      },
+      {
+        "uk": "Цей двигун потребує перевірки.",
+        "en": "The engine requires checking.",
+        "acceptableVariants": [
+          "The engine requires checking."
+        ],
+        "hintUk": "require + -ing — те саме пасивне значення, що й need + -ing.",
+        "commonMistakeUk": "The engine requires to check. — require у цьому пасивному значенні супроводжується -ing (checking), а не to + base form."
+      },
+      {
+        "uk": "Немає сенсу заперечувати, що вона дуже покращилась.",
+        "en": "There's no denying that she has improved a lot.",
+        "acceptableVariants": [
+          "There's no denying that she has improved a lot."
+        ],
+        "hintUk": "There's no + -ing — фіксована конструкція для 'неможливо заперечити/очевидно'.",
+        "commonMistakeUk": "There's no deny that she has improved — після There's no потрібна -ing форма (denying), а не базова форма дієслова."
+      },
+      {
+        "uk": "Немає сенсу сперечатися з нею про це.",
+        "en": "It's no use arguing with her about it.",
+        "acceptableVariants": [
+          "It's no use arguing with her about it."
+        ],
+        "hintUk": "It's no use + -ing — марність дії ('немає сенсу...').",
+        "commonMistakeUk": "It's no use to argue with her — після it's no use/good природна форма -ing (arguing), а не to-infinitive."
+      },
+      {
+        "uk": "Я не можу втриматись від нервування перед іспитами.",
+        "en": "I can't help feeling nervous before exams.",
+        "acceptableVariants": [
+          "I can't help feeling nervous before exams."
+        ],
+        "hintUk": "can't help + -ing — 'не можу уникнути/втриматись'.",
+        "commonMistakeUk": "I can't help to feel nervous before exams — після can't help потрібна -ing форма (feeling), а не to-infinitive."
+      },
+      {
+        "uk": "Ця кімната потребує прибирання.",
+        "en": "This room needs cleaning.",
+        "acceptableVariants": [
+          "This room needs cleaning."
+        ],
+        "hintUk": "need + -ing (ще один приклад) — повсякденне побутове значення, так само пасивне.",
+        "commonMistakeUk": "This room needs clean. — потрібна -ing форма (cleaning) після need у цьому значенні, а не базова форма дієслова."
+      },
+      {
+        "uk": "Немає сенсу вгадувати, що вона скаже далі.",
+        "en": "There's no telling what she'll say next.",
+        "acceptableVariants": [
+          "There's no telling what she'll say next."
+        ],
+        "hintUk": "There's no telling — фіксований вислів 'неможливо передбачити/дізнатись заздалегідь'.",
+        "commonMistakeUk": "There's no to tell what she'll say next — вислів фіксований саме з -ing (telling), без to перед ним."
+      },
+      {
+        "uk": "Її зворотний зв'язок заслуговує на серйозне обдумування.",
+        "en": "Her feedback deserves considering seriously.",
+        "acceptableVariants": [
+          "Her feedback deserves considering seriously."
+        ],
+        "hintUk": "deserve + -ing + прислівник (seriously) — додаємо деталь до пасивного значення.",
+        "commonMistakeUk": "Her feedback deserves consider seriously — після deserves потрібна -ing форма (considering), а не базова форма."
+      },
+      {
+        "uk": "Немає сенсу хвилюватися про помилку, яку вже не виправити.",
+        "en": "It's no good worrying about a mistake you can't fix anymore.",
+        "acceptableVariants": [
+          "It's no good worrying about a mistake you can't fix anymore."
+        ],
+        "hintUk": "It's no good + -ing — синонім It's no use + -ing.",
+        "commonMistakeUk": "It's no good to worry about a mistake — після it's no good потрібна -ing форма (worrying), а не to-infinitive."
+      },
+      {
+        "uk": "Я не можу втриматись від усмішки, коли бачу її прогрес.",
+        "en": "I can't help smiling when I see her progress.",
+        "acceptableVariants": [
+          "I can't help smiling when I see her progress."
+        ],
+        "hintUk": "can't help + -ing — ще один приклад з позитивною емоцією.",
+        "commonMistakeUk": "I can't help to smile when I see her progress — потрібна -ing форма (smiling), не to-infinitive."
+      },
+      {
+        "uk": "Ці нові слова заслуговують на повторення щотижня.",
+        "en": "These new words deserve revising every week.",
+        "acceptableVariants": [
+          "These new words deserve revising every week."
+        ],
+        "hintUk": "deserve + -ing — третя особа множини (words), узгодження з підметом не впливає на форму -ing.",
+        "commonMistakeUk": "These new words deserves revising every week — підмет у множині (words), тому потрібне deserve, а не deserves."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "This essay needs rewriting.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Her work deserves praising.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "There's no denying that she has improved a lot.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "It's no use arguing with her about it.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I can't help feeling nervous before exams.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "There's no telling what she'll say next.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "It's no good worrying about a mistake you can't fix anymore.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "These new words deserve revising every week.",
+        "difficulty": "easy"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши, що потребує зробити (кімната, проєкт, навичка) і свою реакцію на це (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (need/deserve/require + -ing, there's no + -ing, it's no use/good + -ing, can't help + -ing).",
+      "promptEn": "Describe something that needs doing (a room, a project, a skill) and your reaction to it (4-6 sentences), using at least two structures from this lesson (need/deserve/require + -ing, there's no + -ing, it's no use/good + -ing, can't help + -ing).",
+      "minWords": 60,
+      "exampleAnswerEn": "My room really needs tidying, but I keep putting it off. There's no denying that I'm not very organised. My English notes also deserve rewriting because my handwriting is terrible. It's no use complaining about it, though — I can't help feeling that I should just get started today."
+    }
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "title": "Whatever happens, keep calm — concessive clauses with -ever",
+    "titleUk": "Поступки з whatever/however/whoever/whichever/wherever та no matter what/how/who",
+    "goal": "Use -ever concessive clauses (whatever, however, whoever, whichever, wherever, whenever) and no matter + question word to say that something is true in every possible case.",
+    "grammarFocus": [
+      "Whatever + noun/clause, meaning 'it doesn't matter what' (Whatever happens, stay calm.)",
+      "However + adjective/adverb + subject + verb, meaning 'no matter how' (However hard she tries, she can't finish in time.)",
+      "Whoever / Whichever / Wherever / Whenever + clause, chosen according to meaning (who/which one/where/when).",
+      "No matter + what/how/who/where/when as a formal synonym of the -ever forms (No matter what happens, stay calm.)",
+      "The -ever/no matter clause can come first (with a comma) or after the main clause."
+    ],
+    "vocabulary": [
+      {
+        "word": "calm",
+        "translationUk": "спокій; спокійний",
+        "exampleEn": "Whatever happens, stay calm."
+      },
+      {
+        "word": "decision",
+        "translationUk": "рішення",
+        "exampleEn": "Whatever the decision, they made it together."
+      },
+      {
+        "word": "outcome",
+        "translationUk": "результат, наслідок",
+        "exampleEn": "No matter what the outcome is, I'm proud of you."
+      },
+      {
+        "word": "obstacle",
+        "translationUk": "перешкода",
+        "exampleEn": "However big the obstacles are, she won't give up."
+      },
+      {
+        "word": "effort",
+        "translationUk": "зусилля",
+        "exampleEn": "Her effort has been remarkable this year."
+      },
+      {
+        "word": "support",
+        "translationUk": "підтримка; підтримувати",
+        "exampleEn": "Whichever option you choose, I'll support you."
+      },
+      {
+        "word": "circumstance",
+        "translationUk": "обставина",
+        "exampleEn": "Whatever the circumstances, she always finds time to practise."
+      },
+      {
+        "word": "consequence",
+        "translationUk": "наслідок",
+        "exampleEn": "Whatever the consequences, she decided to tell the truth."
+      },
+      {
+        "word": "regardless",
+        "translationUk": "незалежно (від чогось)",
+        "exampleEn": "Regardless of the result, she'll keep trying."
+      },
+      {
+        "word": "persevere",
+        "translationUk": "наполегливо продовжувати, не здаватись",
+        "exampleEn": "Whatever happens, she will persevere."
+      }
+    ],
+    "scenario": "Ти даєш пораду чи обіцянку, яка справджується за будь-яких обставин (Whatever happens, However важко, Хто б не переміг) — наприклад, про підготовку до іспиту чи підтримку друга.",
+    "successCriteria": [
+      "Будує Whatever + іменник/речення на початку для 'незалежно від того, що'",
+      "Будує However + прикметник/прислівник + підмет + дієслово",
+      "Будує Whoever/Whichever/Wherever/Whenever + речення відповідно до контексту",
+      "Використовує No matter + what/how/who/where/when як синонім -ever форм",
+      "Правильно розташовує кому після фронтового концесивного звороту",
+      "Обирає правильне -ever слово (what/how/who/which/where/when) залежно від значення речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Що б не трапилось, залишайся спокійною.",
+        "en": "Whatever happens, stay calm.",
+        "acceptableVariants": [
+          "Whatever happens, stay calm."
+        ],
+        "hintUk": "Whatever + дієслово (happens) на початку — 'незалежно від того, що станеться'.",
+        "commonMistakeUk": "Whatever it happens, stay calm. — після whatever тут одразу дієслово happens, без зайвого it перед ним."
+      },
+      {
+        "uk": "Як би важко вона не намагалась, вона не могла закінчити вчасно.",
+        "en": "However hard she tried, she couldn't finish on time.",
+        "acceptableVariants": [
+          "However hard she tried, she couldn't finish on time."
+        ],
+        "hintUk": "However + прислівник (hard) + підмет + дієслово — 'незалежно від того, наскільки...'.",
+        "commonMistakeUk": "However she tried hard, she couldn't finish on time. — прислівник (hard) має стояти одразу після however, перед підметом, а не в кінці."
+      },
+      {
+        "uk": "Хто б не виграв, я буду радий за нього.",
+        "en": "Whoever wins, I'll be happy for them.",
+        "acceptableVariants": [
+          "Whoever wins, I'll be happy for them."
+        ],
+        "hintUk": "Whoever + дієслово — 'незалежно від того, хто'.",
+        "commonMistakeUk": "Whoever will win, I'll be happy for them — у підрядному реченні з whoever про майбутнє вживається Present Simple (wins), а не will + дієслово."
+      },
+      {
+        "uk": "Який би варіант ти не обрала, я тебе підтримаю.",
+        "en": "Whichever option you choose, I'll support you.",
+        "acceptableVariants": [
+          "Whichever option you choose, I'll support you."
+        ],
+        "hintUk": "Whichever + іменник (option) — 'незалежно від того, який саме з варіантів'.",
+        "commonMistakeUk": "Whatever option you choose, I'll support you — коли йдеться про вибір з обмеженої кількості варіантів, природніше whichever, а не whatever (ширше, без обмеження)."
+      },
+      {
+        "uk": "Куди б ти не пішла, бери з собою телефон.",
+        "en": "Wherever you go, take your phone with you.",
+        "acceptableVariants": [
+          "Wherever you go, take your phone with you."
+        ],
+        "hintUk": "Wherever + підмет + дієслово — 'незалежно від того, куди'.",
+        "commonMistakeUk": "Whenever you go, take your phone with you — тут йдеться про місце (куди), тому потрібне wherever, а не whenever (коли)."
+      },
+      {
+        "uk": "Коли б вона не зателефонувала, я завжди відповідаю.",
+        "en": "Whenever she calls, I always answer.",
+        "acceptableVariants": [
+          "Whenever she calls, I always answer."
+        ],
+        "hintUk": "Whenever + підмет + дієслово — 'незалежно від того, коли' (щоразу, коли).",
+        "commonMistakeUk": "Wherever she calls, I always answer — тут йдеться про час (коли вона дзвонить), тому потрібне whenever, а не wherever."
+      },
+      {
+        "uk": "Незалежно від того, що скаже вчителька, вона не образиться.",
+        "en": "No matter what the teacher says, she won't get upset.",
+        "acceptableVariants": [
+          "No matter what the teacher says, she won't get upset."
+        ],
+        "hintUk": "No matter + what — формальний синонім whatever у цьому значенні.",
+        "commonMistakeUk": "No matter that the teacher says — у цій конструкції потрібне питальне слово (what), а не that."
+      },
+      {
+        "uk": "Незалежно від того, наскільки складним буде іспит, вона добре підготувалась.",
+        "en": "No matter how difficult the exam is, she has prepared well.",
+        "acceptableVariants": [
+          "No matter how difficult the exam is, she has prepared well."
+        ],
+        "hintUk": "No matter how + прикметник + підмет + дієслово — синонім However + прикметник.",
+        "commonMistakeUk": "No matter how the exam is difficult — прикметник (difficult) має стояти одразу після how, перед підметом, так само, як і з however."
+      },
+      {
+        "uk": "Хто б не телефонував, скажи, що я зайнята.",
+        "en": "Whoever calls, tell them I'm busy.",
+        "acceptableVariants": [
+          "Whoever calls, tell them I'm busy."
+        ],
+        "hintUk": "Whoever + дієслово — 'незалежно від того, хто саме'.",
+        "commonMistakeUk": "Whoever is calling, tell them I'm busy — для загального правила (щоразу, хто б не подзвонив) природніший Present Simple (calls), а не Present Continuous."
+      },
+      {
+        "uk": "Якими б великими не були перешкоди, вона не здасться.",
+        "en": "However big the obstacles are, she won't give up.",
+        "acceptableVariants": [
+          "However big the obstacles are, she won't give up."
+        ],
+        "hintUk": "However big — прикметник одразу після however, далі підмет і дієслово.",
+        "commonMistakeUk": "However the obstacles are big, she won't give up — прикметник (big) має йти одразу після however, а не в кінці."
+      },
+      {
+        "uk": "Незалежно від обставин, вона завжди знаходить час для практики.",
+        "en": "Whatever the circumstances, she always finds time to practise.",
+        "acceptableVariants": [
+          "Whatever the circumstances, she always finds time to practise."
+        ],
+        "hintUk": "Whatever + іменникова фраза (без дієслова) — скорочена форма, типова для фіксованих висловів.",
+        "commonMistakeUk": "Whatever are the circumstances, she always finds time — у цій скороченій конструкції не потрібне окреме дієслово are; Whatever the circumstances — усталена форма."
+      },
+      {
+        "uk": "Хоч би яким було рішення, вони прийняли його разом.",
+        "en": "Whatever the decision, they made it together.",
+        "acceptableVariants": [
+          "Whatever the decision, they made it together."
+        ],
+        "hintUk": "Whatever + іменник (decision) без дієслова — ще один приклад скороченої концесивної фрази.",
+        "commonMistakeUk": "Whatever was the decision, they made it together — у цій фіксованій скороченій формі дієслово зазвичай опускається: Whatever the decision."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Whatever happens, stay calm.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "However hard she tried, she couldn't finish on time.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Whoever wins, I'll be happy for them.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Wherever you go, take your phone with you.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "No matter what the teacher says, she won't get upset.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "No matter how difficult the exam is, she has prepared well.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "However big the obstacles are, she won't give up.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Whatever the circumstances, she always finds time to practise.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Дай пораду чи обіцянку другу/подрузі перед важливою подією (іспитом, виступом, змаганням) (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (Whatever/However/Whoever/Wherever/Whenever, no matter what/how/who).",
+      "promptEn": "Give advice or a promise to a friend before an important event (an exam, a performance, a competition) (4-6 sentences), using at least two structures from this lesson (Whatever/However/Whoever/Wherever/Whenever, no matter what/how/who).",
+      "minWords": 60,
+      "exampleAnswerEn": "Whatever happens tomorrow, I want you to remember how much you've already achieved. However nervous you feel, just take a deep breath and start. No matter what the result is, I'll still be proud of you. Whoever else is in that room, you deserve to be there just as much as they do."
+    }
   }
 ]
