@@ -1211,5 +1211,1110 @@
         ]
       }
     ]
+  },
+  {
+    "id": "lb2-01",
+    "level": "B2",
+    "title": "Planning a surprise party",
+    "titleUk": "Планування вечірки-сюрпризу",
+    "topic": "two friends planning a surprise birthday party, using future forms",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "mia",
+          "nameUk": "Міа"
+        },
+        {
+          "id": "tom",
+          "nameUk": "Том"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "mia",
+          "en": "So, Tom, have you figured out what we're doing for Jake's birthday yet?"
+        },
+        {
+          "speakerId": "tom",
+          "en": "I was thinking we could throw a surprise party at my place. What do you reckon?"
+        },
+        {
+          "speakerId": "mia",
+          "en": "That could work. When's a good date, though? His birthday's not until a Tuesday this year."
+        },
+        {
+          "speakerId": "tom",
+          "en": "We'll have the party the Saturday before. By then, everyone should be free."
+        },
+        {
+          "speakerId": "mia",
+          "en": "True. I'll be sending out invitations by tomorrow evening, if that's alright."
+        },
+        {
+          "speakerId": "tom",
+          "en": "Sounds good. I'll have ordered the cake by Thursday, so we won't be rushing at the last minute."
+        },
+        {
+          "speakerId": "mia",
+          "en": "Perfect. What about decorations? Should we go with a theme?"
+        },
+        {
+          "speakerId": "tom",
+          "en": "I was actually hoping you'd take charge of that — you're much better at it than I am."
+        },
+        {
+          "speakerId": "mia",
+          "en": "Fine, I'll sort out the decorations. I'll be picking them up from the shop on Friday afternoon."
+        },
+        {
+          "speakerId": "tom",
+          "en": "Great. And remember, nobody breathes a word to Jake. If he finds out, the whole thing's ruined."
+        },
+        {
+          "speakerId": "mia",
+          "en": "Don't worry, I won't be telling anyone. I've already warned the others to keep quiet."
+        },
+        {
+          "speakerId": "tom",
+          "en": "One more thing — by the time Jake arrives, we'll have hidden all the cars so he doesn't suspect anything."
+        },
+        {
+          "speakerId": "mia",
+          "en": "Good thinking. This is going to be such a lovely surprise."
+        },
+        {
+          "speakerId": "tom",
+          "en": "I hope so. He's been working so hard lately — he deserves a proper celebration."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Коли відбудеться вечірка-сюрприз?",
+        "options": [
+          "У вівторок, в день народження Джейка",
+          "У суботу перед днем народження",
+          "У п'ятницю ввечері",
+          "У неділю"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Том каже: «We'll have the party the Saturday before»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "I'll have ordered the ___ by Thursday, so we won't be rushing at the last minute. By the time Jake arrives, we'll have hidden all the ___ so he doesn't suspect anything.",
+        "gaps": [
+          {
+            "answers": [
+              "cake"
+            ],
+            "hintUk": "Солодкий виріб на день народження."
+          },
+          {
+            "answers": [
+              "cars"
+            ],
+            "hintUk": "Транспортні засоби, які треба сховати, щоб Джейк не здогадався."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "By the time Jake arrives, we'll have hidden all the cars so he doesn't suspect anything."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Том хоче, щоб Джейк сам обрав прикраси.",
+        "answer": false,
+        "explanationUk": "Том просить Мію взяти прикраси на себе, бо вона краще в цьому розбирається."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, як Мія й Том планують вечірку-сюрприз для Джейка.",
+        "keyPointsUk": [
+          "Вечірка буде в суботу перед днем народження Джейка, у Тома вдома",
+          "Мія розсилає запрошення й займається прикрасами",
+          "Том замовить торт заздалегідь, до четверга",
+          "Усі мають тримати це в секреті від Джейка",
+          "Перед приїздом Джейка вони сховають машини, щоб не видати сюрприз"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb2-02",
+    "level": "B2",
+    "title": "A workplace disagreement",
+    "titleUk": "Непорозуміння на роботі",
+    "topic": "a missed deadline at work, passive voice and modals of deduction",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "dana",
+          "nameUk": "Дана"
+        },
+        {
+          "id": "sam",
+          "nameUk": "Сем"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "dana",
+          "en": "Sam, do you have a minute? I wanted to talk about the Hartley report."
+        },
+        {
+          "speakerId": "sam",
+          "en": "Of course. Is something wrong?"
+        },
+        {
+          "speakerId": "dana",
+          "en": "Well, it was supposed to be sent yesterday, and it still hasn't been finished."
+        },
+        {
+          "speakerId": "sam",
+          "en": "I know, I'm sorry. I was told the deadline had been moved to Friday."
+        },
+        {
+          "speakerId": "dana",
+          "en": "That's strange — nobody mentioned any change to me. Who told you that?"
+        },
+        {
+          "speakerId": "sam",
+          "en": "Actually, it might have been a misunderstanding. Maybe I misread the email."
+        },
+        {
+          "speakerId": "dana",
+          "en": "That could explain it. These things get mixed up sometimes."
+        },
+        {
+          "speakerId": "sam",
+          "en": "Either way, I should have double-checked before assuming. I'll finish it tonight."
+        },
+        {
+          "speakerId": "dana",
+          "en": "I'd really appreciate that. The client has been asking about it all week."
+        },
+        {
+          "speakerId": "sam",
+          "en": "I understand. Once it's done, I'll have it sent straight to you for approval."
+        },
+        {
+          "speakerId": "dana",
+          "en": "Thanks, Sam. Let's make sure this kind of mix-up doesn't happen again."
+        },
+        {
+          "speakerId": "sam",
+          "en": "Agreed. Maybe we need a clearer system for passing on deadline changes."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Чому Сем не встиг завершити звіт вчасно?",
+        "options": [
+          "Він забув про нього",
+          "Думав, що дедлайн перенесли на п'ятницю",
+          "Хворів",
+          "Чекав на дані від клієнта"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Сем каже, що йому повідомили про перенесення дедлайну на п'ятницю."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "I was ___ the deadline had been moved to Friday. Once it's done, I'll have it ___ straight to you for approval.",
+        "gaps": [
+          {
+            "answers": [
+              "told"
+            ],
+            "hintUk": "Хтось повідомив йому (пасивна форма повідомлення)."
+          },
+          {
+            "answers": [
+              "sent"
+            ],
+            "hintUk": "Що станеться зі звітом після завершення."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I should have double-checked before assuming."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Дана знала про перенесення дедлайну на п'ятницю.",
+        "answer": false,
+        "explanationUk": "Дана каже, що їй ніхто не повідомляв про зміну дедлайну."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи розмову Дани й Сема про звіт Хартлі.",
+        "keyPointsUk": [
+          "Звіт мав бути надісланий учора, але досі не готовий",
+          "Сем думав, що дедлайн перенесли на п'ятницю, можливо через непорозуміння з листом",
+          "Дана каже, що клієнт весь тиждень цікавиться звітом",
+          "Сем обіцяє завершити звіт увечері і надіслати його Дані",
+          "Вони домовляються зробити чіткішу систему для повідомлень про зміну дедлайнів"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb2-03",
+    "level": "B2",
+    "title": "Changing lifestyles",
+    "titleUk": "Як змінюється спосіб роботи",
+    "topic": "a podcast segment about the shift to remote work",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "host",
+          "nameUk": "Ведучий подкасту"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "host",
+          "en": "Hi everyone, welcome back to the show. Today I want to talk about something that's changed enormously over the last ten years: the way we work. A decade ago, most people would have assumed that working from home was only for a small number of freelancers. Nowadays, though, millions of employees spend at least part of their week working remotely, and many companies have had to rethink their office space completely. Some businesses have shrunk their offices, while others have got rid of them altogether and now let staff work from wherever suits them. Of course, this shift hasn't been entirely positive. Plenty of people say they miss the casual conversations that used to happen around the coffee machine, and some managers worry that it's harder to build a strong team spirit when everyone is scattered across different cities. Even so, surveys suggest that most workers wouldn't want to go back to spending five days a week in an office. They've got used to the flexibility, and for many, that's become non-negotiable. Whatever happens next, it seems unlikely that offices will ever look quite the same again."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що кажуть опитування про працівників?",
+        "options": [
+          "Більшість хоче повернутись в офіс на 5 днів",
+          "Більшість не хоче повертатись в офіс на повний тиждень",
+          "Усі хочуть працювати лише з дому",
+          "Опитування не проводились"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Ведучий каже: «most workers wouldn't want to go back to spending five days a week in an office»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Some businesses have ___ their offices, while others have got rid of them ___ and now let staff work from wherever suits them.",
+        "gaps": [
+          {
+            "answers": [
+              "shrunk"
+            ],
+            "hintUk": "Зробили офіс меншим."
+          },
+          {
+            "answers": [
+              "altogether"
+            ],
+            "hintUk": "Повністю, зовсім."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "It seems unlikely that offices will ever look quite the same again."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "За словами ведучого, усі працівники задоволені віддаленою роботою без жодних застережень.",
+        "answer": false,
+        "explanationUk": "Він каже, що дехто сумує за розмовами біля кавомашини і менеджерам важче будувати командний дух."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, про що говорить ведучий подкасту.",
+        "keyPointsUk": [
+          "За останні десять років спосіб роботи сильно змінився",
+          "Багато компаній зменшили або взагалі прибрали офіси",
+          "Дехто сумує за спілкуванням в офісі, менеджерам важче будувати командний дух",
+          "Більшість працівників не хоче повертатись в офіс на повний тиждень",
+          "Ведучий вважає, що офіси вже ніколи не будуть такими, як раніше"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb2-04",
+    "level": "B2",
+    "title": "An apartment viewing",
+    "titleUk": "Перегляд квартири",
+    "topic": "viewing a rental apartment with an estate agent",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "agent",
+          "nameUk": "Агент"
+        },
+        {
+          "id": "client",
+          "nameUk": "Клієнт"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "agent",
+          "en": "Here we are — this is the apartment I mentioned on the phone."
+        },
+        {
+          "speakerId": "client",
+          "en": "It's bigger than I expected. How old is the building?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "It was built about fifteen years ago, so everything's in pretty good condition."
+        },
+        {
+          "speakerId": "client",
+          "en": "What about the kitchen? Could it be renovated if I wanted something more modern?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "Absolutely. The landlord said tenants are allowed to make changes, as long as they're approved first."
+        },
+        {
+          "speakerId": "client",
+          "en": "That's good to know. And is the rent negotiable at all?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "It might be, especially if you're willing to sign a longer contract."
+        },
+        {
+          "speakerId": "client",
+          "en": "I'd consider a two-year lease if the price came down a little."
+        },
+        {
+          "speakerId": "agent",
+          "en": "I'll ask the landlord and let you know by tomorrow."
+        },
+        {
+          "speakerId": "client",
+          "en": "Great. One more question — would I be able to keep a pet here?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "Small pets should be fine, but I'd need to double-check about anything larger."
+        },
+        {
+          "speakerId": "client",
+          "en": "Understood. Overall, I think this could be exactly what I'm looking for."
+        },
+        {
+          "speakerId": "agent",
+          "en": "I'm glad to hear that. If you're interested, I'd recommend deciding soon — flats like this don't stay empty for long."
+        },
+        {
+          "speakerId": "client",
+          "en": "Fair enough. Let me think it over tonight and I'll call you first thing tomorrow."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "За яких умов орендодавець дозволяє ремонт кухні?",
+        "options": [
+          "Ніколи не дозволяє",
+          "Якщо зміни попередньо узгодити",
+          "Лише після двох років оренди",
+          "Якщо клієнт платить більше"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Агент каже: «tenants are allowed to make changes, as long as they're approved first»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The landlord said tenants are allowed to make changes, as long as they're ___ first. I'd consider a two-year ___ if the price came down a little.",
+        "gaps": [
+          {
+            "answers": [
+              "approved"
+            ],
+            "hintUk": "Отримати дозвіл заздалегідь."
+          },
+          {
+            "answers": [
+              "lease"
+            ],
+            "hintUk": "Договір оренди на певний термін."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I'd recommend deciding soon — flats like this don't stay empty for long."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Клієнт точно зможе тримати будь-яку тварину в квартирі.",
+        "answer": false,
+        "explanationUk": "Агент каже, що маленькі тварини, ймовірно, підійдуть, але щодо більших треба уточнити."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, про що домовились клієнт і агент під час перегляду квартири.",
+        "keyPointsUk": [
+          "Будинку приблизно п'ятнадцять років, стан хороший",
+          "Кухню можна ремонтувати, якщо погодити зміни з орендодавцем",
+          "Оренда може бути трохи нижчою за довший контракт, агент уточнить у орендодавця",
+          "Маленьких тварин, ймовірно, дозволять, великих — треба перевірити окремо",
+          "Клієнт обіцяє подумати і зателефонувати наступного ранку"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb2-05",
+    "level": "B2",
+    "title": "A difficult decision",
+    "titleUk": "Складне рішення",
+    "topic": "friends discussing a job offer that would mean moving city",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "lena",
+          "nameUk": "Лена"
+        },
+        {
+          "id": "nick",
+          "nameUk": "Нік"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "lena",
+          "en": "Nick, I need some advice. I've been offered a new job, but I'm not sure whether to take it."
+        },
+        {
+          "speakerId": "nick",
+          "en": "What's stopping you? It sounds like a great opportunity."
+        },
+        {
+          "speakerId": "lena",
+          "en": "It is, but it would mean moving to another city, away from my family and friends."
+        },
+        {
+          "speakerId": "nick",
+          "en": "That's a big decision. If I were you, I'd think about what matters most to you long-term."
+        },
+        {
+          "speakerId": "lena",
+          "en": "That's the problem — I keep going back and forth. One day I'm convinced, the next I'm not."
+        },
+        {
+          "speakerId": "nick",
+          "en": "Have you talked to your family about it? They might surprise you with their support."
+        },
+        {
+          "speakerId": "lena",
+          "en": "Not properly, no. I suppose I've been avoiding the conversation."
+        },
+        {
+          "speakerId": "nick",
+          "en": "You should have that conversation before deciding anything. It could make things clearer."
+        },
+        {
+          "speakerId": "lena",
+          "en": "You're right. I'd rather know how they really feel than guess and regret it later."
+        },
+        {
+          "speakerId": "nick",
+          "en": "Exactly. And remember, if it doesn't work out, you could always come back."
+        },
+        {
+          "speakerId": "lena",
+          "en": "True. Nothing's permanent, I suppose. I'm just worried about missing a good opportunity."
+        },
+        {
+          "speakerId": "nick",
+          "en": "Opportunities like this tend to come again, especially for someone with your experience."
+        },
+        {
+          "speakerId": "lena",
+          "en": "Thanks, Nick. I think I needed to hear that. I'll talk to my family tonight."
+        },
+        {
+          "speakerId": "nick",
+          "en": "Good luck. Whatever you decide, I'm sure you'll make the right choice."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що радить Нік Лені зробити перед прийняттям рішення?",
+        "options": [
+          "Відмовитись від пропозиції одразу",
+          "Поговорити з родиною",
+          "Негайно переїхати",
+          "Запитати начальника"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Нік каже: «You should have that conversation before deciding anything»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "If I were you, I'd think about what ___ most to you long-term. You should have that conversation before ___ anything.",
+        "gaps": [
+          {
+            "answers": [
+              "matters"
+            ],
+            "hintUk": "Що для тебе найважливіше."
+          },
+          {
+            "answers": [
+              "deciding"
+            ],
+            "hintUk": "Приймати рішення."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I'd rather know how they really feel than guess and regret it later."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Лена вже детально обговорила пропозицію зі своєю родиною.",
+        "answer": false,
+        "explanationUk": "Вона каже, що уникала цієї розмови."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, яку пораду Нік дає Лені щодо нової роботи.",
+        "keyPointsUk": [
+          "Лені запропонували нову роботу, але довелось би переїхати в інше місто",
+          "Вона вагається і ще не говорила про це з родиною",
+          "Нік радить спочатку поговорити з родиною, перш ніж вирішувати",
+          "Лена погоджується, що краще знати їхню думку, ніж жалкувати пізніше",
+          "Нік заспокоює її, що подібні можливості з'являються знову"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc1-01",
+    "level": "C1",
+    "title": "Breaking news: a new transport plan",
+    "titleUk": "Новини: новий транспортний план",
+    "topic": "a formal news broadcast about a city transport plan, hedging language",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "anchor",
+          "nameUk": "Ведучий новин"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "anchor",
+          "en": "Good evening, and welcome to the nine o'clock news. Our top story tonight: the city council has unveiled an ambitious plan that is said to transform public transport over the next decade. According to officials, three new tram lines will be built, connecting the outskirts to the city centre, and existing bus routes will be extended to cover areas that currently have no regular service at all. The project is reported to cost close to two hundred million pounds, although some analysts have suggested the final figure could be considerably higher once construction actually begins. Supporters argue that the plan, if implemented properly, would significantly reduce traffic congestion and cut air pollution, which has long been a concern for residents living near the main roads. Critics, however, are not convinced. They point out that similar schemes in neighbouring cities have been delayed repeatedly, and they question whether the council has the funding in place to see the project through to completion. The council insists that financing has already been secured from both national government and private investors, though it has yet to publish detailed figures. Residents are invited to share their views at a public consultation next month, before any final decision is made. We'll bring you more on this story as it develops. Now, over to the weather."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Скільки, за повідомленням, коштуватиме проєкт?",
+        "options": [
+          "Приблизно 50 мільйонів фунтів",
+          "Приблизно 100 мільйонів фунтів",
+          "Приблизно 200 мільйонів фунтів",
+          "Точну суму не назвали взагалі"
+        ],
+        "correctIndex": 2,
+        "explanationUk": "У новинах кажуть: «reported to cost close to two hundred million pounds»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The project is ___ to cost close to two hundred million pounds. Critics question whether the council has the funding in place to ___ the project through to completion.",
+        "gaps": [
+          {
+            "answers": [
+              "reported"
+            ],
+            "hintUk": "Повідомляється, що (пасивна форма новинного стилю)."
+          },
+          {
+            "answers": [
+              "see"
+            ],
+            "hintUk": "Довести справу до кінця (see something through)."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "The project, if implemented properly, would significantly reduce traffic congestion."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Критики плану повністю впевнені, що в міськради є всі потрібні кошти.",
+        "answer": false,
+        "explanationUk": "Критики сумніваються, чи є у міськради фінансування, щоб довести проєкт до кінця."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи головну новину випуску про транспортний план міста.",
+        "keyPointsUk": [
+          "Міськрада представила план трьох нових трамвайних ліній і розширення автобусних маршрутів",
+          "Проєкт оцінюють приблизно в двісті мільйонів фунтів, аналітики кажуть, що сума може зрости",
+          "Прихильники кажуть, що план зменшить затори й забруднення повітря",
+          "Критики сумніваються у фінансуванні і згадують затримки в сусідніх містах",
+          "Мешканців запрошують на громадські консультації наступного місяця"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc1-02",
+    "level": "C1",
+    "title": "Panel discussion: should cities ban cars?",
+    "titleUk": "Дискусія: чи варто забороняти авто в центрі міста?",
+    "topic": "a formal debate between an urban planner and a business owner",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "dr_bell",
+          "nameUk": "Доктор Белл (урбаністка)"
+        },
+        {
+          "id": "mr_hale",
+          "nameUk": "Містер Хейл (власник бізнесу)"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "dr_bell",
+          "en": "Thank you for having me. I believe city centres would benefit enormously from banning private cars altogether."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "That's a rather drastic suggestion, isn't it? Many businesses rely on customers being able to drive in."
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "I understand that concern. However, the evidence from cities that have already restricted traffic is fairly convincing."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "Convincing in what sense? I've seen reports suggesting shop takings actually fell in some of those areas."
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "In the short term, perhaps. But over time, footfall tends to recover, and often surpasses previous levels."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "That said, not every city is the same. What works in one place might not work elsewhere."
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "Granted, local context matters. Nevertheless, the underlying pattern — less traffic, cleaner air, more foot traffic — is remarkably consistent."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "Even so, what about people who genuinely need to drive — the elderly, or those with disabilities?"
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "That's a fair point, and any sensible plan would include exemptions for exactly those cases."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "Fine, but exemptions complicate enforcement considerably. Who decides who qualifies, and how is it checked?"
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "It's not without challenges, I admit. Nonetheless, several cities have managed it through simple permit systems."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "I suppose that's reassuring, to some extent. Still, I'd want to see a proper trial before committing fully."
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "That seems entirely reasonable. A pilot scheme would let us gather real data rather than argue hypothetically."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "Consequently, I'd support a trial, provided local businesses are consulted properly beforehand."
+        },
+        {
+          "speakerId": "dr_bell",
+          "en": "Agreed. As long as everyone's voice is heard, I think we could find a workable compromise."
+        },
+        {
+          "speakerId": "mr_hale",
+          "en": "Let's hope so. This city desperately needs a solution, whatever form it eventually takes."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Яку головну турботу висловлює містер Хейл щодо заборони авто?",
+        "options": [
+          "Що це коштуватиме надто дорого",
+          "Що це нашкодить бізнесу і людям, яким реально потрібен автомобіль",
+          "Що це призведе до забруднення повітря",
+          "Що це незаконно"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Він згадує і про бізнес, який залежить від клієнтів на авто, і про людей, яким авто дійсно потрібне."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Any sensible plan would include ___ for exactly those cases. A ___ scheme would let us gather real data rather than argue hypothetically.",
+        "gaps": [
+          {
+            "answers": [
+              "exemptions"
+            ],
+            "hintUk": "Винятки з правила для окремих випадків."
+          },
+          {
+            "answers": [
+              "pilot"
+            ],
+            "hintUk": "Пробна, тестова програма перед повним запуском."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "Over time, footfall tends to recover, and often surpasses previous levels."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Обидва співрозмовники в кінці погоджуються спробувати пробну програму.",
+        "answer": true,
+        "explanationUk": "Містер Хейл погоджується підтримати пробну програму за умови консультацій з місцевим бізнесом, і доктор Белл погоджується."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи основні аргументи доктора Белла і містера Хейла в дискусії про заборону авто в центрі міста.",
+        "keyPointsUk": [
+          "Доктор Белл пропонує повністю заборонити приватні авто в центрі міста",
+          "Містер Хейл турбується, що це нашкодить бізнесу і людям, яким реально потрібен автомобіль",
+          "Доктор Белл визнає, що продажі можуть тимчасово впасти, але зазвичай відновлюються",
+          "Вони обговорюють винятки для літніх людей і людей з інвалідністю, але й складність контролю за ними",
+          "Зрештою обидва погоджуються підтримати пробну програму за умови консультацій з бізнесом"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc1-03",
+    "level": "C1",
+    "title": "A radio documentary on sleep",
+    "titleUk": "Радіодокументалка про сон",
+    "topic": "a documentary-style monologue about sleep science",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "narrator",
+          "nameUk": "Оповідач документалки"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "narrator",
+          "en": "Tonight's documentary looks at something every one of us does, yet few of us truly understand: sleep. For decades, scientists assumed that sleep was essentially downtime, a period when the brain simply switched off to recover. That assumption, it turns out, could hardly have been further from the truth. Recent research suggests the sleeping brain is remarkably active, clearing out waste products that build up during waking hours and consolidating memories formed throughout the day. Had this research not emerged when it did, many of the sleep disorders now being treated successfully might still be dismissed as minor inconveniences rather than genuine medical concerns. One expert we spoke to put it rather memorably: sleep, she said, is not the opposite of being productive — it is, in fact, a precondition for it. Without sufficient sleep, concentration suffers, decision-making deteriorates, and even the immune system becomes less effective at fighting off illness. And yet, in a culture that often glorifies working late and rising early, sleep continues to be treated as optional, something to be sacrificed whenever deadlines loom. Whether this attitude will shift anytime soon remains to be seen, though public health campaigns are, at the very least, attempting to challenge the notion that exhaustion is a badge of honour. For now, the advice from researchers is strikingly simple: protect your sleep as carefully as you would any other essential habit, because the costs of neglecting it, however invisible at first, tend to accumulate."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що, за дослідженнями, робить мозок під час сну?",
+        "options": [
+          "Повністю вимикається",
+          "Очищує відходи й закріплює спогади",
+          "Лише обробляє звуки",
+          "Припиняє всю активність, крім дихання"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "У документалці кажуть: мозок «clearing out waste products... and consolidating memories»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Without sufficient sleep, concentration suffers, decision-making ___, and even the immune system becomes less effective. Protect your sleep as carefully as you would any other essential ___.",
+        "gaps": [
+          {
+            "answers": [
+              "deteriorates"
+            ],
+            "hintUk": "Погіршується."
+          },
+          {
+            "answers": [
+              "habit"
+            ],
+            "hintUk": "Звичка."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "Sleep is not the opposite of being productive — it is, in fact, a precondition for it."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "За словами документалки, сучасна культура завжди ставиться до сну як до пріоритету.",
+        "answer": false,
+        "explanationUk": "Документалка каже, що сон часто вважають необов'язковим і жертвують ним заради дедлайнів."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи головні ідеї документалки про сон.",
+        "keyPointsUk": [
+          "Раніше вважали, що сон — це просто час, коли мозок вимикається",
+          "Нові дослідження показують, що мозок уночі активно очищує відходи й закріплює пам'ять",
+          "Одна експертка каже, що сон — це передумова продуктивності, а не її протилежність",
+          "Без достатнього сну погіршуються концентрація, прийняття рішень та імунітет",
+          "Документалка закликає ставитись до сну як до важливої звички, а не жертвувати ним заради роботи"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc1-04",
+    "level": "C1",
+    "title": "An interview with a novelist",
+    "titleUk": "Інтерв'ю з письменницею",
+    "topic": "a formal radio interview about a new, ambitious novel",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "host",
+          "nameUk": "Ведучий"
+        },
+        {
+          "id": "novelist",
+          "nameUk": "Письменниця"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "host",
+          "en": "Thank you for joining us. Your new novel has been described as your most ambitious yet — would you agree?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "I suppose I would, yes. It certainly took me far longer to write than anything I'd attempted before."
+        },
+        {
+          "speakerId": "host",
+          "en": "What was it that made this particular story so demanding?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "Partly the structure — the narrative shifts between three different time periods, which required an enormous amount of planning."
+        },
+        {
+          "speakerId": "host",
+          "en": "Did you always know how the story would end, or did that change as you wrote?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "Honestly, the ending changed completely. Had I stuck with my original plan, the book would have been far weaker."
+        },
+        {
+          "speakerId": "host",
+          "en": "That's interesting. Do you often find your plans changing like that?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "More often than I'd like to admit. I've learned not to resist it when a character insists on surprising me."
+        },
+        {
+          "speakerId": "host",
+          "en": "Some critics have suggested the novel is, in part, autobiographical. Is there any truth to that?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "There's always some truth in fiction, whether the author intends it or not. But no, it isn't autobiographical in any direct sense."
+        },
+        {
+          "speakerId": "host",
+          "en": "You've mentioned in previous interviews that you find writing dialogue the hardest part. Is that still the case?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "It is, if anything, more true now than ever. Getting a character's voice exactly right can take dozens of attempts."
+        },
+        {
+          "speakerId": "host",
+          "en": "Lastly, what would you say to readers who are intimidated by a book of this length?"
+        },
+        {
+          "speakerId": "novelist",
+          "en": "I'd simply say, give it the first fifty pages. If it hasn't won you over by then, I'll happily admit defeat."
+        },
+        {
+          "speakerId": "host",
+          "en": "A fair challenge. Thank you so much for your time today."
+        },
+        {
+          "speakerId": "novelist",
+          "en": "Thank you for having me — it's been a pleasure."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Чому структура книги була такою складною для письменниці?",
+        "options": [
+          "Книга написана кількома мовами",
+          "Сюжет переходить між трьома різними часовими періодами",
+          "Це збірка коротких оповідань",
+          "Її написали кілька авторів"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Вона каже: «the narrative shifts between three different time periods»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Had I stuck with my original ___, the book would have been far weaker. Getting a character's ___ exactly right can take dozens of attempts.",
+        "gaps": [
+          {
+            "answers": [
+              "plan"
+            ],
+            "hintUk": "Початковий задум, план."
+          },
+          {
+            "answers": [
+              "voice"
+            ],
+            "hintUk": "Те, як персонаж говорить і звучить у тексті."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "There's always some truth in fiction, whether the author intends it or not."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Письменниця підтверджує, що роман повністю автобіографічний.",
+        "answer": false,
+        "explanationUk": "Вона каже, що в художній літературі завжди є частка правди, але роман не є прямо автобіографічним."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, про що письменниця розповідає у цьому інтерв'ю.",
+        "keyPointsUk": [
+          "Новий роман вимагав значно більше часу й планування через три часові лінії",
+          "Кінцівка книги змінилась у процесі написання і, за її словами, стала кращою",
+          "Вона заперечує, що роман прямо автобіографічний, хоча в художній літературі завжди є частка правди",
+          "Найскладнішим для неї лишається написання діалогів",
+          "Вона радить читачам дати книзі принаймні перші п'ятдесят сторінок"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lc1-05",
+    "level": "C1",
+    "title": "Opinion piece: the future of work",
+    "titleUk": "Колонка думок: майбутнє роботи",
+    "topic": "a formal spoken commentary on AI and the future of jobs",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "commentator",
+          "nameUk": "Коментатор"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "commentator",
+          "en": "There is no shortage of predictions about how artificial intelligence will reshape the workplace, and it would be easy to dismiss much of it as exaggeration. Even so, a closer look at the evidence suggests that at least some of these changes are already under way, rather than being confined to some distant future. Routine, repetitive tasks — the kind that can be clearly defined and consistently measured — are, unsurprisingly, the most vulnerable to automation. What is perhaps less obvious is that certain highly skilled roles are not nearly as protected as many assumed only a few years ago. That said, it would be a mistake to conclude that human workers are simply being phased out. If anything, the roles that are proving hardest to automate are those requiring judgement, negotiation, and a genuine understanding of other people's needs — qualities no algorithm has yet managed to replicate convincingly. Consequently, the more pressing question is not whether jobs will disappear altogether, but how quickly workers can be retrained for the roles that remain, or indeed the new ones being created. Governments and employers who fail to invest seriously in retraining now may well find themselves dealing with far greater disruption later, when the transition can no longer be managed gradually. Whatever one's view on the pace of change, it is becoming harder to argue that it can simply be ignored."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Які завдання, за словами коментатора, найбільш вразливі до автоматизації?",
+        "options": [
+          "Творчі завдання",
+          "Рутинні, чітко визначені й вимірювані завдання",
+          "Завдання, що вимагають переговорів",
+          "Усі робочі місця однаково"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Коментатор каже: «routine, repetitive tasks... are... the most vulnerable to automation»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The roles that are proving hardest to automate are those requiring ___, negotiation, and a genuine understanding of other people's needs. Governments and employers who fail to invest seriously in ___ now may face greater disruption later.",
+        "gaps": [
+          {
+            "answers": [
+              "judgement",
+              "judgment"
+            ],
+            "hintUk": "Здатність зважено оцінювати ситуацію й приймати рішення."
+          },
+          {
+            "answers": [
+              "retraining"
+            ],
+            "hintUk": "Перенавчання працівників для нових ролей."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "The more pressing question is not whether jobs will disappear altogether, but how quickly workers can be retrained."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Коментатор вважає, що всі висококваліфіковані професії повністю захищені від автоматизації.",
+        "answer": false,
+        "explanationUk": "Він каже, що деякі висококваліфіковані ролі захищені значно менше, ніж вважали кілька років тому."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи основну думку коментатора про майбутнє роботи.",
+        "keyPointsUk": [
+          "Деякі зміни через штучний інтелект вже відбуваються, а не лише в далекому майбутньому",
+          "Найвразливіші — рутинні, чітко вимірювані завдання",
+          "Деякі висококваліфіковані ролі захищені менше, ніж здавалося раніше",
+          "Найважче автоматизувати ролі, що вимагають судження, переговорів і розуміння людей",
+          "Головне питання — не зникнення робочих місць, а швидкість перенавчання працівників"
+        ]
+      }
+    ]
   }
 ]
