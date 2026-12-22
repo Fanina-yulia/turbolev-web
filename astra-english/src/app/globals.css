@@ -90,6 +90,35 @@ body {
   color: #fff;
 }
 
+.speaker-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.1rem;
+  line-height: 1;
+  border-radius: 9999px;
+  background: var(--surface-2);
+  color: var(--accent);
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+.speaker-btn:active {
+  transform: scale(0.92);
+}
+.speaker-btn:disabled {
+  opacity: 0.6;
+}
+.speaker-btn-sm {
+  width: 1.75rem;
+  height: 1.75rem;
+  font-size: 0.9rem;
+}
+.speaker-btn-error {
+  color: var(--warn);
+}
+
 .focusable:focus-visible,
 .btn:focus-visible,
 a:focus-visible,

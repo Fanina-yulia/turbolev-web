@@ -28,8 +28,12 @@ import {
   type BudgetStatus,
 } from "@/lib/usage";
 import { addWordsFromReport, getDueCount } from "@/lib/vocab";
+// Re-exported so existing imports (`from "@/lib/lesson-service"`) keep working; the
+// canonical definition lives in "@/lib/errors" so lib/vocab.ts can use it too without
+// a circular import back into this module.
+import { UpstreamError } from "@/lib/errors";
 
-export class UpstreamError extends Error {}
+export { UpstreamError };
 
 export async function getCurrentUnit(): Promise<Unit> {
   const id = (await getSetting<string>("currentUnitId")) ?? "a2-01";

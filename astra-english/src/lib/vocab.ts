@@ -4,12 +4,17 @@ import { getDb } from "@/db";
 import { flashcards, reviewLog, vocabulary } from "@/db/schema";
 import { getUnit } from "@/lib/curriculum";
 import { getConfig } from "@/lib/config";
-import { chat } from "@/lib/openai";
-import { chatCost, recordUsage } from "@/lib/usage";
+import { BudgetBlockedError, UpstreamError } from "@/lib/errors";
+import { chat, synthesize } from "@/lib/openai";
+import { chatCost, checkBudget, costOf, recordUsage } from "@/lib/usage";
 
 const scheduler = fsrs();
 
 const ENGLISH_WORD = /^[a-z][a-z' -]+$/i;
+
+// Generous enough for any dictionary word or example sentence, but short enough
+// that a misbehaving client can't turn this into an open-ended TTS endpoint.
+const MAX_AUDIO_TEXT_LENGTH = 300;
 
 export type NewWord = {
   word: string;
@@ -182,4 +187,29 @@ export async function addWordsFromReport(
   }
 
   return addWords(toAdd);
+}
+
+/**
+ * Synthesizes spoken audio (teacher's voice) for a dictionary word or example
+ * phrase, for the "🔊 Прослухати" button in the Словник. Not cached: words are
+ * short, so the per-click TTS cost is a fraction of a cent, and the existing
+ * daily/monthly spend cap (same one lessons respect) still protects the budget.
+ */
+export async function getWordAudio(rawText: string): Promise<string> {
+  const text = rawText.trim();
+  if (!text) throw new Error("bad_request");
+  if (text.length > MAX_AUDIO_TEXT_LENGTH) throw new Error("bad_request");
+
+  const budget = await checkBudget();
+  if (budget !== "ok") throw new BudgetBlockedError(budget);
+
+  const cfg = await getConfig();
+  let speech: { audio: Buffer; chars: number };
+  try {
+    speech = await synthesize(text, { voice: cfg.voice.name, speed: cfg.voice.speed });
+  } catch {
+    throw new UpstreamError("tts failed");
+  }
+  await recordUsage("tts", speech.chars, costOf("tts", speech.chars, cfg));
+  return speech.audio.toString("base64");
 }

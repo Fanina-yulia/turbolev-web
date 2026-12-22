@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { api } from "@/lib/client";
 import { Card } from "@/components/ui";
+import { SpeakerButton } from "@/components/speaker-button";
 
 type DueCard = {
   flashcardId: number;
@@ -72,21 +73,36 @@ export default function VocabularyPage() {
           <div className="text-sm" style={{ color: "var(--ink-soft)" }}>
             Повторення: лишилось {due.length}
           </div>
-          <button
-            type="button"
+          <div
+            role="button"
+            tabIndex={0}
             onClick={() => setFlipped((f) => !f)}
-            className="card flex min-h-44 flex-col items-center justify-center gap-2 p-6 text-center"
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                setFlipped((f) => !f);
+              }
+            }}
+            className="card focusable flex min-h-44 cursor-pointer flex-col items-center justify-center gap-2 p-6 text-center"
           >
             {!flipped ? (
               <>
-                <div className="text-3xl font-bold">{card.word}</div>
+                <div className="flex items-center gap-2">
+                  <div className="text-3xl font-bold">{card.word}</div>
+                  <SpeakerButton text={card.word} label={`Прослухати слово: ${card.word}`} />
+                </div>
                 {card.ipa && (
                   <div className="font-mono text-sm" style={{ color: "var(--ink-soft)" }}>
                     {card.ipa}
                   </div>
                 )}
-                <div className="text-sm" style={{ color: "var(--ink-soft)" }}>
-                  {card.exampleEn}
+                <div className="flex items-center gap-2 text-sm" style={{ color: "var(--ink-soft)" }}>
+                  <span>{card.exampleEn}</span>
+                  <SpeakerButton
+                    text={card.exampleEn}
+                    size="sm"
+                    label={`Прослухати речення: ${card.exampleEn}`}
+                  />
                 </div>
                 <div className="mt-2 text-xs" style={{ color: "var(--accent)" }}>
                   Торкнись, щоб побачити переклад
@@ -95,7 +111,7 @@ export default function VocabularyPage() {
             ) : (
               <div className="text-2xl font-semibold">{card.translationUk}</div>
             )}
-          </button>
+          </div>
           {flipped && (
             <div className="grid grid-cols-4 gap-2">
               {RATINGS.map((r) => (
@@ -129,8 +145,11 @@ export default function VocabularyPage() {
         <div className="flex flex-col gap-2">
           {words.map((w) => (
             <div key={w.id} className="card px-4 py-2.5">
-              <div className="flex items-baseline justify-between gap-3">
-                <span className="font-semibold">{w.word}</span>
+              <div className="flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2">
+                  <span className="font-semibold">{w.word}</span>
+                  <SpeakerButton text={w.word} size="sm" label={`Прослухати слово: ${w.word}`} />
+                </div>
                 <span className="text-sm" style={{ color: "var(--ink-soft)" }}>
                   {w.translationUk}
                 </span>
