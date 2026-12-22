@@ -609,5 +609,607 @@
         ]
       }
     ]
+  },
+  {
+    "id": "lb1-01",
+    "level": "B1",
+    "title": "A job interview",
+    "titleUk": "Співбесіда на роботу",
+    "topic": "a job interview about work experience and strengths",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "interviewer",
+          "nameUk": "Інтерв'юер"
+        },
+        {
+          "id": "candidate",
+          "nameUk": "Кандидатка"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "interviewer",
+          "en": "Thank you for coming in today. Can you tell me a little about your work experience?"
+        },
+        {
+          "speakerId": "candidate",
+          "en": "Of course. I've worked as a shop assistant for the last two years, and before that I did an internship at a marketing agency."
+        },
+        {
+          "speakerId": "interviewer",
+          "en": "That sounds interesting. Have you ever managed a team?"
+        },
+        {
+          "speakerId": "candidate",
+          "en": "Yes, I have. Last summer, I managed a small team of three people during a busy sales period."
+        },
+        {
+          "speakerId": "interviewer",
+          "en": "Good. Why do you want to leave your current job?"
+        },
+        {
+          "speakerId": "candidate",
+          "en": "I've learned a lot there, but I'm looking for a role with more responsibility and the chance to develop new skills."
+        },
+        {
+          "speakerId": "interviewer",
+          "en": "What would you say is your biggest strength?"
+        },
+        {
+          "speakerId": "candidate",
+          "en": "I think it's my ability to stay calm under pressure. When problems come up, I try to solve them quickly instead of panicking."
+        },
+        {
+          "speakerId": "interviewer",
+          "en": "Do you have any questions for us?"
+        },
+        {
+          "speakerId": "candidate",
+          "en": "Yes, actually. What does a typical day look like in this position?"
+        },
+        {
+          "speakerId": "interviewer",
+          "en": "You'd usually start with a team meeting, then spend most of the day helping customers and checking stock."
+        },
+        {
+          "speakerId": "candidate",
+          "en": "That sounds great. I'm very interested in this opportunity."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Скільки людей кандидатка очолювала минулого літа?",
+        "options": [
+          "Два",
+          "Три",
+          "Чотири",
+          "П'ять"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Кандидатка каже: «I managed a small team of three people»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "I've worked as a shop ___ for the last two years. I think it's my ability to stay calm under ___.",
+        "gaps": [
+          {
+            "answers": [
+              "assistant"
+            ],
+            "hintUk": "Посада в магазині, де вона працювала."
+          },
+          {
+            "answers": [
+              "pressure"
+            ],
+            "hintUk": "Стан, коли багато стресу чи напруги."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I'm looking for a role with more responsibility and the chance to develop new skills."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Кандидатка ніколи не керувала командою.",
+        "answer": false,
+        "explanationUk": "Вона каже, що минулого літа керувала командою з трьох людей."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, як пройшла співбесіда кандидатки.",
+        "keyPointsUk": [
+          "Кандидатка два роки працювала продавчинею, а раніше проходила стажування в маркетинговій агенції",
+          "Минулого літа вона керувала командою з трьох людей",
+          "Вона хоче більше відповідальності й нових навичок",
+          "Її сильна сторона — спокій під тиском"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb1-02",
+    "level": "B1",
+    "title": "A delayed flight",
+    "titleUk": "Затримка рейсу",
+    "topic": "calling an airline about a delayed flight and connection",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "agent",
+          "nameUk": "Представник авіакомпанії"
+        },
+        {
+          "id": "passenger",
+          "nameUk": "Пасажирка"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "agent",
+          "en": "Good afternoon, Skyline Airlines. How can I help you?"
+        },
+        {
+          "speakerId": "passenger",
+          "en": "Hi, I'm calling about flight SK245 to London. I heard it's been delayed."
+        },
+        {
+          "speakerId": "agent",
+          "en": "Let me check... Yes, that's correct. The flight has been delayed by three hours because of bad weather."
+        },
+        {
+          "speakerId": "passenger",
+          "en": "Oh no, that's a problem. I have a connecting flight in London at six o'clock."
+        },
+        {
+          "speakerId": "agent",
+          "en": "I understand. Unfortunately, you will probably miss that connection."
+        },
+        {
+          "speakerId": "passenger",
+          "en": "What can you do for me? I need to get to Edinburgh tonight."
+        },
+        {
+          "speakerId": "agent",
+          "en": "We can book you on a later connecting flight, or you can take a train from London instead."
+        },
+        {
+          "speakerId": "passenger",
+          "en": "I think I'll take the train. Can you also arrange a hotel for me, just in case?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "Yes, if the delay gets longer, we'll send you a message about a hotel voucher."
+        },
+        {
+          "speakerId": "passenger",
+          "en": "Thank you. One more thing — will I get any compensation for this delay?"
+        },
+        {
+          "speakerId": "agent",
+          "en": "Since the delay is caused by the weather, I'm afraid compensation isn't guaranteed, but I'll send you the details by email."
+        },
+        {
+          "speakerId": "passenger",
+          "en": "Okay, thank you for your help."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "На скільки годин затримався рейс?",
+        "options": [
+          "Одну",
+          "Дві",
+          "Три",
+          "Чотири"
+        ],
+        "correctIndex": 2,
+        "explanationUk": "Представник каже: «delayed by three hours»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The flight has been delayed by three hours because of bad ___. You can take a ___ from London instead.",
+        "gaps": [
+          {
+            "answers": [
+              "weather"
+            ],
+            "hintUk": "Причина затримки рейсу."
+          },
+          {
+            "answers": [
+              "train"
+            ],
+            "hintUk": "Інший вид транспорту, яким можна дістатись до Единбурга."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "Unfortunately, you will probably miss that connection."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Пасажирка точно отримає компенсацію за затримку.",
+        "answer": false,
+        "explanationUk": "Представник каже, що компенсація негарантована, бо причина затримки — погода."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, що сталося з рейсом пасажирки і що запропонував представник авіакомпанії.",
+        "keyPointsUk": [
+          "Рейс SK245 до Лондона затримався на три години через погоду",
+          "Пасажирка, ймовірно, пропустить стикувальний рейс до Единбурга",
+          "Представник запропонував пізніший рейс або потяг",
+          "Компенсація за погодну затримку негарантована"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb1-03",
+    "level": "B1",
+    "title": "The evening news",
+    "titleUk": "Вечірні новини",
+    "topic": "a local news report about a new recycling program",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "anchor",
+          "nameUk": "Ведучий новин"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "anchor",
+          "en": "Good evening, and welcome to the local news."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "Our top story tonight is about recycling in the city."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "A new recycling program has been introduced by the city council this month."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "Under this program, every household will be given a separate bin for plastic, paper, and glass."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "The bins are being delivered to houses across the city right now, and most areas should receive theirs within the next two weeks."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "Officials say that the amount of waste sent to landfill has already been reduced by almost ten percent since the program started in a few test neighborhoods last year."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "Residents are encouraged to sort their rubbish carefully, because mixed waste cannot be recycled properly."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "A helpline has also been set up for anyone who has questions about which bin to use."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "In other news, a new cycling path is being built along the river, and it's expected to open next spring."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "That's all for tonight's news."
+        },
+        {
+          "speakerId": "anchor",
+          "en": "Thank you for watching, and we'll see you tomorrow."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що отримає кожне домогосподарство за новою програмою?",
+        "options": [
+          "Знижку на комунальні послуги",
+          "Окремі контейнери для сміття",
+          "Безкоштовний велосипед",
+          "Нову машину"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Ведучий каже: «every household will be given a separate bin for plastic, paper, and glass»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The amount of waste sent to landfill has already been reduced by almost ten ___. A new cycling ___ is being built along the river.",
+        "gaps": [
+          {
+            "answers": [
+              "percent"
+            ],
+            "hintUk": "На скільки відсотків зменшилось сміття на звалищі."
+          },
+          {
+            "answers": [
+              "path"
+            ],
+            "hintUk": "Для велосипедистів уздовж річки."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "A new recycling program has been introduced by the city council this month."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Змішане сміття можна переробити так само добре, як розсортоване.",
+        "answer": false,
+        "explanationUk": "Ведучий каже: «mixed waste cannot be recycled properly» — змішане сміття не можна переробити правильно."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи головні новини з випуску.",
+        "keyPointsUk": [
+          "Місто запровадило нову програму переробки сміття з окремими контейнерами",
+          "Кількість сміття на звалищах уже зменшилась майже на десять відсотків",
+          "Працює гаряча лінія для питань про сортування сміття",
+          "Будують новий велосипедний шлях уздовж річки, відкриття навесні"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb1-04",
+    "level": "B1",
+    "title": "A book recommendation",
+    "titleUk": "Порада щодо книги",
+    "topic": "two friends discussing a crime novel",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "maksym",
+          "nameUk": "Максим"
+        },
+        {
+          "id": "iryna",
+          "nameUk": "Ірина"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "iryna",
+          "en": "Have you read anything good lately?"
+        },
+        {
+          "speakerId": "maksym",
+          "en": "Yes! I just finished a novel that completely surprised me. It's about a detective who has to solve a murder in a small village."
+        },
+        {
+          "speakerId": "iryna",
+          "en": "That sounds like my kind of book. What's it called?"
+        },
+        {
+          "speakerId": "maksym",
+          "en": "It's called 'The Silent Garden.' The author is someone who used to be a police officer herself, so the details feel very real."
+        },
+        {
+          "speakerId": "iryna",
+          "en": "Is it easy to follow, or is it a bit confusing?"
+        },
+        {
+          "speakerId": "maksym",
+          "en": "It's not too difficult, but there are a few characters whose names are similar, which made me confused at first."
+        },
+        {
+          "speakerId": "iryna",
+          "en": "Would you recommend it to someone who doesn't usually read crime novels?"
+        },
+        {
+          "speakerId": "maksym",
+          "en": "Definitely. It's more about the relationships between the characters than just the crime itself."
+        },
+        {
+          "speakerId": "iryna",
+          "en": "I think I'll borrow it from the library this weekend, then."
+        },
+        {
+          "speakerId": "maksym",
+          "en": "Good idea. Just don't read the last chapter first — it will ruin the surprise!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Про що роман, який прочитав Максим?",
+        "options": [
+          "Про кохання в місті",
+          "Про детектива, який розслідує вбивство в селі",
+          "Про подорож навколо світу",
+          "Про кулінарію"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Максим каже: «about a detective who has to solve a murder in a small village»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "The author is someone who used to be a police ___ herself. Just don't read the last ___ first.",
+        "gaps": [
+          {
+            "answers": [
+              "officer"
+            ],
+            "hintUk": "Колишня професія авторки."
+          },
+          {
+            "answers": [
+              "chapter"
+            ],
+            "hintUk": "Остання частина книги."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "It's more about the relationships between the characters than just the crime itself."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Максиму було легко відрізнити всіх персонажів.",
+        "answer": false,
+        "explanationUk": "Він каже, що деякі імена персонажів схожі, і це його трохи заплутало."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, що Максим розповів про книгу «The Silent Garden».",
+        "keyPointsUk": [
+          "Це роман про детектива, який розслідує вбивство в селі",
+          "Авторка раніше працювала в поліції",
+          "Деякі персонажі мають схожі імена, що трохи заплутує",
+          "Максим радить книгу, навіть якщо хтось не любить детективи",
+          "Ірина планує взяти книгу в бібліотеці"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lb1-05",
+    "level": "B1",
+    "title": "Starting a new habit",
+    "titleUk": "Нова звичка",
+    "topic": "two friends talking about starting to exercise regularly",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "nastya",
+          "nameUk": "Настя"
+        },
+        {
+          "id": "oleh",
+          "nameUk": "Олег"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "nastya",
+          "en": "You look tired today. Is everything okay?"
+        },
+        {
+          "speakerId": "oleh",
+          "en": "I'm fine, just a bit sore. I started going for a run every morning this week."
+        },
+        {
+          "speakerId": "nastya",
+          "en": "Really? What made you decide to start running?"
+        },
+        {
+          "speakerId": "oleh",
+          "en": "My doctor told me I should get more exercise, so I decided to try it before I buy an expensive gym membership."
+        },
+        {
+          "speakerId": "nastya",
+          "en": "That's a smart idea. How far do you run?"
+        },
+        {
+          "speakerId": "oleh",
+          "en": "Just two kilometres for now. I'll probably increase the distance once my body gets used to it."
+        },
+        {
+          "speakerId": "nastya",
+          "en": "Do you think you'll keep doing it next month, or will you give up like most people do?"
+        },
+        {
+          "speakerId": "oleh",
+          "en": "Honestly, I think I will keep going, because I've already started sleeping better at night."
+        },
+        {
+          "speakerId": "nastya",
+          "en": "That's great to hear. Maybe I should join you — I've been wanting to eat more vegetables and exercise more too."
+        },
+        {
+          "speakerId": "oleh",
+          "en": "Why don't we run together on Saturday mornings? It's easier to stay motivated with a friend."
+        },
+        {
+          "speakerId": "nastya",
+          "en": "Deal! If it works out, we could even think about running a short race together one day."
+        },
+        {
+          "speakerId": "oleh",
+          "en": "That sounds like a great goal. Let's start this Saturday."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Чому Олег почав бігати?",
+        "options": [
+          "Лікар порадив більше рухатись",
+          "Він хоче схуднути до відпустки",
+          "Друг попросив приєднатись",
+          "Йому подобається дощова погода"
+        ],
+        "correctIndex": 0,
+        "explanationUk": "Олег каже: «My doctor told me I should get more exercise»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Just two ___ for now. It's easier to stay ___ with a friend.",
+        "gaps": [
+          {
+            "answers": [
+              "kilometres",
+              "kilometers"
+            ],
+            "hintUk": "Відстань, яку зараз пробігає Олег."
+          },
+          {
+            "answers": [
+              "motivated"
+            ],
+            "hintUk": "Що легше підтримувати разом із другом."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I think I will keep going, because I've already started sleeping better at night."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Настя теж уже кілька тижнів бігає щоранку.",
+        "answer": false,
+        "explanationUk": "Настя лише каже, що хоче приєднатись і більше їсти овочів — вона ще не почала бігати."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, про що домовились Олег і Настя.",
+        "keyPointsUk": [
+          "Олег почав бігати щоранку за порадою лікаря",
+          "Поки що він пробігає два кілометри",
+          "Він уже помітив, що краще спить",
+          "Настя хоче приєднатись і більше їсти овочів",
+          "Вони домовились бігати разом по суботах і подумати про забіг"
+        ]
+      }
+    ]
   }
 ]

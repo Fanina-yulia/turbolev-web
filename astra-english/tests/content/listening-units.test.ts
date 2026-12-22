@@ -6,14 +6,16 @@ import {
 } from "@/lib/curriculum-listening";
 
 /**
- * Listening Academy schema guardrails (Q12-Q13 of "Черга автоматизації").
+ * Listening Academy schema guardrails (Q12-Q14 of "Черга автоматизації").
  *
  * Q12 added a prep-only schema plus one example A2 unit (la2-01) as a format
  * reference. Q13 added 5 more full A2 units (la2-02..la2-06) per that schema,
- * so there are now 6 full A2 listening units in total. Content for B1/B2/C1
- * is Q14-Q15, the player UI is Q16, real TTS audio is Q17.
+ * so there are now 6 full A2 listening units in total. Q14 added 5 full B1
+ * units (lb1-01..lb1-05), longer than A2 (8-14 dialogue lines, 120-180 word
+ * monologues). Content for B2/C1 is Q15, the player UI is Q16, real TTS
+ * audio is Q17.
  */
-describe("listening academy schema (Q12-Q13)", () => {
+describe("listening academy schema (Q12-Q14)", () => {
   it("parses listening-units.json without throwing, and finds the example unit", () => {
     const units = getListeningUnits();
     expect(units.length).toBeGreaterThanOrEqual(1);
@@ -81,6 +83,79 @@ describe("listening academy schema (Q12-Q13)", () => {
   it("every A2 gap-filling exercise has at least one gap, each with a non-empty answer", () => {
     const a2 = getListeningUnits().filter((u) => u.level === "A2");
     for (const u of a2) {
+      const gap = u.exercises.find((e) => e.type === "gap-filling");
+      expect(gap, `${u.id} has a gap-filling exercise`).toBeDefined();
+      if (gap?.type === "gap-filling") {
+        expect(gap.gaps.length, `${u.id} gap count`).toBeGreaterThan(0);
+        for (const g of gap.gaps) {
+          expect(g.answers.length, `${u.id} gap answers`).toBeGreaterThan(0);
+          expect(g.answers[0].trim().length, `${u.id} gap answer text`).toBeGreaterThan(0);
+        }
+      }
+    }
+  });
+
+  it("has exactly 5 full B1 listening units (lb1-01..lb1-05 from Q14)", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    expect(b1).toHaveLength(5);
+    const ids = b1.map((u) => u.id).sort();
+    expect(ids).toEqual(["lb1-01", "lb1-02", "lb1-03", "lb1-04", "lb1-05"]);
+    for (const u of b1) {
+      expect(u.status, `${u.id} status`).toBe("full");
+      expect(u.topic.length, `${u.id} topic`).toBeGreaterThan(0);
+    }
+  });
+
+  it("every B1 dialogue has 8-14 lines (longer than A2), each line referencing a declared speaker", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    for (const u of b1) {
+      if (u.audioScript.kind !== "dialogue") continue;
+      expect(u.audioScript.lines.length, `${u.id} line count`).toBeGreaterThanOrEqual(8);
+      expect(u.audioScript.lines.length, `${u.id} line count`).toBeLessThanOrEqual(14);
+      const speakerIds = new Set(u.audioScript.speakers.map((s) => s.id));
+      for (const line of u.audioScript.lines) {
+        expect(speakerIds.has(line.speakerId), `${u.id}: unknown speakerId ${line.speakerId}`).toBe(true);
+      }
+    }
+  });
+
+  it("every B1 monologue has roughly 120-180 words, from a single declared speaker", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    const monologues = b1.filter((u) => u.audioScript.kind === "monologue");
+    expect(monologues.length, "at least one monologue unit (Q14 asked for a dialogue/monologue mix)").toBeGreaterThan(0);
+    for (const u of monologues) {
+      expect(u.audioScript.speakers, `${u.id} speaker count`).toHaveLength(1);
+      const wordCount = u.audioScript.lines
+        .map((l) => l.en.trim().split(/\s+/).length)
+        .reduce((a, b) => a + b, 0);
+      expect(wordCount, `${u.id} word count`).toBeGreaterThanOrEqual(120);
+      expect(wordCount, `${u.id} word count`).toBeLessThanOrEqual(180);
+    }
+  });
+
+  it("every B1 unit has exactly one exercise of each of the 5 required types", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    for (const u of b1) {
+      const types = u.exercises.map((e) => e.type).sort();
+      expect(types, u.id).toEqual(["dictation", "gap-filling", "multiple-choice", "retelling", "true-false"]);
+    }
+  });
+
+  it("every B1 multiple-choice correctIndex points at a real option", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    for (const u of b1) {
+      const mc = u.exercises.find((e) => e.type === "multiple-choice");
+      expect(mc, `${u.id} has a multiple-choice exercise`).toBeDefined();
+      if (mc?.type === "multiple-choice") {
+        expect(mc.correctIndex, `${u.id} correctIndex`).toBeGreaterThanOrEqual(0);
+        expect(mc.correctIndex, `${u.id} correctIndex`).toBeLessThan(mc.options.length);
+      }
+    }
+  });
+
+  it("every B1 gap-filling exercise has at least one gap, each with a non-empty answer", () => {
+    const b1 = getListeningUnits().filter((u) => u.level === "B1");
+    for (const u of b1) {
       const gap = u.exercises.find((e) => e.type === "gap-filling");
       expect(gap, `${u.id} has a gap-filling exercise`).toBeDefined();
       if (gap?.type === "gap-filling") {
