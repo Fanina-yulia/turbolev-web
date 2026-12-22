@@ -52,6 +52,16 @@ describe("units content", () => {
     }
   });
 
+  it("has at least 5 full B2 units with 12 sentenceConstructor / 8 dictation items (Q4 in progress)", () => {
+    const b2 = units.filter((u) => u.level === "B2");
+    expect(b2.length, "B2 units").toBeGreaterThanOrEqual(5);
+    for (const u of b2) {
+      expect(u.status, `${u.id} status`).toBe("full");
+      expect(u.sentenceConstructor?.length, `${u.id} sentenceConstructor`).toBe(12);
+      expect(u.dictation?.length, `${u.id} dictation`).toBe(8);
+    }
+  });
+
   it("no unit has fewer than 8 vocabulary items when status is full", () => {
     for (const u of units) {
       if (u.status === "full") {

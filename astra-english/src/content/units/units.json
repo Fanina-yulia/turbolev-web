@@ -6336,5 +6336,1111 @@
       "minWords": 30,
       "exampleAnswerEn": "I have learned a lot since I started this course. If I keep practising every day, I will become more fluent. My pronunciation must have improved because people understand me better now. I was told by my teacher that my writing has improved too. This progress was achieved through daily practice. I wish I had started learning English even earlier."
     }
+  },
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "title": "A trip I'll never forget",
+    "titleUk": "Подорож, яку я ніколи не забуду",
+    "goal": "Tell a personal story in the past, clearly showing which event happened first using Past Perfect.",
+    "grammarFocus": [
+      "Past Perfect Simple vs Past Simple",
+      "time clauses: after, before, by the time, as soon as",
+      "Past Perfect Continuous for background actions"
+    ],
+    "vocabulary": [
+      {
+        "word": "journey",
+        "translationUk": "подорож (довга)",
+        "exampleEn": "It was the longest journey of my life."
+      },
+      {
+        "word": "realize",
+        "translationUk": "усвідомити",
+        "exampleEn": "I realized I had forgotten my passport."
+      },
+      {
+        "word": "delay",
+        "translationUk": "затримка",
+        "exampleEn": "Our flight was delayed by three hours."
+      },
+      {
+        "word": "exhausted",
+        "translationUk": "виснажений",
+        "exampleEn": "By the time we arrived, we were exhausted."
+      },
+      {
+        "word": "unforgettable",
+        "translationUk": "незабутній",
+        "exampleEn": "It turned into an unforgettable adventure."
+      },
+      {
+        "word": "in advance",
+        "translationUk": "заздалегідь",
+        "exampleEn": "We had booked the hotel in advance."
+      },
+      {
+        "word": "miss (a flight/train)",
+        "translationUk": "запізнитися на (рейс/потяг)",
+        "exampleEn": "We almost missed our train."
+      },
+      {
+        "word": "turn out",
+        "translationUk": "виявитися, скластися",
+        "exampleEn": "Everything turned out fine in the end."
+      },
+      {
+        "word": "panic",
+        "translationUk": "панікувати",
+        "exampleEn": "I started to panic when I couldn't find my phone."
+      },
+      {
+        "word": "relief",
+        "translationUk": "полегшення",
+        "exampleEn": "It was such a relief when we finally landed."
+      }
+    ],
+    "scenario": "Ти розповідаєш Еммі історію про подорож (реальну чи вигадану), в якій щось пішло не так, перш ніж усе владналося — потрібно чітко показати, що сталося раніше, а що пізніше.",
+    "successCriteria": [
+      "Правильно розрізняє Past Simple (що сталось) і Past Perfect (що сталося раніше)",
+      "Використовує щонайменше два часові сполучники (after, before, by the time, as soon as)",
+      "Будує зв'язну історію з початком, кульмінацією і завершенням"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Коли ми прибули в аеропорт, наш рейс уже скасували.",
+        "en": "When we arrived at the airport, our flight had already been cancelled.",
+        "acceptableVariants": [
+          "When we arrived at the airport, our flight had already been cancelled.",
+          "When we got to the airport, our flight had already been cancelled."
+        ],
+        "hintUk": "Past Perfect Passive: had been cancelled — подія сталася до прибуття.",
+        "commonMistakeUk": "When we arrived, our flight was already cancelled — краще had been cancelled, щоб чітко показати, що це сталося раніше за прибуття."
+      },
+      {
+        "uk": "Я усвідомила, що забула вдома паспорт, лише коли ми вже сиділи в таксі.",
+        "en": "I realized I had forgotten my passport at home only when we were already sitting in the taxi.",
+        "acceptableVariants": [
+          "I realized I had forgotten my passport at home only when we were already sitting in the taxi."
+        ],
+        "hintUk": "had forgotten — дія, що відбулась раніше моменту усвідомлення.",
+        "commonMistakeUk": "I realized I forgot my passport — без Past Perfect незрозуміло, що це сталося раніше."
+      },
+      {
+        "uk": "Перш ніж ми встигли поскаржитися, працівниця аеропорту вже знайшла нам інший рейс.",
+        "en": "Before we could complain, the airport worker had already found us another flight.",
+        "acceptableVariants": [
+          "Before we could complain, the airport worker had already found us another flight."
+        ],
+        "hintUk": "Before + Past Perfect — дія завершилась ще до іншої.",
+        "commonMistakeUk": "Before we could complain, the airport worker found us another flight — теж можливо, але had found підкреслює завершеність до моменту скарги."
+      },
+      {
+        "uk": "Щойно ми сіли в літак, я почала панікувати через турбулентність.",
+        "en": "As soon as we got on the plane, I started to panic because of the turbulence.",
+        "acceptableVariants": [
+          "As soon as we got on the plane, I started to panic because of the turbulence."
+        ],
+        "hintUk": "As soon as + Past Simple — дві події одна за одною.",
+        "commonMistakeUk": "As soon as we had got on the plane — тут Past Perfect не потрібен, бо події йдуть одна за одною без розриву в часі."
+      },
+      {
+        "uk": "На той момент, коли ми приземлились, аеропорт уже закрив термінал видачі багажу.",
+        "en": "By the time we landed, the airport had already closed the baggage terminal.",
+        "acceptableVariants": [
+          "By the time we landed, the airport had already closed the baggage terminal."
+        ],
+        "hintUk": "By the time + Past Simple, + Past Perfect у головному реченні.",
+        "commonMistakeUk": "By the time we landed, the airport already closed — потрібен Past Perfect (had closed), бо дія завершилась до приземлення."
+      },
+      {
+        "uk": "Виявилося, що готель, який ми бронювали заздалегідь, був зачинений на ремонт.",
+        "en": "It turned out that the hotel we had booked in advance was closed for renovation.",
+        "acceptableVariants": [
+          "It turned out that the hotel we had booked in advance was closed for renovation."
+        ],
+        "hintUk": "had booked — бронювання відбулося раніше за те, що ми дізнались.",
+        "commonMistakeUk": "the hotel we booked in advance was closed — можливо, але had booked підкреслює дію, завершену задовго до цього моменту історії."
+      },
+      {
+        "uk": "Доки адміністратор шукав нам інший номер, ми вже встигли випити три кави з нервів.",
+        "en": "While the receptionist was looking for another room, we had already drunk three coffees out of nervousness.",
+        "acceptableVariants": [
+          "While the receptionist was looking for another room, we had already drunk three coffees out of nervousness."
+        ],
+        "hintUk": "Past Continuous (фон) + Past Perfect (що вже сталося до цього).",
+        "commonMistakeUk": "we already drank three coffees — без had тут незрозуміло, що це сталося раніше паралельної дії."
+      },
+      {
+        "uk": "Я ніколи раніше не почувалася таким полегшенням, як тоді, коли ми нарешті знайшли кімнату.",
+        "en": "I had never felt such relief before as when we finally found a room.",
+        "acceptableVariants": [
+          "I had never felt such relief before as when we finally found a room."
+        ],
+        "hintUk": "had never felt — досвід до певного моменту в минулому (Past Perfect для 'ніколи раніше').",
+        "commonMistakeUk": "I never felt such relief before — у розповіді про минуле для 'ніколи до того моменту' потрібен Past Perfect."
+      },
+      {
+        "uk": "Виявилось, що мій друг уже чекав на нас у лобі більше години.",
+        "en": "It turned out that my friend had already been waiting for us in the lobby for more than an hour.",
+        "acceptableVariants": [
+          "It turned out that my friend had already been waiting for us in the lobby for more than an hour."
+        ],
+        "hintUk": "Past Perfect Continuous — тривала дія, що відбувалась до моменту в минулому.",
+        "commonMistakeUk": "my friend already waited for more than an hour — для тривалості перед іншою минулою подією краще had been waiting."
+      },
+      {
+        "uk": "Після того як ми нарешті розпакували валізи, ми просто впали спати.",
+        "en": "After we had finally unpacked our suitcases, we just collapsed into bed.",
+        "acceptableVariants": [
+          "After we had finally unpacked our suitcases, we just collapsed into bed."
+        ],
+        "hintUk": "After + Past Perfect — завершена дія перед наступною.",
+        "commonMistakeUk": "After we finally unpacked, we just collapsed — теж можливо без Perfect, та had unpacked підкреслює повну завершеність перед сном."
+      },
+      {
+        "uk": "Коли ми нарешті розповіли цю історію вдома, усі довго сміялися.",
+        "en": "When we finally told this story at home, everyone laughed for a long time.",
+        "acceptableVariants": [
+          "When we finally told this story at home, everyone laughed for a long time."
+        ],
+        "hintUk": "Past Simple — проста послідовна дія, фінал історії.",
+        "commonMistakeUk": "When we finally had told this story — тут Past Perfect зайвий, бо це остання подія в хронології, а не така, що сталась 'раніше за'."
+      },
+      {
+        "uk": "Озираючись назад, я рада, що ця подорож пішла не за планом — вийшла незабутня історія.",
+        "en": "Looking back, I'm glad this trip didn't go as planned — it turned into an unforgettable story.",
+        "acceptableVariants": [
+          "Looking back, I'm glad this trip didn't go as planned — it turned into an unforgettable story."
+        ],
+        "hintUk": "Looking back — вступна фраза для рефлексії; Present Simple для теперішньої оцінки.",
+        "commonMistakeUk": "Looking back, I was glad — для оцінки зараз (в момент розповіді) потрібен Present Simple (I'm glad), а не Past."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "By the time we arrived, the shop had already closed.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "She had never travelled abroad before that summer.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "We had been waiting for almost two hours when the bus finally came.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "After he had finished his homework, he watched a film.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I realized I had left my keys at my friend's house.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The train had already left by the time we got to the station.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "It turned out that someone had already taken our seats.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Looking back, I think it was the best trip we had ever had.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши 6 речень про подорож чи поїздку, яка пішла не за планом. Використай Past Perfect, щоб показати, що сталося раніше за інші події.",
+      "promptEn": "Write 6 sentences about a trip that didn't go as planned. Use Past Perfect to show what had happened before other events.",
+      "minWords": 30,
+      "exampleAnswerEn": "Last summer we went to the mountains for a weekend trip. By the time we reached the campsite, it had already started to rain heavily. We realized we had forgotten the tent poles at home. While my brother was looking for a solution, I had already found an old plastic sheet in the car. After we had fixed a makeshift shelter, we finally relaxed and laughed about it. Looking back, it's one of my favourite memories."
+    }
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "title": "If I could go back",
+    "titleUk": "Якби я могла повернутися назад",
+    "goal": "Talk about past regrets and hypothetical past situations using the Third Conditional and wish / if only.",
+    "grammarFocus": [
+      "Third conditional (if + past perfect, would have + past participle)",
+      "wish / if only + past perfect (regrets about the past)",
+      "mixed conditional (past condition, present result)"
+    ],
+    "vocabulary": [
+      {
+        "word": "regret",
+        "translationUk": "шкодувати / жаль",
+        "exampleEn": "I regret not studying harder for that exam."
+      },
+      {
+        "word": "decision",
+        "translationUk": "рішення",
+        "exampleEn": "It was a difficult decision to make."
+      },
+      {
+        "word": "opportunity",
+        "translationUk": "можливість",
+        "exampleEn": "I missed a great opportunity last year."
+      },
+      {
+        "word": "look back",
+        "translationUk": "озиратися назад, згадувати",
+        "exampleEn": "When I look back, I see things differently now."
+      },
+      {
+        "word": "in hindsight",
+        "translationUk": "заднім числом, озираючись назад",
+        "exampleEn": "In hindsight, I should have listened to my parents."
+      },
+      {
+        "word": "hesitate",
+        "translationUk": "вагатися",
+        "exampleEn": "I hesitated too long and missed my chance."
+      },
+      {
+        "word": "consequence",
+        "translationUk": "наслідок",
+        "exampleEn": "Every decision has consequences."
+      },
+      {
+        "word": "worth it",
+        "translationUk": "того варте",
+        "exampleEn": "The risk was worth it in the end."
+      },
+      {
+        "word": "stand up for",
+        "translationUk": "заступатися за, відстоювати",
+        "exampleEn": "I wish I had stood up for my friend that day."
+      },
+      {
+        "word": "confidence",
+        "translationUk": "впевненість",
+        "exampleEn": "If I had had more confidence, I would have spoken up."
+      }
+    ],
+    "scenario": "Ти разом з Еммою обговорюєш рішення з минулого (своє або вигаданого персонажа), яке могло піти інакше, і уявляєш, що було б, якби ти вчинила по-іншому.",
+    "successCriteria": [
+      "Правильно будує Third Conditional (if + Past Perfect, would have + V3)",
+      "Використовує wish/if only для вираження жалю про минуле",
+      "Пояснює, чому рішення було складним, і робить висновок на майбутнє"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Якби я більше готувалася, я б здала той іспит.",
+        "en": "If I had prepared more, I would have passed that exam.",
+        "acceptableVariants": [
+          "If I had prepared more, I would have passed that exam."
+        ],
+        "hintUk": "Third Conditional: if + had + V3, would have + V3.",
+        "commonMistakeUk": "If I prepared more, I would have passed — в if-частині потрібен Past Perfect (had prepared), а не Past Simple."
+      },
+      {
+        "uk": "Якби вона не вагалася так довго, вона б отримала ту роботу.",
+        "en": "If she hadn't hesitated for so long, she would have got that job.",
+        "acceptableVariants": [
+          "If she hadn't hesitated for so long, she would have got that job."
+        ],
+        "hintUk": "Заперечна умова: hadn't + V3.",
+        "commonMistakeUk": "If she didn't hesitate so long — для Third Conditional потрібен had + not (hadn't) + V3."
+      },
+      {
+        "uk": "Шкода, що я не підтримала подругу в той момент.",
+        "en": "I wish I had supported my friend at that moment.",
+        "acceptableVariants": [
+          "I wish I had supported my friend at that moment."
+        ],
+        "hintUk": "Wish + Past Perfect — жаль про минуле.",
+        "commonMistakeUk": "I wish I supported my friend — для жалю про минуле потрібен Past Perfect (had supported), не Past Simple."
+      },
+      {
+        "uk": "Якби ж я тоді мала більше впевненості в собі.",
+        "en": "If only I had had more confidence back then.",
+        "acceptableVariants": [
+          "If only I had had more confidence back then."
+        ],
+        "hintUk": "If only + Past Perfect — сильніший емоційний жаль, ніж wish.",
+        "commonMistakeUk": "If only I had more confidence — для минулого потрібне подвійне had: had had (had + мати)."
+      },
+      {
+        "uk": "Якби він не прийняв те рішення поспіхом, наслідки могли б бути іншими.",
+        "en": "If he hadn't made that decision in a hurry, the consequences could have been different.",
+        "acceptableVariants": [
+          "If he hadn't made that decision in a hurry, the consequences could have been different."
+        ],
+        "hintUk": "could have been — можливий альтернативний результат у минулому.",
+        "commonMistakeUk": "the consequences could be different — для минулої гіпотези потрібне could have been."
+      },
+      {
+        "uk": "Озираючись назад, я розумію, що ризик був того вартий.",
+        "en": "Looking back, I realize the risk was worth it.",
+        "acceptableVariants": [
+          "Looking back, I realize the risk was worth it."
+        ],
+        "hintUk": "Looking back + Present Simple — оцінка з точки зору сьогодні.",
+        "commonMistakeUk": "Looking back, I realized — для теперішньої точки зору (зараз, коли говориш) потрібен Present Simple."
+      },
+      {
+        "uk": "Якби ти заступилася за нього тоді, він би зараз тобі довіряв.",
+        "en": "If you had stood up for him then, he would trust you now.",
+        "acceptableVariants": [
+          "If you had stood up for him then, he would trust you now."
+        ],
+        "hintUk": "Mixed conditional: умова в минулому (had stood up), результат зараз (would trust).",
+        "commonMistakeUk": "If you had stood up for him then, he would have trusted you now — would have trusted описує результат у минулому, а не зараз; для теперішнього результату потрібне просто would trust."
+      },
+      {
+        "uk": "Якби вони скористалися тією можливістю, їхнє життя могло скластися зовсім інакше.",
+        "en": "If they had taken that opportunity, their life could have turned out completely differently.",
+        "acceptableVariants": [
+          "If they had taken that opportunity, their life could have turned out completely differently."
+        ],
+        "hintUk": "could have turned out — альтернативний можливий розвиток подій.",
+        "commonMistakeUk": "their life could turn out differently — для минулої нереалізованої можливості потрібне could have turned out."
+      },
+      {
+        "uk": "Шкода, що ніхто мені тоді не сказав правди.",
+        "en": "I wish somebody had told me the truth back then.",
+        "acceptableVariants": [
+          "I wish somebody had told me the truth back then."
+        ],
+        "hintUk": "Wish + Past Perfect (подія з іншим підметом).",
+        "commonMistakeUk": "I wish somebody told me the truth — потрібен Past Perfect для жалю про минуле: had told."
+      },
+      {
+        "uk": "Якби я не хвилювалась так сильно, я б говорила набагато впевненіше.",
+        "en": "If I hadn't been so nervous, I would have spoken much more confidently.",
+        "acceptableVariants": [
+          "If I hadn't been so nervous, I would have spoken much more confidently."
+        ],
+        "hintUk": "hadn't been — заперечна форма стану в минулому.",
+        "commonMistakeUk": "If I wasn't so nervous, I would have spoken — для Third Conditional потрібен Past Perfect: hadn't been."
+      },
+      {
+        "uk": "Кожне рішення має наслідки, навіть якщо ми не бачимо їх одразу.",
+        "en": "Every decision has consequences, even if we don't see them right away.",
+        "acceptableVariants": [
+          "Every decision has consequences, even if we don't see them right away."
+        ],
+        "hintUk": "Present Simple для загальної істини, не умовне речення тут.",
+        "commonMistakeUk": "Every decision had consequences — для загального твердження (завжди правда) потрібен Present Simple."
+      },
+      {
+        "uk": "Якби я тоді не завагалася, усе могло б бути зовсім інакшим сьогодні.",
+        "en": "If I hadn't hesitated back then, everything could be completely different today.",
+        "acceptableVariants": [
+          "If I hadn't hesitated back then, everything could be completely different today."
+        ],
+        "hintUk": "Mixed conditional: минула умова (hadn't hesitated) + сьогоднішній можливий результат (could be).",
+        "commonMistakeUk": "everything could have been different today — для результату саме сьогодні (не в минулому) потрібне просто could be, без have been."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "If I had known the truth, I would have acted differently.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I wish I had studied harder for that test.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "If only she had told me sooner.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "If he hadn't missed the bus, he wouldn't have been late.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Looking back, I think it was the right decision.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "If you had asked for help, things could have been easier.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I wish somebody had warned me about the consequences.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "If I hadn't hesitated then, my life could be different now.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши 6 речень про рішення з минулого (своє чи вигаданого персонажа), яке могло піти інакше. Використай Third Conditional і wish/if only.",
+      "promptEn": "Write 6 sentences about a past decision (your own or a character's) that could have gone differently. Use the Third Conditional and wish / if only.",
+      "minWords": 30,
+      "exampleAnswerEn": "A few years ago, I was too shy to join the school drama club. If I had joined, I would have made new friends much faster. I wish I had had more confidence back then. If only I had asked someone to go with me. Looking back, I realize that fear was holding me back more than anything real. If I hadn't hesitated, my life now could be a little different."
+    }
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "title": "Behind the scenes",
+    "titleUk": "За лаштунками",
+    "goal": "Describe processes and services using the passive voice across tenses and the causative have/get something done.",
+    "grammarFocus": [
+      "Passive voice: present, past, future, and modal passives",
+      "causative: have/get something done",
+      "passive with reporting verbs (it is said that...)"
+    ],
+    "vocabulary": [
+      {
+        "word": "process",
+        "translationUk": "процес",
+        "exampleEn": "The whole process takes about a week."
+      },
+      {
+        "word": "repair",
+        "translationUk": "ремонтувати / ремонт",
+        "exampleEn": "I need to get my laptop repaired."
+      },
+      {
+        "word": "deliver",
+        "translationUk": "доставляти",
+        "exampleEn": "The package was delivered this morning."
+      },
+      {
+        "word": "release",
+        "translationUk": "випускати (продукт, фільм)",
+        "exampleEn": "The new album will be released next month."
+      },
+      {
+        "word": "manufacture",
+        "translationUk": "виробляти",
+        "exampleEn": "These phones are manufactured in several countries."
+      },
+      {
+        "word": "deadline",
+        "translationUk": "дедлайн, кінцевий термін",
+        "exampleEn": "The project must be finished by the deadline."
+      },
+      {
+        "word": "inspect",
+        "translationUk": "перевіряти, оглядати",
+        "exampleEn": "Every product is inspected before it leaves the factory."
+      },
+      {
+        "word": "reliable",
+        "translationUk": "надійний",
+        "exampleEn": "This service is known to be very reliable."
+      },
+      {
+        "word": "recommend",
+        "translationUk": "рекомендувати",
+        "exampleEn": "This app is highly recommended by many users."
+      },
+      {
+        "word": "involve",
+        "translationUk": "включати в себе, залучати",
+        "exampleEn": "The process involves several stages."
+      }
+    ],
+    "scenario": "Ти пояснюєш Еммі, як щось влаштовано «за лаштунками» — як виробляють улюблений продукт, знімають серіал чи готують захід — використовуючи пасивний стан і конструкцію have something done.",
+    "successCriteria": [
+      "Вживає пасивний стан у щонайменше трьох різних часах",
+      "Правильно будує конструкцію have/get something done",
+      "Описує процес послідовно, крок за кроком"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Цей серіал знімають у трьох різних країнах.",
+        "en": "This series is filmed in three different countries.",
+        "acceptableVariants": [
+          "This series is filmed in three different countries."
+        ],
+        "hintUk": "Present Simple Passive: is/are + V3.",
+        "commonMistakeUk": "This series films in three countries — серіал не знімає сам себе, тому потрібен пасив: is filmed."
+      },
+      {
+        "uk": "Новий сезон випустять наступного місяця.",
+        "en": "The new season will be released next month.",
+        "acceptableVariants": [
+          "The new season will be released next month."
+        ],
+        "hintUk": "Future Passive: will be + V3.",
+        "commonMistakeUk": "The new season will release next month — потрібен пасив: will be released."
+      },
+      {
+        "uk": "Мій телефон відремонтували вчора.",
+        "en": "My phone was repaired yesterday.",
+        "acceptableVariants": [
+          "My phone was repaired yesterday."
+        ],
+        "hintUk": "Past Simple Passive.",
+        "commonMistakeUk": "My phone repaired yesterday — без was дія виглядає так, ніби телефон сам щось зробив; потрібно was repaired."
+      },
+      {
+        "uk": "Я віддала ремонтувати свій телефон учора.",
+        "en": "I had my phone repaired yesterday.",
+        "acceptableVariants": [
+          "I had my phone repaired yesterday."
+        ],
+        "hintUk": "Causative: have + object + V3 — хтось інший виконав дію для тебе.",
+        "commonMistakeUk": "I repaired my phone yesterday означає, що ти сама це зробила; якщо ремонтував майстер, потрібне have + V3: had my phone repaired."
+      },
+      {
+        "uk": "Цю модель виробляють у кількох країнах світу.",
+        "en": "This model is manufactured in several countries around the world.",
+        "acceptableVariants": [
+          "This model is manufactured in several countries around the world."
+        ],
+        "hintUk": "Present Simple Passive для загального факту.",
+        "commonMistakeUk": "This model manufactures in several countries — модель нічого не виробляє сама, тому потрібен пасив: is manufactured."
+      },
+      {
+        "uk": "Кожен продукт перевіряють перед тим, як він покидає фабрику.",
+        "en": "Every product is inspected before it leaves the factory.",
+        "acceptableVariants": [
+          "Every product is inspected before it leaves the factory."
+        ],
+        "hintUk": "Present Simple Passive + time clause (before).",
+        "commonMistakeUk": "Every product inspects before it leaves — потрібен пасив: is inspected."
+      },
+      {
+        "uk": "Мені мають підстригти волосся завтра.",
+        "en": "I'm having my hair cut tomorrow.",
+        "acceptableVariants": [
+          "I'm having my hair cut tomorrow."
+        ],
+        "hintUk": "Causative в Present Continuous для запланованої дії — зроблять не ти сама.",
+        "commonMistakeUk": "I'm cutting my hair tomorrow означає, що ти сама собі стрижеш волосся; для перукарні потрібно having my hair cut."
+      },
+      {
+        "uk": "Кажуть, що цей застосунок дуже надійний.",
+        "en": "This app is said to be very reliable.",
+        "acceptableVariants": [
+          "This app is said to be very reliable."
+        ],
+        "hintUk": "Passive with reporting verb: is said to be.",
+        "commonMistakeUk": "People say this app is very reliable — теж правильно, але просять саме пасивну конструкцію is said to be, яка звучить більш формально/нейтрально."
+      },
+      {
+        "uk": "Посилку вже доставили цього ранку.",
+        "en": "The package has already been delivered this morning.",
+        "acceptableVariants": [
+          "The package has already been delivered this morning."
+        ],
+        "hintUk": "Present Perfect Passive: has been + V3.",
+        "commonMistakeUk": "The package already delivered this morning — потрібен допоміжний has been: has already been delivered."
+      },
+      {
+        "uk": "Проєкт має бути завершений до дедлайну.",
+        "en": "The project must be finished by the deadline.",
+        "acceptableVariants": [
+          "The project must be finished by the deadline."
+        ],
+        "hintUk": "Modal passive: must be + V3.",
+        "commonMistakeUk": "The project must finish by the deadline — проєкт не завершує сам себе, тому потрібен пасив: must be finished."
+      },
+      {
+        "uk": "Цей застосунок дуже рекомендують користувачі по всьому світу.",
+        "en": "This app is highly recommended by users all over the world.",
+        "acceptableVariants": [
+          "This app is highly recommended by users all over the world."
+        ],
+        "hintUk": "Present Simple Passive + by-agent.",
+        "commonMistakeUk": "This app highly recommends by users — неправильний порядок слів і форма; потрібно is highly recommended by."
+      },
+      {
+        "uk": "Процес включає кілька етапів, і кожен з них ретельно контролюється.",
+        "en": "The process involves several stages, and each of them is carefully monitored.",
+        "acceptableVariants": [
+          "The process involves several stages, and each of them is carefully monitored."
+        ],
+        "hintUk": "Active (involves) + Passive (is monitored) в одному реченні.",
+        "commonMistakeUk": "each of them carefully monitors — етап не контролює сам себе; потрібен пасив: is monitored."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "This phone is made in several countries.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "My bike was fixed yesterday.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I'm getting my hair cut tomorrow.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The parcel has already been delivered.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The new film will be released next year.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The work must be finished by Friday.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "This restaurant is said to be the best in town.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Every item is checked before it leaves the factory.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши 6 речень про те, як влаштовано виробництво чи створення чогось, що тобі цікаво (продукт, серіал, їжа тощо). Використай пасивний стан і have/get something done.",
+      "promptEn": "Write 6 sentences about how something you find interesting is made or produced (a product, a show, food, etc). Use the passive voice and have/get something done.",
+      "minWords": 30,
+      "exampleAnswerEn": "My favourite sneakers are made in several factories around the world. The materials are chosen very carefully before production starts. Each pair is inspected before it is sent to the shop. Sometimes customers have their shoes customised with their own design. The new collection will be released next spring. It's said that this brand is one of the most reliable on the market."
+    }
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "title": "She asked me...",
+    "titleUk": "Вона запитала мене...",
+    "goal": "Report what people asked, said or told you to do, using reported questions, commands and a wider range of reporting verbs.",
+    "grammarFocus": [
+      "Reported questions (yes/no and wh-questions)",
+      "Reported commands and requests (tell/ask + object + to-infinitive)",
+      "Reporting verbs: suggest, advise, warn, deny, admit, promise"
+    ],
+    "vocabulary": [
+      {
+        "word": "argument",
+        "translationUk": "сварка, суперечка",
+        "exampleEn": "We had a small argument about the plan."
+      },
+      {
+        "word": "admit",
+        "translationUk": "визнавати",
+        "exampleEn": "He admitted that he was wrong."
+      },
+      {
+        "word": "deny",
+        "translationUk": "заперечувати",
+        "exampleEn": "She denied breaking the vase."
+      },
+      {
+        "word": "warn",
+        "translationUk": "попереджати",
+        "exampleEn": "My mum warned me not to be late."
+      },
+      {
+        "word": "suggest",
+        "translationUk": "пропонувати",
+        "exampleEn": "He suggested going to the cinema."
+      },
+      {
+        "word": "promise",
+        "translationUk": "обіцяти",
+        "exampleEn": "She promised to call me back."
+      },
+      {
+        "word": "complain",
+        "translationUk": "скаржитися",
+        "exampleEn": "They complained about the noise."
+      },
+      {
+        "word": "advise",
+        "translationUk": "радити",
+        "exampleEn": "The teacher advised me to practise more."
+      },
+      {
+        "word": "misunderstand",
+        "translationUk": "неправильно зрозуміти",
+        "exampleEn": "I think we misunderstood each other."
+      },
+      {
+        "word": "apologize",
+        "translationUk": "вибачатися",
+        "exampleEn": "He apologized for being rude."
+      }
+    ],
+    "scenario": "Ти переказуєш Еммі розмову, яка нещодавно відбулась (справжню чи вигадану) — хто що запитав, попросив зробити чи порадив, і як виникло непорозуміння.",
+    "successCriteria": [
+      "Правильно будує непрямі питання без допоміжного дієслова і знаку питання",
+      "Переказує прохання/накази через tell/ask + object + to-infinitive",
+      "Використовує щонайменше три різні дієслова переказу (suggest, warn, admit тощо)"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Вона запитала мене, чи я вже зробила домашнє завдання.",
+        "en": "She asked me if I had already done my homework.",
+        "acceptableVariants": [
+          "She asked me if I had already done my homework."
+        ],
+        "hintUk": "Reported yes/no question: if/whether + прямий порядок слів.",
+        "commonMistakeUk": "She asked me if had I already done — у непрямому питанні порядок слів прямий (I had done), без інверсії."
+      },
+      {
+        "uk": "Він запитав, де я була весь день.",
+        "en": "He asked where I had been all day.",
+        "acceptableVariants": [
+          "He asked where I had been all day."
+        ],
+        "hintUk": "Reported wh-question: wh-слово + прямий порядок слів, без допоміжного did.",
+        "commonMistakeUk": "He asked where had I been — потрібен прямий порядок слів: where I had been."
+      },
+      {
+        "uk": "Мама сказала мені прибрати кімнату.",
+        "en": "Mum told me to tidy my room.",
+        "acceptableVariants": [
+          "Mum told me to tidy my room."
+        ],
+        "hintUk": "tell + object + to-infinitive — переказ наказу/прохання.",
+        "commonMistakeUk": "Mum told me that I tidy my room — для прямого наказу природніше tell + to-infinitive: told me to tidy."
+      },
+      {
+        "uk": "Вчителька порадила мені більше практикуватися.",
+        "en": "The teacher advised me to practise more.",
+        "acceptableVariants": [
+          "The teacher advised me to practise more."
+        ],
+        "hintUk": "advise + object + to-infinitive.",
+        "commonMistakeUk": "The teacher advised me practise more — пропущено to: advised me to practise."
+      },
+      {
+        "uk": "Він попросив мене не розповідати нікому.",
+        "en": "He asked me not to tell anyone.",
+        "acceptableVariants": [
+          "He asked me not to tell anyone."
+        ],
+        "hintUk": "ask + object + not to-infinitive — заперечний наказ/прохання.",
+        "commonMistakeUk": "He asked me to not tell anyone — природніший порядок: not to tell, а не to not tell."
+      },
+      {
+        "uk": "Вона запропонувала піти прогулятися замість того, щоб сваритися.",
+        "en": "She suggested going for a walk instead of arguing.",
+        "acceptableVariants": [
+          "She suggested going for a walk instead of arguing."
+        ],
+        "hintUk": "suggest + -ing (герундій), не to-infinitive.",
+        "commonMistakeUk": "She suggested to go for a walk — після suggest потрібен герундій (going), а не to-infinitive."
+      },
+      {
+        "uk": "Він визнав, що неправильно мене зрозумів.",
+        "en": "He admitted that he had misunderstood me.",
+        "acceptableVariants": [
+          "He admitted that he had misunderstood me."
+        ],
+        "hintUk": "admit + that-clause + Past Perfect (подія раніша за визнання).",
+        "commonMistakeUk": "He admitted that he misunderstood me — можна й так, але had misunderstood чіткіше показує, що це сталось раніше за момент визнання."
+      },
+      {
+        "uk": "Вона заперечувала, що брала мій телефон.",
+        "en": "She denied taking my phone.",
+        "acceptableVariants": [
+          "She denied taking my phone."
+        ],
+        "hintUk": "deny + -ing (герундій).",
+        "commonMistakeUk": "She denied that she take my phone — природніше: denied taking (герундій), або denied that she had taken."
+      },
+      {
+        "uk": "Мій друг попередив мене не довіряти тій людині.",
+        "en": "My friend warned me not to trust that person.",
+        "acceptableVariants": [
+          "My friend warned me not to trust that person."
+        ],
+        "hintUk": "warn + object + not to-infinitive.",
+        "commonMistakeUk": "My friend warned me to not trust — краще not to trust, а не to not trust."
+      },
+      {
+        "uk": "Вона пообіцяла передзвонити мені пізніше.",
+        "en": "She promised to call me back later.",
+        "acceptableVariants": [
+          "She promised to call me back later."
+        ],
+        "hintUk": "promise + to-infinitive.",
+        "commonMistakeUk": "She promised calling me back later — після promise потрібен to-infinitive, не -ing."
+      },
+      {
+        "uk": "Вони скаржилися, що в кімнаті було занадто голосно.",
+        "en": "They complained that the room had been too noisy.",
+        "acceptableVariants": [
+          "They complained that the room had been too noisy."
+        ],
+        "hintUk": "complain + that-clause, Past Perfect для попередньої ситуації.",
+        "commonMistakeUk": "They complained that the room is too noisy — у переказі минулого потрібен бекшифт: had been, а не is."
+      },
+      {
+        "uk": "Зрештою він вибачився за те, що накричав на мене.",
+        "en": "In the end, he apologized for shouting at me.",
+        "acceptableVariants": [
+          "In the end, he apologized for shouting at me."
+        ],
+        "hintUk": "apologize for + -ing.",
+        "commonMistakeUk": "he apologized to shout at me — після apologize for потрібен герундій: for shouting."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "She asked me if I was okay.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "He asked where I had put the keys.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Mum told me to call her back.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The teacher advised us to read more.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He admitted that he had made a mistake.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She denied breaking the window.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "My friend warned me not to be late.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "They complained that the music was too loud.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши 6 речень, переказуючи розмову (справжню чи вигадану): хто що запитав, попросив або порадив зробити. Використай непрямі питання, накази і щонайменше три різні дієслова переказу.",
+      "promptEn": "Write 6 sentences reporting a conversation (real or imagined): who asked, told or advised whom to do what. Use reported questions, reported commands and at least three different reporting verbs.",
+      "minWords": 30,
+      "exampleAnswerEn": "Yesterday my friend called me and asked if I was free on Saturday. She suggested going to the new café in town. I told her I would check my plans first. Later, my mum reminded me to finish my homework before going out. She warned me not to stay out too late. In the end, my friend promised to text me the exact time."
+    }
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "title": "People and places I won't forget",
+    "titleUk": "Люди та місця, які я не забуду",
+    "goal": "Describe people and places in detail using defining and non-defining relative clauses and participle clauses.",
+    "grammarFocus": [
+      "Defining vs non-defining relative clauses (who/which/that/whose/where)",
+      "Omitting the relative pronoun (object clauses)",
+      "Participle clauses (-ing/-ed) as reduced relative clauses"
+    ],
+    "vocabulary": [
+      {
+        "word": "inspire",
+        "translationUk": "надихати",
+        "exampleEn": "She's a person who really inspires me."
+      },
+      {
+        "word": "influence",
+        "translationUk": "впливати / вплив",
+        "exampleEn": "My grandmother had a big influence on me."
+      },
+      {
+        "word": "memorable",
+        "translationUk": "пам'ятний",
+        "exampleEn": "That was a truly memorable day."
+      },
+      {
+        "word": "surroundings",
+        "translationUk": "оточення",
+        "exampleEn": "I love the peaceful surroundings of that village."
+      },
+      {
+        "word": "stranger",
+        "translationUk": "незнайомець",
+        "exampleEn": "A stranger helped me carry my bags."
+      },
+      {
+        "word": "atmosphere",
+        "translationUk": "атмосфера",
+        "exampleEn": "The café has a really cosy atmosphere."
+      },
+      {
+        "word": "stand out",
+        "translationUk": "виділятися",
+        "exampleEn": "That building really stands out in the city."
+      },
+      {
+        "word": "grateful",
+        "translationUk": "вдячний",
+        "exampleEn": "I'm grateful for everything she taught me."
+      },
+      {
+        "word": "community",
+        "translationUk": "спільнота",
+        "exampleEn": "Everyone in our community knows each other."
+      },
+      {
+        "word": "experienced",
+        "translationUk": "досвідчений",
+        "exampleEn": "She's a very experienced teacher."
+      }
+    ],
+    "scenario": "Ти описуєш Еммі людину, яка на тебе вплинула, і місце, яке запам'яталось, деталізуючи, хто вони такі і чому важливі.",
+    "successCriteria": [
+      "Правильно вибирає між who/which/whose/where залежно від того, про що йдеться",
+      "Розрізняє defining і non-defining relative clauses (з комами й без)",
+      "Використовує принаймні одне participle clause (-ing/-ed) замість повного підрядного речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Моя вчителька, яка навчила мене любити англійську, досі надихає мене.",
+        "en": "My teacher, who taught me to love English, still inspires me.",
+        "acceptableVariants": [
+          "My teacher, who taught me to love English, still inspires me."
+        ],
+        "hintUk": "Non-defining clause (додаткова інформація) — виділяється комами.",
+        "commonMistakeUk": "My teacher that taught me to love English — у non-defining clause не можна використовувати that, лише who/which."
+      },
+      {
+        "uk": "Це той хлопчик, якого я зустріла минулого літа.",
+        "en": "This is the boy I met last summer.",
+        "acceptableVariants": [
+          "This is the boy I met last summer."
+        ],
+        "hintUk": "Defining clause: об'єктний займенник можна опустити.",
+        "commonMistakeUk": "This is the boy who I met him last summer — зайве him, якщо вже є who, і в defining clause whom/who часто можна взагалі опустити."
+      },
+      {
+        "uk": "Село, де народилась моя бабуся, дуже маленьке.",
+        "en": "The village where my grandmother was born is very small.",
+        "acceptableVariants": [
+          "The village where my grandmother was born is very small."
+        ],
+        "hintUk": "where — для місця.",
+        "commonMistakeUk": "The village which my grandmother was born — потрібен where, бо йдеться про місце дії, не про прямий об'єкт."
+      },
+      {
+        "uk": "Це та жінка, чия донька навчається разом зі мною.",
+        "en": "This is the woman whose daughter studies with me.",
+        "acceptableVariants": [
+          "This is the woman whose daughter studies with me."
+        ],
+        "hintUk": "whose — для належності (її донька).",
+        "commonMistakeUk": "This is the woman who her daughter studies with me — зайве her, потрібен лише whose: whose daughter."
+      },
+      {
+        "uk": "Місто, яке справило на мене найбільше враження, було зовсім маленьким.",
+        "en": "The city which impressed me the most was actually very small.",
+        "acceptableVariants": [
+          "The city which impressed me the most was actually very small."
+        ],
+        "hintUk": "which — для об'єкта/неживого.",
+        "commonMistakeUk": "The city who impressed me the most — для міста (неживий об'єкт) потрібен which/that, не who."
+      },
+      {
+        "uk": "Незнайомець, що допоміг мені того дня, навіть не назвав своє ім'я.",
+        "en": "The stranger who helped me that day didn't even tell me his name.",
+        "acceptableVariants": [
+          "The stranger who helped me that day didn't even tell me his name."
+        ],
+        "hintUk": "who — для людини, subject relative clause (без коми, бо уточнює, про якого саме незнайомця йдеться).",
+        "commonMistakeUk": "The stranger, who helped me that day, didn't even tell me his name — з комами це виглядає так, ніби незнайомець один і єдиний, тоді як тут уточнюється, про кого саме йдеться — тому коми не потрібні."
+      },
+      {
+        "uk": "Кафе, атмосфера якого мене зачарувала, знаходиться на розі вулиці.",
+        "en": "The café whose atmosphere fascinated me is on the corner of the street.",
+        "acceptableVariants": [
+          "The café whose atmosphere fascinated me is on the corner of the street."
+        ],
+        "hintUk": "whose також для неживих об'єктів (атмосфера кафе).",
+        "commonMistakeUk": "The café which atmosphere fascinated me — для належності (атмосфера кафе) потрібен whose, а не which."
+      },
+      {
+        "uk": "Хлопець, який стоїть біля вікна, — мій новий сусід.",
+        "en": "The boy standing by the window is my new neighbour.",
+        "acceptableVariants": [
+          "The boy standing by the window is my new neighbour."
+        ],
+        "hintUk": "Participle clause (-ing) замість who is standing.",
+        "commonMistakeUk": "The boy who standing by the window — без допоміжного дієслова (is) неправильно, тому простіше скоротити до participle clause: standing."
+      },
+      {
+        "uk": "Книжка, написана моєю улюбленою письменницею, стала бестселером.",
+        "en": "The book written by my favourite author became a bestseller.",
+        "acceptableVariants": [
+          "The book written by my favourite author became a bestseller."
+        ],
+        "hintUk": "Participle clause (-ed) замість which was written.",
+        "commonMistakeUk": "The book writing by my favourite author — для пасивного значення (книжку написали) потрібна форма -ed: written, а не -ing."
+      },
+      {
+        "uk": "Моя найкраща подруга, яку я знаю ще з дитячого садка, завжди підтримує мене.",
+        "en": "My best friend, whom I've known since kindergarten, always supports me.",
+        "acceptableVariants": [
+          "My best friend, whom I've known since kindergarten, always supports me."
+        ],
+        "hintUk": "Non-defining clause з whom (більш формально) або who.",
+        "commonMistakeUk": "My best friend, who I know her since kindergarten — зайве her, потрібно лише who/whom I've known."
+      },
+      {
+        "uk": "Спільнота, у якій я виросла, навчила мене бути вдячною.",
+        "en": "The community I grew up in taught me to be grateful.",
+        "acceptableVariants": [
+          "The community I grew up in taught me to be grateful."
+        ],
+        "hintUk": "Defining clause без relative pronoun + прийменник наприкінці (in).",
+        "commonMistakeUk": "The community in which I grew up in — зайвий повторний in наприкінці, якщо прийменник уже стоїть перед which."
+      },
+      {
+        "uk": "Те місце, що найбільше виділяється в моїх спогадах, — маленька кав'ярня біля моря.",
+        "en": "The place that stands out the most in my memories is a small café by the sea.",
+        "acceptableVariants": [
+          "The place that stands out the most in my memories is a small café by the sea."
+        ],
+        "hintUk": "that — природний вибір для defining clause про місце/річ у розмовному стилі.",
+        "commonMistakeUk": "The place which stand out the most — узгодження дієслова: після singular place потрібно stands, не stand."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "The teacher who helped me most was very patient.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "This is the city where I was born.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "The woman whose bag was stolen called the police.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The girl standing next to the door is my cousin.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The book written by that author became very popular.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "My grandmother, who taught me to cook, is eighty now.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The café whose coffee I love is just around the corner.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The place that I remember most is a small village by the sea.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши 6 речень про людину, яка на тебе вплинула, і місце, яке запам'яталось. Використай relative clauses (who/which/whose/where) і хоча б один participle clause.",
+      "promptEn": "Write 6 sentences about a person who has influenced you and a place you remember well. Use relative clauses (who/which/whose/where) and at least one participle clause.",
+      "minWords": 30,
+      "exampleAnswerEn": "My grandmother, who taught me to bake bread, still inspires me every day. The house where she lived was small but always full of warmth. I remember a neighbour standing in the garden, smiling at everyone who passed by. The village whose name I can't even spell properly became one of my favourite places. The stories she told me, written down later in my notebook, still make me smile. That's a memory I will never forget."
+    }
   }
 ]
