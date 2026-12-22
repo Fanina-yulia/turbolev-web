@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   // Curriculum JSON is read with fs at request time; make sure the files are
   // traced into every serverless function bundle.
   outputFileTracingIncludes: {
-    "/**/*": ["./src/content/units/**/*"],
+    "/**/*": ["./src/content/units/**/*", "./src/content/listening/**/*"],
   },
   turbopack: {
     rules: {
