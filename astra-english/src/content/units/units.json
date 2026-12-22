@@ -7442,5 +7442,1121 @@
       "minWords": 30,
       "exampleAnswerEn": "My grandmother, who taught me to bake bread, still inspires me every day. The house where she lived was small but always full of warmth. I remember a neighbour standing in the garden, smiling at everyone who passed by. The village whose name I can't even spell properly became one of my favourite places. The stories she told me, written down later in my notebook, still make me smile. That's a memory I will never forget."
     }
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "title": "What really happened?",
+    "titleUk": "Що насправді сталося?",
+    "goal": "Speculate and draw conclusions about present and past situations using modals of deduction.",
+    "grammarFocus": [
+      "Modals of deduction about now (must be / might be / could be / can't be)",
+      "Modals of deduction about the past (must have been / might have done / can't have seen)",
+      "Continuous deduction forms (must have been doing / might be doing)"
+    ],
+    "vocabulary": [
+      {
+        "word": "evidence",
+        "translationUk": "докази",
+        "exampleEn": "There's no evidence that he was even there."
+      },
+      {
+        "word": "suspicious",
+        "translationUk": "підозрілий",
+        "exampleEn": "Her behaviour seemed suspicious to everyone."
+      },
+      {
+        "word": "assume",
+        "translationUk": "припускати",
+        "exampleEn": "I assumed she'd already left."
+      },
+      {
+        "word": "unlikely",
+        "translationUk": "малоймовірний",
+        "exampleEn": "It's unlikely he forgot — he never forgets."
+      },
+      {
+        "word": "clue",
+        "translationUk": "підказка, зачіпка",
+        "exampleEn": "The wet umbrella was a clue that it had rained."
+      },
+      {
+        "word": "explanation",
+        "translationUk": "пояснення",
+        "exampleEn": "There must be a simple explanation for this."
+      },
+      {
+        "word": "convinced",
+        "translationUk": "переконаний",
+        "exampleEn": "I'm convinced she's telling the truth."
+      },
+      {
+        "word": "witness",
+        "translationUk": "свідок",
+        "exampleEn": "A witness saw the car leave the scene."
+      },
+      {
+        "word": "disappear",
+        "translationUk": "зникати",
+        "exampleEn": "His keys seem to have disappeared completely."
+      },
+      {
+        "word": "doubt",
+        "translationUk": "сумнів, сумніватися",
+        "exampleEn": "I doubt he could have done it alone."
+      }
+    ],
+    "scenario": "Ти й Емма обговорюєте дивну ситуацію (хтось зник, щось зламалось, хтось дивно поводився) і будуєте здогадки про те, що сталося — зараз і в минулому.",
+    "successCriteria": [
+      "Правильно вибирає must/might/could/can't залежно від рівня впевненості",
+      "Коректно будує форму для здогадок про минуле: must have + V3, can't have + V3",
+      "Розрізняє деталі present deduction (must be doing) і past deduction (must have been doing)"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Світло горить, тож вона, напевно, вдома.",
+        "en": "The light is on, so she must be at home.",
+        "acceptableVariants": [
+          "The light is on, so she must be at home."
+        ],
+        "hintUk": "Deduction про сьогодення: must be + прикметник/місце — сильна впевненість.",
+        "commonMistakeUk": "She must be at home тут правильно, але учні часто кажуть 'She must to be' — must не вживається з to."
+      },
+      {
+        "uk": "Він, мабуть, забув про зустріч — він ніколи не відповідає так пізно.",
+        "en": "He must have forgotten about the meeting — he never replies this late.",
+        "acceptableVariants": [
+          "He must have forgotten about the meeting — he never replies this late."
+        ],
+        "hintUk": "Deduction про минуле: must have + дієслово в 3-й формі (forgotten).",
+        "commonMistakeUk": "He must forgot — неправильно; потрібно must have forgotten."
+      },
+      {
+        "uk": "Цього не може бути правдою — вона була зі мною весь вечір.",
+        "en": "That can't be true — she was with me all evening.",
+        "acceptableVariants": [
+          "That can't be true — she was with me all evening."
+        ],
+        "hintUk": "can't be = неможливо, що це так (сильна впевненість у протилежному).",
+        "commonMistakeUk": "That mustn't be true — неправильно; для заперечення впевненості вживаємо can't, а не mustn't."
+      },
+      {
+        "uk": "Вона не могла це бачити — вона була на іншому поверсі.",
+        "en": "She can't have seen it — she was on a different floor.",
+        "acceptableVariants": [
+          "She can't have seen it — she was on a different floor."
+        ],
+        "hintUk": "can't have + V3 — впевненість, що щось у минулому було неможливим.",
+        "commonMistakeUk": "She couldn't see it тут звучить інакше (про здатність); для deduction про минуле потрібно can't have seen."
+      },
+      {
+        "uk": "Можливо, він просто передумав в останню хвилину.",
+        "en": "He might have just changed his mind at the last minute.",
+        "acceptableVariants": [
+          "He might have just changed his mind at the last minute.",
+          "He may have just changed his mind at the last minute."
+        ],
+        "hintUk": "might/may have + V3 — одна з можливих версій, без упевненості.",
+        "commonMistakeUk": "He might changed his mind — неправильно; потрібно might have changed."
+      },
+      {
+        "uk": "Ключі могли десь випасти з кишені.",
+        "en": "The keys could have fallen out of his pocket somewhere.",
+        "acceptableVariants": [
+          "The keys could have fallen out of his pocket somewhere."
+        ],
+        "hintUk": "could have + V3 — ще одна можлива (не підтверджена) версія подій.",
+        "commonMistakeUk": "The keys could fall — це звучить як майбутня можливість, а не здогадка про минуле."
+      },
+      {
+        "uk": "Вона, мабуть, зараз розмовляє по телефону — я чую голос за дверима.",
+        "en": "She must be talking on the phone right now — I can hear a voice behind the door.",
+        "acceptableVariants": [
+          "She must be talking on the phone right now — I can hear a voice behind the door."
+        ],
+        "hintUk": "Continuous deduction про зараз: must be + V-ing.",
+        "commonMistakeUk": "She must talk on the phone — втрачається значення 'саме зараз', потрібне must be talking."
+      },
+      {
+        "uk": "Напевно, вони всю ніч готувалися до іспиту, бо виглядають виснаженими.",
+        "en": "They must have been studying all night, because they look exhausted.",
+        "acceptableVariants": [
+          "They must have been studying all night, because they look exhausted."
+        ],
+        "hintUk": "Continuous deduction про минуле: must have been + V-ing — наголос на тривалості дії.",
+        "commonMistakeUk": "They must studied all night — неправильна форма; потрібно must have been studying."
+      },
+      {
+        "uk": "Малоймовірно, що вона забула — вона ніколи нічого не забуває.",
+        "en": "It's unlikely that she forgot — she never forgets anything.",
+        "acceptableVariants": [
+          "It's unlikely that she forgot — she never forgets anything.",
+          "It's unlikely she forgot — she never forgets anything."
+        ],
+        "hintUk": "it's unlikely that + Past Simple — ще один спосіб висловити слабку впевненість у минулому.",
+        "commonMistakeUk": "It's unlikely that she has forgotten звучить природно теж, але з that + Past Simple найпростіше й найчастіше тут."
+      },
+      {
+        "uk": "Я не впевнений, але, можливо, він просто перевіряв пошту.",
+        "en": "I'm not sure, but he might just have been checking his email.",
+        "acceptableVariants": [
+          "I'm not sure, but he might just have been checking his email.",
+          "I'm not sure, but he might have just been checking his email."
+        ],
+        "hintUk": "might have been + V-ing — невпевнена здогадка про тривалу дію в минулому.",
+        "commonMistakeUk": "he might just checking — відсутнє have been, форма неповна."
+      },
+      {
+        "uk": "Хтось, мабуть, залишив двері незамкненими — більше нема пояснення.",
+        "en": "Someone must have left the door unlocked — there's no other explanation.",
+        "acceptableVariants": [
+          "Someone must have left the door unlocked — there's no other explanation."
+        ],
+        "hintUk": "must have + V3 для одноразової завершеної дії в минулому (а не continuous).",
+        "commonMistakeUk": "Someone must have been left the door unlocked — зайве 'been', тут проста дія, а не стан."
+      },
+      {
+        "uk": "Цей лист не міг написати він сам — стиль зовсім інший.",
+        "en": "He can't have written this letter himself — the style is completely different.",
+        "acceptableVariants": [
+          "He can't have written this letter himself — the style is completely different."
+        ],
+        "hintUk": "can't have + V3 — сильна впевненість, що минула дія неможлива.",
+        "commonMistakeUk": "He can't write this letter himself — це про сьогодення/майбутнє, а не про доказ щодо минулого листа."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "She must be at home — the light is on.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "He must have forgotten about the meeting.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "That can't be true.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "She can't have seen it from there.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He might have changed his mind at the last minute.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The keys could have fallen out of his pocket.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "They must have been studying all night, because they look exhausted.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He can't have written this letter himself — the style is completely different.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши ситуацію, яку ти не можеш пояснити напевно (загублена річ, дивна поведінка когось, незрозуміла подія), і побудуй 4-5 речень-здогадок із різними рівнями впевненості (must/might/could/can't, present і past deduction).",
+      "promptEn": "Describe a situation you can't fully explain (something lost, someone's odd behaviour, a strange event), and build 4-5 speculative sentences with different levels of certainty (must/might/could/can't, present and past deduction).",
+      "minWords": 60,
+      "exampleAnswerEn": "My phone disappeared yesterday and I still don't know what happened. I must have left it somewhere, because I remember having it at the café. It can't have been stolen — nobody was near my bag. My sister might have picked it up by mistake; she was using a similar phone case. Or maybe it's still in my coat pocket and I just haven't checked properly!"
+    }
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "title": "Looking ahead",
+    "titleUk": "Погляд у майбутнє",
+    "goal": "Talk about future plans, predictions, and arrangements using the full range of future forms.",
+    "grammarFocus": [
+      "will (predictions, promises, spontaneous decisions) vs going to (plans, intentions based on evidence)",
+      "Present continuous for fixed arrangements",
+      "Future continuous (will be doing) for actions in progress at a future time",
+      "Future perfect (will have done) for actions completed before a future point"
+    ],
+    "vocabulary": [
+      {
+        "word": "arrangement",
+        "translationUk": "домовленість, план",
+        "exampleEn": "We already have an arrangement to meet at six."
+      },
+      {
+        "word": "deadline",
+        "translationUk": "дедлайн, крайній термін",
+        "exampleEn": "By Friday, I'll have finished the report."
+      },
+      {
+        "word": "predict",
+        "translationUk": "передбачати",
+        "exampleEn": "Experts predict the weather will improve next week."
+      },
+      {
+        "word": "promise",
+        "translationUk": "обіцяти, обіцянка",
+        "exampleEn": "I promise I'll call you as soon as I land."
+      },
+      {
+        "word": "intend",
+        "translationUk": "мати намір",
+        "exampleEn": "She intends to move abroad next year."
+      },
+      {
+        "word": "confirm",
+        "translationUk": "підтверджувати",
+        "exampleEn": "Can you confirm the time of the meeting?"
+      },
+      {
+        "word": "eventually",
+        "translationUk": "врешті-решт",
+        "exampleEn": "He'll eventually get used to the new schedule."
+      },
+      {
+        "word": "ahead of schedule",
+        "translationUk": "раніше за графіком",
+        "exampleEn": "We're ahead of schedule, so we'll have finished by noon."
+      },
+      {
+        "word": "foresee",
+        "translationUk": "передбачати, прогнозувати",
+        "exampleEn": "I don't foresee any problems with the plan."
+      },
+      {
+        "word": "postpone",
+        "translationUk": "відкладати",
+        "exampleEn": "They might postpone the trip until summer."
+      }
+    ],
+    "scenario": "Ти з Еммою плануєш наступний тиждень/рік — що вже точно домовлено, що ти вирішив(ла) щойно, і де ти будеш/що зробиш до певного моменту в майбутньому.",
+    "successCriteria": [
+      "Розрізняє going to (намір/план із доказами) і will (передбачення/спонтанне рішення/обіцянка)",
+      "Використовує present continuous для вже домовлених подій (meeting someone, flying somewhere)",
+      "Правильно будує future continuous (will be doing) і future perfect (will have done) у відповідному контексті"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Я зустрічаюся з Еммою о третій у п'ятницю.",
+        "en": "I'm meeting Emma at three on Friday.",
+        "acceptableVariants": [
+          "I'm meeting Emma at three on Friday."
+        ],
+        "hintUk": "Present continuous для фіксованої домовленості (конкретний час, конкретна людина).",
+        "commonMistakeUk": "I meet Emma at three on Friday — Present Simple звучить як розклад/звичка, а не особиста домовленість."
+      },
+      {
+        "uk": "Подивись на ці хмари — зараз піде дощ.",
+        "en": "Look at those clouds — it's going to rain.",
+        "acceptableVariants": [
+          "Look at those clouds — it's going to rain."
+        ],
+        "hintUk": "going to для прогнозу на основі видимих доказів зараз.",
+        "commonMistakeUk": "It will rain тут теж граматично правильно, але going to точніше передає 'бачу докази прямо зараз'."
+      },
+      {
+        "uk": "Думаю, цього разу все буде добре.",
+        "en": "I think it will be fine this time.",
+        "acceptableVariants": [
+          "I think it will be fine this time.",
+          "I think it'll be fine this time."
+        ],
+        "hintUk": "will для особистого передбачення/думки (без конкретних доказів).",
+        "commonMistakeUk": "I think it's going to be fine тут теж можливо, але для чистого передбачення-думки природніше will."
+      },
+      {
+        "uk": "Зачекай, я тобі допоможу — не хвилюйся.",
+        "en": "Wait, I'll help you — don't worry.",
+        "acceptableVariants": [
+          "Wait, I'll help you — don't worry."
+        ],
+        "hintUk": "will для спонтанного рішення, прийнятого в момент розмови.",
+        "commonMistakeUk": "I'm going to help you тут звучить як заздалегідь спланований намір, а не рішення щойно."
+      },
+      {
+        "uk": "Обіцяю, я більше ніколи так не зроблю.",
+        "en": "I promise I'll never do that again.",
+        "acceptableVariants": [
+          "I promise I'll never do that again."
+        ],
+        "hintUk": "will для обіцянки.",
+        "commonMistakeUk": "I promise I'm going to never do that — неприродний порядок слів і зайве going to для обіцянки."
+      },
+      {
+        "uk": "Завтра о цій же порі я вже летітиму до Лондона.",
+        "en": "This time tomorrow, I'll be flying to London.",
+        "acceptableVariants": [
+          "This time tomorrow, I'll be flying to London."
+        ],
+        "hintUk": "Future continuous (will be + V-ing) для дії, що триватиме в конкретний момент майбутнього.",
+        "commonMistakeUk": "I'll fly to London tomorrow не передає 'саме в цей момент триватиме політ' — для цього потрібен future continuous."
+      },
+      {
+        "uk": "До кінця місяця я вже закінчу цей проєкт.",
+        "en": "By the end of the month, I'll have finished this project.",
+        "acceptableVariants": [
+          "By the end of the month, I'll have finished this project."
+        ],
+        "hintUk": "Future perfect (will have + V3) для дії, завершеної до певного моменту в майбутньому.",
+        "commonMistakeUk": "By the end of the month, I'll finish — не передає ідею 'завершено ДО цього моменту', потрібно will have finished."
+      },
+      {
+        "uk": "Коли ти приїдеш, я вже приготую вечерю.",
+        "en": "By the time you arrive, I'll have made dinner.",
+        "acceptableVariants": [
+          "By the time you arrive, I'll have made dinner."
+        ],
+        "hintUk": "By the time + Present Simple, ... future perfect — типова структура для 'завершено до того, як'.",
+        "commonMistakeUk": "By the time you will arrive — у підрядному реченні часу після by the time не вживаємо will, лише Present Simple."
+      },
+      {
+        "uk": "О цій порі наступного року я, мабуть, вже працюватиму в новій компанії.",
+        "en": "This time next year, I'll probably be working for a new company.",
+        "acceptableVariants": [
+          "This time next year, I'll probably be working for a new company."
+        ],
+        "hintUk": "Future continuous для опису тривалого стану/дії в конкретний майбутній момент.",
+        "commonMistakeUk": "I'll probably work for a new company не так точно передає 'саме в цей момент триватиме робота там'."
+      },
+      {
+        "uk": "Не хвилюйся, до завтра ми вже про все домовимось.",
+        "en": "Don't worry, we'll have sorted everything out by tomorrow.",
+        "acceptableVariants": [
+          "Don't worry, we'll have sorted everything out by tomorrow."
+        ],
+        "hintUk": "Future perfect для запевнення, що щось завершиться до вказаного терміну.",
+        "commonMistakeUk": "We'll sort everything out by tomorrow теж правильно, але губить нюанс 'завершено до того моменту' — тому тут кращий future perfect."
+      },
+      {
+        "uk": "Вони, можливо, відкладуть зустріч, якщо погода буде погана.",
+        "en": "They might postpone the meeting if the weather is bad.",
+        "acceptableVariants": [
+          "They might postpone the meeting if the weather is bad."
+        ],
+        "hintUk": "might для менш упевненого передбачення про майбутнє (альтернатива will).",
+        "commonMistakeUk": "They might to postpone — після might ніколи не вживається to."
+      },
+      {
+        "uk": "Я вже підтвердив час зустрічі з клієнтом на понеділок.",
+        "en": "I've already confirmed the meeting time with the client for Monday.",
+        "acceptableVariants": [
+          "I've already confirmed the meeting time with the client for Monday."
+        ],
+        "hintUk": "Present Perfect для вже завершеної дії підтвердження, що впливає на план на майбутнє (Monday).",
+        "commonMistakeUk": "I already confirmed без Present Perfect теж зустрічається в розмовній мові, але тут краще показати зв'язок із теперішнім результатом."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "I'm meeting Emma at three on Friday.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Look at those clouds — it's going to rain.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Wait, I'll help you — don't worry.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I promise I'll never do that again.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "This time tomorrow, I'll be flying to London.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "By the end of the month, I'll have finished this project.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "By the time you arrive, I'll have made dinner.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "This time next year, I'll probably be working for a new company.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши свій наступний тиждень і наступний рік: що вже точно домовлено (present continuous), що ти плануєш через явні докази (going to), яке передбачення ти робиш (will), і що буде вже завершено до певного моменту (future perfect).",
+      "promptEn": "Describe your next week and next year: what's already arranged (present continuous), what you're planning based on clear evidence (going to), a prediction you're making (will), and what will already be finished by a certain point (future perfect).",
+      "minWords": 60,
+      "exampleAnswerEn": "Next week I'm starting a new English course — it's already arranged with my teacher. I've been saving money, so I think I'm going to buy a new laptop soon. I believe this year will be a good one for me. By December, I'll have finished the B2 level and started on C1, and this time next year, I'll probably be preparing for my first real conversation in English with a native speaker."
+    }
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "title": "Things I love (and hate) doing",
+    "titleUk": "Те, що я люблю (і ненавиджу) робити",
+    "goal": "Talk accurately about likes, habits, and activities using gerunds and infinitives, including verbs that change meaning.",
+    "grammarFocus": [
+      "Verb + -ing (enjoy, avoid, suggest, mind, finish, give up, can't stand)",
+      "Verb + to-infinitive (want, decide, hope, promise, manage, afford)",
+      "Verbs that change meaning: stop to do / stop doing, remember to do / remember doing, try to do / try doing",
+      "Preposition + -ing (good at, interested in, instead of, before/after + V-ing)"
+    ],
+    "vocabulary": [
+      {
+        "word": "avoid",
+        "translationUk": "уникати",
+        "exampleEn": "I try to avoid eating too much sugar."
+      },
+      {
+        "word": "give up",
+        "translationUk": "кидати, відмовлятися",
+        "exampleEn": "She gave up smoking two years ago."
+      },
+      {
+        "word": "can't stand",
+        "translationUk": "терпіти не можу",
+        "exampleEn": "I can't stand waiting in long queues."
+      },
+      {
+        "word": "manage",
+        "translationUk": "встигати, справлятися",
+        "exampleEn": "We managed to finish the project on time."
+      },
+      {
+        "word": "afford",
+        "translationUk": "дозволити собі (фінансово)",
+        "exampleEn": "We can't afford to go on holiday this year."
+      },
+      {
+        "word": "suggest",
+        "translationUk": "пропонувати",
+        "exampleEn": "I suggest going for a walk instead."
+      },
+      {
+        "word": "regret",
+        "translationUk": "шкодувати",
+        "exampleEn": "I regret not studying harder at school."
+      },
+      {
+        "word": "pretend",
+        "translationUk": "вдавати",
+        "exampleEn": "He pretended not to notice me."
+      },
+      {
+        "word": "risk",
+        "translationUk": "ризикувати, ризик",
+        "exampleEn": "I don't want to risk missing the train."
+      },
+      {
+        "word": "put off",
+        "translationUk": "відкладати",
+        "exampleEn": "Stop putting off your homework until the last minute."
+      }
+    ],
+    "scenario": "Ти розповідаєш Еммі про свої звички, уподобання й нелюбимі справи — що любиш/ненавидиш робити, що вирішуєш, і що іноді забуваєш чи навпаки пам'ятаєш зробити.",
+    "successCriteria": [
+      "Правильно обирає -ing або to-infinitive після конкретного дієслова (enjoy doing, decide to do)",
+      "Коректно розрізняє значення stop to do / stop doing та remember to do / remember doing",
+      "Використовує прийменник + -ing (interested in doing, instead of doing, good at doing)"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Я справді насолоджуюся читанням перед сном.",
+        "en": "I really enjoy reading before bed.",
+        "acceptableVariants": [
+          "I really enjoy reading before bed."
+        ],
+        "hintUk": "enjoy завжди супроводжується -ing, ніколи to-infinitive.",
+        "commonMistakeUk": "I enjoy to read — неправильно; після enjoy тільки reading."
+      },
+      {
+        "uk": "Я вирішив(ла) більше не їсти фастфуд.",
+        "en": "I've decided to stop eating fast food.",
+        "acceptableVariants": [
+          "I've decided to stop eating fast food."
+        ],
+        "hintUk": "decide + to-infinitive (decide to stop), а всередині ще stop + -ing (stop eating).",
+        "commonMistakeUk": "I've decided stopping eating — decide вимагає to-infinitive, не -ing."
+      },
+      {
+        "uk": "Вона кинула бігати щоранку — забагато часу забирало.",
+        "en": "She gave up running every morning — it took too much time.",
+        "acceptableVariants": [
+          "She gave up running every morning — it took too much time."
+        ],
+        "hintUk": "give up завжди + -ing.",
+        "commonMistakeUk": "She gave up to run — неправильно; потрібно give up running."
+      },
+      {
+        "uk": "Я зупинився, щоб купити кави по дорозі на роботу.",
+        "en": "I stopped to buy coffee on my way to work.",
+        "acceptableVariants": [
+          "I stopped to buy coffee on my way to work."
+        ],
+        "hintUk": "stop to do = зупинитися (перервати рух), ЩОБ зробити щось інше — мета дії.",
+        "commonMistakeUk": "I stopped buying coffee означає 'я перестав купувати каву взагалі' — зовсім інший сенс, ніж 'зупинився, щоб купити'."
+      },
+      {
+        "uk": "Я перестав пити каву ввечері — погано сплю потім.",
+        "en": "I stopped drinking coffee in the evening — I sleep badly afterwards.",
+        "acceptableVariants": [
+          "I stopped drinking coffee in the evening — I sleep badly afterwards."
+        ],
+        "hintUk": "stop + -ing = припинити звичку/дію назавжди.",
+        "commonMistakeUk": "I stopped to drink coffee тут змінило б сенс на 'зупинився, щоб випити каву' — протилежне значення."
+      },
+      {
+        "uk": "Не забудь вимкнути світло, виходячи з кімнати.",
+        "en": "Remember to turn off the light when you leave the room.",
+        "acceptableVariants": [
+          "Remember to turn off the light when you leave the room."
+        ],
+        "hintUk": "remember to do = не забути зробити щось (ще не зроблене, майбутня дія).",
+        "commonMistakeUk": "Remember turning off the light тут означало б 'пам'ятати про те, що вже вимкнув' — інший час і сенс."
+      },
+      {
+        "uk": "Я пам'ятаю, як вимикав світло, перш ніж вийти.",
+        "en": "I remember turning off the light before I left.",
+        "acceptableVariants": [
+          "I remember turning off the light before I left."
+        ],
+        "hintUk": "remember + -ing = пам'ятати про дію, яка вже сталася в минулому.",
+        "commonMistakeUk": "I remember to turn off the light тут звучало б як майбутній намір, а не спогад про минулу дію."
+      },
+      {
+        "uk": "Я цікавлюся вивченням нових мов.",
+        "en": "I'm interested in learning new languages.",
+        "acceptableVariants": [
+          "I'm interested in learning new languages."
+        ],
+        "hintUk": "interested in + -ing — прийменник in вимагає герундія.",
+        "commonMistakeUk": "I'm interested to learn new languages теж трапляється в розмовній мові, але after a preposition (in) граматично правильний варіант — -ing."
+      },
+      {
+        "uk": "Замість того, щоб дивитися телевізор, ми вирішили прогулятися.",
+        "en": "Instead of watching TV, we decided to go for a walk.",
+        "acceptableVariants": [
+          "Instead of watching TV, we decided to go for a walk."
+        ],
+        "hintUk": "instead of + -ing, а потім decide + to-infinitive (decide to go).",
+        "commonMistakeUk": "Instead of to watch TV — після прийменника instead of завжди -ing, ніколи to-infinitive."
+      },
+      {
+        "uk": "Не можу терпіти, коли люди запізнюються без попередження.",
+        "en": "I can't stand it when people are late without warning.",
+        "acceptableVariants": [
+          "I can't stand it when people are late without warning.",
+          "I can't stand people being late without warning."
+        ],
+        "hintUk": "can't stand + -ing (people being late) або can't stand it when + речення — обидва природні варіанти.",
+        "commonMistakeUk": "I can't stand to people are late — неправильна конструкція; потрібно can't stand it when ... або can't stand people being late."
+      },
+      {
+        "uk": "Вона вдала, що не чула питання.",
+        "en": "She pretended not to hear the question.",
+        "acceptableVariants": [
+          "She pretended not to hear the question."
+        ],
+        "hintUk": "pretend + to-infinitive; заперечення утворюється як not to + дієслово.",
+        "commonMistakeUk": "She pretended to not hear — порядок not to є стандартним у британській англійській, але to not теж іноді трапляється; варто навчитись саме not to для точності."
+      },
+      {
+        "uk": "Ми не можемо дозволити собі так довго відкладати це рішення.",
+        "en": "We can't afford to put off this decision for much longer.",
+        "acceptableVariants": [
+          "We can't afford to put off this decision for much longer."
+        ],
+        "hintUk": "afford + to-infinitive, а put off + -ing (тут іменникова форма this decision, тому put off + іменник, без -ing).",
+        "commonMistakeUk": "We can't afford putting off — afford завжди вимагає to-infinitive, не -ing."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "I really enjoy reading before bed.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "She gave up running every morning.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I stopped to buy coffee on my way to work.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I stopped drinking coffee in the evening.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Remember to turn off the light when you leave the room.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I remember turning off the light before I left.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I'm interested in learning new languages.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "We can't afford to put off this decision for much longer.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши 4-5 речень про свої звички: щось, що ти любиш робити (enjoy + -ing), щось, що вирішив(ла) зробити (decide + to), і правильно використай хоча б одну пару stop/remember у двох значеннях.",
+      "promptEn": "Write 4-5 sentences about your habits: something you enjoy doing (enjoy + -ing), something you've decided to do (decide + to), and correctly use at least one stop/remember pair in its two meanings.",
+      "minWords": 60,
+      "exampleAnswerEn": "I really enjoy listening to music while I study — it helps me focus. Last year I decided to start learning English seriously, and I don't regret it at all. I remember struggling with phrasal verbs at the beginning, but now they feel natural. I always try to remember to review my vocabulary every evening, even when I'm tired. Sometimes I stop to check my notes mid-lesson, which actually helps me understand grammar better."
+    }
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "title": "Rules, advice, and regrets",
+    "titleUk": "Правила, поради та жалі",
+    "goal": "Talk about past obligation, advice, and regret accurately, distinguishing similar-looking modal structures.",
+    "grammarFocus": [
+      "should have / shouldn't have (regret or criticism about the past)",
+      "needn't have done vs didn't need to do (unnecessary action: done anyway vs not done)",
+      "could have (unused ability/possibility) vs was/were able to (achieved ability)",
+      "had to vs must (past obligation vs present/general obligation)"
+    ],
+    "vocabulary": [
+      {
+        "word": "regret",
+        "translationUk": "шкодувати, жаль",
+        "exampleEn": "I regret not calling her back sooner."
+      },
+      {
+        "word": "unnecessary",
+        "translationUk": "непотрібний, зайвий",
+        "exampleEn": "That extra trip to the shop was unnecessary."
+      },
+      {
+        "word": "obligation",
+        "translationUk": "обов'язок",
+        "exampleEn": "We have an obligation to tell the truth."
+      },
+      {
+        "word": "warn",
+        "translationUk": "попереджати",
+        "exampleEn": "I warned you it would rain."
+      },
+      {
+        "word": "manage to",
+        "translationUk": "зуміти, вдатися (досягти)",
+        "exampleEn": "We managed to catch the last train."
+      },
+      {
+        "word": "bother",
+        "translationUk": "завдавати клопоту, перейматись",
+        "exampleEn": "You shouldn't have bothered bringing a gift."
+      },
+      {
+        "word": "permission",
+        "translationUk": "дозвіл",
+        "exampleEn": "We didn't need permission to enter."
+      },
+      {
+        "word": "consequence",
+        "translationUk": "наслідок",
+        "exampleEn": "Every choice has a consequence."
+      },
+      {
+        "word": "criticize",
+        "translationUk": "критикувати",
+        "exampleEn": "He criticized me for being late."
+      },
+      {
+        "word": "pointless",
+        "translationUk": "безглуздий, марний",
+        "exampleEn": "It was pointless to argue with him."
+      }
+    ],
+    "scenario": "Ти й Емма обговорюєте ситуації з минулого — помилки, непотрібні дії, невикористані можливості — і практикуєш, як правильно висловити жаль, критику чи обов'язок щодо минулого.",
+    "successCriteria": [
+      "Правильно використовує should have / shouldn't have для жалю чи критики минулого",
+      "Розрізняє needn't have done (зробив, хоч не було потреби) і didn't need to do (не зробив, бо не було потреби)",
+      "Коректно вживає could have (нереалізована можливість) на противагу was able to (реально досягнуте)"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Тобі варто було зателефонувати мені раніше — я хвилювалась.",
+        "en": "You should have called me earlier — I was worried.",
+        "acceptableVariants": [
+          "You should have called me earlier — I was worried."
+        ],
+        "hintUk": "should have + V3 — критика/жаль про те, чого НЕ сталося, хоча мало б статися.",
+        "commonMistakeUk": "You should call me earlier тут неправильно, бо йдеться про минулу ситуацію, потрібно should have called."
+      },
+      {
+        "uk": "Не варто було так казати — вона дуже засмутилась.",
+        "en": "You shouldn't have said that — she got really upset.",
+        "acceptableVariants": [
+          "You shouldn't have said that — she got really upset."
+        ],
+        "hintUk": "shouldn't have + V3 — критика дії, яка СТАЛАСЯ, хоч не мала б.",
+        "commonMistakeUk": "You shouldn't say that описує загальну пораду на майбутнє, а не критику конкретної минулої дії."
+      },
+      {
+        "uk": "Ти не мусив приносити подарунок — це було зайве, але дуже мило.",
+        "en": "You needn't have brought a gift — it was unnecessary, but very kind.",
+        "acceptableVariants": [
+          "You needn't have brought a gift — it was unnecessary, but very kind."
+        ],
+        "hintUk": "needn't have + V3 — дія БУЛА зроблена, хоча потреби не було.",
+        "commonMistakeUk": "You didn't need to bring a gift тут теж можливо сказати, але воно більш нейтральне щодо факту дії; needn't have чіткіше підкреслює 'ти це зробив, хоч не було треба'."
+      },
+      {
+        "uk": "Мені не потрібно було бронювати квитки заздалегідь — були вільні місця.",
+        "en": "I didn't need to book tickets in advance — there were free seats.",
+        "acceptableVariants": [
+          "I didn't need to book tickets in advance — there were free seats."
+        ],
+        "hintUk": "didn't need to do — дія НЕ була зроблена, бо заздалегідь було відомо, що потреби немає.",
+        "commonMistakeUk": "I needn't have booked tickets означало б, що квитки таки були заброньовані (хоч і без потреби) — тут інша ситуація."
+      },
+      {
+        "uk": "Я міг би поїхати з вами, але вирішив залишитись вдома.",
+        "en": "I could have gone with you, but I decided to stay home.",
+        "acceptableVariants": [
+          "I could have gone with you, but I decided to stay home."
+        ],
+        "hintUk": "could have + V3 — можливість, яка НЕ була реалізована (міг, але не зробив).",
+        "commonMistakeUk": "I was able to go with you тут означало б, що поїздка ВІДБУЛАСЬ — протилежне значення тому, що мається на увазі."
+      },
+      {
+        "uk": "Попри всі труднощі, вона зуміла закінчити проєкт вчасно.",
+        "en": "Despite all the difficulties, she was able to finish the project on time.",
+        "acceptableVariants": [
+          "Despite all the difficulties, she was able to finish the project on time.",
+          "Despite all the difficulties, she managed to finish the project on time."
+        ],
+        "hintUk": "was able to / managed to — реально досягнутий результат у конкретній минулій ситуації (не could, яке тут звучало б дивно для одноразового досягнення).",
+        "commonMistakeUk": "She could finish the project on time у ствердному реченні про одноразовий результат звучить неприродно; для досягнення в конкретній ситуації кажемо was able to / managed to."
+      },
+      {
+        "uk": "У дитинстві я міг плавати годинами без втоми.",
+        "en": "As a child, I could swim for hours without getting tired.",
+        "acceptableVariants": [
+          "As a child, I could swim for hours without getting tired."
+        ],
+        "hintUk": "could для загальної здатності в минулому (не одноразова подія, а тривала навичка).",
+        "commonMistakeUk": "I was able to swim for hours теж можливо, але для загальної здатності (а не одного конкретного випадку) природніше просте could."
+      },
+      {
+        "uk": "Мені довелося залишитися пізно на роботі вчора.",
+        "en": "I had to stay late at work yesterday.",
+        "acceptableVariants": [
+          "I had to stay late at work yesterday."
+        ],
+        "hintUk": "had to — обов'язок у минулому (конкретна ситуація вчора).",
+        "commonMistakeUk": "I must stay late at work yesterday — must не вживається з минулим часом, для минулого обов'язку потрібно had to."
+      },
+      {
+        "uk": "Усі студенти повинні здати есе до п'ятниці — це загальне правило.",
+        "en": "All students must submit their essay by Friday — it's a general rule.",
+        "acceptableVariants": [
+          "All students must submit their essay by Friday — it's a general rule."
+        ],
+        "hintUk": "must для теперішнього/загального правила чи обов'язку (а не для минулого).",
+        "commonMistakeUk": "All students had to submit тут змінило б сенс на конкретний минулий випадок, а не загальне правило, що діє зараз."
+      },
+      {
+        "uk": "Не було сенсу сперечатися з ним — він ніколи не змінює думку.",
+        "en": "It was pointless to argue with him — he never changes his mind.",
+        "acceptableVariants": [
+          "It was pointless to argue with him — he never changes his mind."
+        ],
+        "hintUk": "it was pointless to do — оцінка марності минулої дії.",
+        "commonMistakeUk": "It was pointless arguing теж граматично правильно (gerund), але тут вправа фокусується саме на конструкції it was pointless to do."
+      },
+      {
+        "uk": "Я попереджав тебе, що так станеться.",
+        "en": "I warned you that this would happen.",
+        "acceptableVariants": [
+          "I warned you that this would happen.",
+          "I warned you this would happen."
+        ],
+        "hintUk": "warn + that + would — непряма мова про передбачення в минулому.",
+        "commonMistakeUk": "I warned you that this will happen — у непрямій мові про минуле will зазвичай зміщується на would."
+      },
+      {
+        "uk": "Шкода, що я не вивчив граматику краще перед іспитом.",
+        "en": "I regret not studying grammar better before the exam.",
+        "acceptableVariants": [
+          "I regret not studying grammar better before the exam."
+        ],
+        "hintUk": "regret + -ing (заперечна форма not + -ing) для жалю про те, чого не зробив у минулому.",
+        "commonMistakeUk": "I regret to not study grammar — неправильний порядок; потрібно regret not studying."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "You should have called me earlier.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "You shouldn't have said that.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "You needn't have brought a gift.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I didn't need to book tickets in advance.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I could have gone with you, but I decided to stay home.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She was able to finish the project on time.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I had to stay late at work yesterday.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I regret not studying grammar better before the exam.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши ситуацію з минулого, де ти або хтось інший зробив помилку або щось зайве, використовуючи should have / shouldn't have, needn't have та could have у 4-5 реченнях.",
+      "promptEn": "Describe a past situation where you or someone else made a mistake or did something unnecessary, using should have / shouldn't have, needn't have, and could have in 4-5 sentences.",
+      "minWords": 60,
+      "exampleAnswerEn": "Last month I forgot an important deadline at work. I should have set a reminder on my phone, but I didn't. I shouldn't have left everything until the last evening — I was so stressed. I could have asked a colleague for help earlier, but I was too proud to admit I was struggling. In the end I needn't have worried so much, because my manager was understanding, but I definitely learned my lesson."
+    }
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "title": "Then and now",
+    "titleUk": "Тоді і зараз",
+    "goal": "Compare past and present situations using a wide range of comparative structures.",
+    "grammarFocus": [
+      "Double comparatives: the + comparative, the + comparative (the more you practise, the better you get)",
+      "as...as / not as...as / nowhere near as...as",
+      "Intensifiers with comparatives: far/much/a lot/a bit + comparative",
+      "used to / would for past habits, contrasted with present simple for now"
+    ],
+    "vocabulary": [
+      {
+        "word": "habit",
+        "translationUk": "звичка",
+        "exampleEn": "I used to have a habit of staying up late."
+      },
+      {
+        "word": "gradually",
+        "translationUk": "поступово",
+        "exampleEn": "My English has gradually improved over the year."
+      },
+      {
+        "word": "significantly",
+        "translationUk": "значно, суттєво",
+        "exampleEn": "Prices have risen significantly since last year."
+      },
+      {
+        "word": "similar",
+        "translationUk": "схожий",
+        "exampleEn": "Her situation is quite similar to mine."
+      },
+      {
+        "word": "compared to",
+        "translationUk": "порівняно з",
+        "exampleEn": "Compared to last year, I feel much more confident."
+      },
+      {
+        "word": "slightly",
+        "translationUk": "трохи, злегка",
+        "exampleEn": "This version is slightly better than the last one."
+      },
+      {
+        "word": "nowhere near",
+        "translationUk": "аж ніяк не, далеко не",
+        "exampleEn": "He's nowhere near as experienced as she is."
+      },
+      {
+        "word": "fluent",
+        "translationUk": "вільно володіючий (мовою)",
+        "exampleEn": "I'm not fluent yet, but I'm getting closer."
+      },
+      {
+        "word": "transform",
+        "translationUk": "перетворювати(ся)",
+        "exampleEn": "Regular practice can transform your confidence."
+      },
+      {
+        "word": "overall",
+        "translationUk": "загалом",
+        "exampleEn": "Overall, things have changed a lot for the better."
+      }
+    ],
+    "scenario": "Ти порівнюєш себе зараз і себе рік/кілька років тому — як змінилися звички, рівень англійської, впевненість — використовуючи порівняльні конструкції.",
+    "successCriteria": [
+      "Будує double comparative (the more..., the better...) для вираження пропорційної залежності",
+      "Правильно використовує as...as, not as...as, nowhere near as...as для порівнянь",
+      "Розрізняє used to/would (минулі звички) і Present Simple (теперішній стан) у контрастних реченнях"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Чим більше ти практикуєшся, тим краще в тебе виходить.",
+        "en": "The more you practise, the better you get.",
+        "acceptableVariants": [
+          "The more you practise, the better you get."
+        ],
+        "hintUk": "Double comparative: the + comparative + S + V, the + comparative + S + V.",
+        "commonMistakeUk": "More you practise, better you get — без артикля the на початку обох частин конструкція неправильна."
+      },
+      {
+        "uk": "Чим старшою вона ставала, тим впевненішою говорила англійською.",
+        "en": "The older she got, the more confidently she spoke English.",
+        "acceptableVariants": [
+          "The older she got, the more confidently she spoke English."
+        ],
+        "hintUk": "Для прислівників довгої форми використовуємо the more + прислівник (the more confidently).",
+        "commonMistakeUk": "The more old she got — з короткими прикметниками типу old форма the older, а не the more old."
+      },
+      {
+        "uk": "Моя англійська зараз не настільки хороша, як мені хотілося б.",
+        "en": "My English isn't as good as I'd like it to be.",
+        "acceptableVariants": [
+          "My English isn't as good as I'd like it to be."
+        ],
+        "hintUk": "not as + прикметник + as — порівняння з нижчим рівнем.",
+        "commonMistakeUk": "My English isn't so good than — неправильна конструкція; потрібно not as good as."
+      },
+      {
+        "uk": "Цей тест був настільки ж складний, як і минулий.",
+        "en": "This test was just as difficult as the last one.",
+        "acceptableVariants": [
+          "This test was just as difficult as the last one."
+        ],
+        "hintUk": "as + прикметник + as — рівність; just as підсилює рівність.",
+        "commonMistakeUk": "This test was as difficult than the last one — after as вживається друге as, а не than."
+      },
+      {
+        "uk": "Він аж ніяк не такий досвідчений, як вона.",
+        "en": "He's nowhere near as experienced as she is.",
+        "acceptableVariants": [
+          "He's nowhere near as experienced as she is."
+        ],
+        "hintUk": "nowhere near as...as — сильне підкреслення великої різниці (значно менше).",
+        "commonMistakeUk": "He's nowhere as experienced as — пропущено near; правильна стала фраза саме nowhere near as."
+      },
+      {
+        "uk": "Моя вимова зараз значно краща, ніж рік тому.",
+        "en": "My pronunciation is far better now than a year ago.",
+        "acceptableVariants": [
+          "My pronunciation is far better now than a year ago."
+        ],
+        "hintUk": "far + comparative — сильне підсилення різниці.",
+        "commonMistakeUk": "My pronunciation is far more better — зайве more поряд із вже порівняльною формою better (double comparative error)."
+      },
+      {
+        "uk": "Ця кімната трохи більша за ту.",
+        "en": "This room is slightly bigger than that one.",
+        "acceptableVariants": [
+          "This room is slightly bigger than that one."
+        ],
+        "hintUk": "slightly + comparative — незначна різниця.",
+        "commonMistakeUk": "This room is slightly more bigger — помилкове подвійне порівняння; потрібно лише bigger."
+      },
+      {
+        "uk": "Раніше я боявся(лась) говорити англійською на людях.",
+        "en": "I used to be afraid of speaking English in public.",
+        "acceptableVariants": [
+          "I used to be afraid of speaking English in public."
+        ],
+        "hintUk": "used to + base verb — звична минула ситуація/стан, якого вже немає.",
+        "commonMistakeUk": "I used to being afraid — після used to завжди базова форма дієслова (be), а не -ing."
+      },
+      {
+        "uk": "У дитинстві ми щосуботи ходили на ринок разом із бабусею.",
+        "en": "As children, we would go to the market with our grandmother every Saturday.",
+        "acceptableVariants": [
+          "As children, we would go to the market with our grandmother every Saturday."
+        ],
+        "hintUk": "would для повторюваних дій у минулому (не для станів — тут 'ходили' підходить).",
+        "commonMistakeUk": "We would have a grandmother тут неправильно — would не вживається для станів типу 'мати когось'; для станів потрібно used to."
+      },
+      {
+        "uk": "Тепер я почуваюся набагато впевненіше під час розмови з Еммою.",
+        "en": "Now I feel a lot more confident during conversations with Emma.",
+        "acceptableVariants": [
+          "Now I feel a lot more confident during conversations with Emma."
+        ],
+        "hintUk": "a lot + comparative — розмовний спосіб підкреслити значну різницю.",
+        "commonMistakeUk": "I feel a lot confident — пропущено more; для порівняння 'набагато впевненіше' потрібне a lot more confident."
+      },
+      {
+        "uk": "Загалом, мій рівень англійської значно покращився порівняно з минулим роком.",
+        "en": "Overall, my English level has improved significantly compared to last year.",
+        "acceptableVariants": [
+          "Overall, my English level has improved significantly compared to last year."
+        ],
+        "hintUk": "compared to + period — явне порівняння стану зараз і в минулому; Present Perfect для змін, що тривають дотепер.",
+        "commonMistakeUk": "Overall, my English level improved significantly (Past Simple) теж можливо, але Present Perfect краще передає зв'язок із сьогоденням ('досі покращується/результат відчутний зараз')."
+      },
+      {
+        "uk": "Чим довше я вивчаю англійську, тим менше я боюся робити помилки.",
+        "en": "The longer I study English, the less afraid I am of making mistakes.",
+        "acceptableVariants": [
+          "The longer I study English, the less afraid I am of making mistakes."
+        ],
+        "hintUk": "the + comparative (longer) ..., the less + прикметник — зменшення показника при зростанні іншого.",
+        "commonMistakeUk": "The longer I study English, the more less afraid — зайве more перед less; the less уже саме по собі порівняльна форма."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "The more you practise, the better you get.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "My English isn't as good as I'd like it to be.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "This test was just as difficult as the last one.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He's nowhere near as experienced as she is.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "My pronunciation is far better now than a year ago.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I used to be afraid of speaking English in public.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "As children, we would go to the market every Saturday.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The longer I study English, the less afraid I am of making mistakes.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Порівняй себе зараз і себе рік тому (звички, впевненість, рівень англійської) у 4-5 реченнях, використовуючи хоча б один double comparative, одну конструкцію as...as/not as...as та used to/would.",
+      "promptEn": "Compare yourself now and yourself a year ago (habits, confidence, English level) in 4-5 sentences, using at least one double comparative, one as...as/not as...as structure, and used to/would.",
+      "minWords": 60,
+      "exampleAnswerEn": "A year ago, I used to feel nervous every time I had to speak English out loud. Now I'm nowhere near as nervous as I was then. The more lessons I complete, the more natural speaking feels. My vocabulary still isn't as wide as I'd like it to be, but overall, my confidence has improved significantly. The longer I keep practising every day, the less I think about grammar rules while I'm actually talking."
+    }
   }
 ]
