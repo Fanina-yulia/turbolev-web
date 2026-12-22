@@ -5,10 +5,11 @@ import { getUnits } from "@/lib/curriculum";
  * Content-length guardrails for units.json.
  *
  * These targets track "Черга автоматизації" in the project plan doc:
- * A2/B1 units are being expanded from the original 8/6 shortcut to the
- * originally planned 12 sentenceConstructor items / 8 dictation items per unit.
- * Keep the per-level expectations here in sync with that queue so a future
- * automated run can tell, from the test suite alone, which levels are done.
+ * A2 and B1 units have both been expanded from the original 8/6 shortcut to
+ * the originally planned 12 sentenceConstructor items / 8 dictation items
+ * per unit (Q1-Q3 done). Keep the per-level expectations here in sync with
+ * that queue so a future automated run can tell, from the test suite alone,
+ * which levels are done.
  */
 describe("units content", () => {
   const units = getUnits();
@@ -38,11 +39,16 @@ describe("units content", () => {
   });
 
   it("every B1 unit has 8 dictation items", () => {
-    // B1 dictation expansion (Q3 in the automation queue) is not done yet;
-    // until then B1 units keep the original 6 dictation items.
     const b1 = units.filter((u) => u.level === "B1");
     for (const u of b1) {
-      expect(u.dictation?.length, `${u.id} dictation`).toBeGreaterThanOrEqual(6);
+      expect(u.dictation?.length, `${u.id} dictation`).toBe(8);
+    }
+  });
+
+  it("every B1 unit has 12 sentenceConstructor items", () => {
+    const b1 = units.filter((u) => u.level === "B1");
+    for (const u of b1) {
+      expect(u.sentenceConstructor?.length, `${u.id} sentenceConstructor`).toBe(12);
     }
   });
 

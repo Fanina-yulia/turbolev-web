@@ -3312,6 +3312,42 @@
         ],
         "hintUk": "Achieve → achieved.",
         "commonMistakeUk": "I have achieve a lot — потрібна форма achieved."
+      },
+      {
+        "uk": "Це був справжній виклик для мене.",
+        "en": "It has been a real challenge for me.",
+        "acceptableVariants": [
+          "It has been a real challenge for me."
+        ],
+        "hintUk": "Has been — Present Perfect дієслова to be.",
+        "commonMistakeUk": "It was a real challenge — краще Present Perfect, бо йдеться про досвід дотепер."
+      },
+      {
+        "uk": "Я ще не отримала такої можливості.",
+        "en": "I haven't had such an opportunity yet.",
+        "acceptableVariants": [
+          "I haven't had such an opportunity yet."
+        ],
+        "hintUk": "Haven't had + yet.",
+        "commonMistakeUk": "I don't have such an opportunity yet — потрібен Present Perfect, а не Present Simple."
+      },
+      {
+        "uk": "Це була найнезабутніша подорож, яку я мала.",
+        "en": "It has been the most memorable trip I have ever had.",
+        "acceptableVariants": [
+          "It has been the most memorable trip I have ever had."
+        ],
+        "hintUk": "Have ever had — досвід у житті.",
+        "commonMistakeUk": "It was the most memorable trip I ever had — можливо, але з Present Perfect природніше, коли говоримо про досвід дотепер."
+      },
+      {
+        "uk": "Дотепер я не досягла нічого важливого.",
+        "en": "I haven't achieved anything important so far.",
+        "acceptableVariants": [
+          "I haven't achieved anything important so far."
+        ],
+        "hintUk": "So far — дотепер, зазвичай у кінці речення.",
+        "commonMistakeUk": "I don't achieve anything important — потрібен Present Perfect із запереченням."
       }
     ],
     "dictation": [
@@ -3337,6 +3373,14 @@
       },
       {
         "en": "How many countries have you visited so far?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I haven't had such an opportunity yet.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It has been the most memorable trip I have ever had.",
         "difficulty": "hard"
       }
     ],
@@ -3479,6 +3523,42 @@
         ],
         "hintUk": "Deadline is.",
         "commonMistakeUk": "The deadline is in next Monday — зайве in."
+      },
+      {
+        "uk": "У мене є запис до лікаря в понеділок вранці.",
+        "en": "I have an appointment with the doctor on Monday morning.",
+        "acceptableVariants": [
+          "I have an appointment with the doctor on Monday morning."
+        ],
+        "hintUk": "Have an appointment — мати запис/зустріч.",
+        "commonMistakeUk": "I have appointment — потрібен артикль an."
+      },
+      {
+        "uk": "Я завжди планую наперед.",
+        "en": "I always plan ahead.",
+        "acceptableVariants": [
+          "I always plan ahead."
+        ],
+        "hintUk": "Plan ahead — планувати заздалегідь.",
+        "commonMistakeUk": "I always plan forward — правильний вислів plan ahead."
+      },
+      {
+        "uk": "Подивись у календар — у нас зустріч у середу.",
+        "en": "Check the calendar — we are meeting on Wednesday.",
+        "acceptableVariants": [
+          "Check the calendar — we are meeting on Wednesday."
+        ],
+        "hintUk": "Present Continuous для запланованої зустрічі.",
+        "commonMistakeUk": "we meet on Wednesday — для конкретної домовленості краще Present Continuous."
+      },
+      {
+        "uk": "Наступного місяця вона переїжджає в нову квартиру.",
+        "en": "She is moving to a new flat next month.",
+        "acceptableVariants": [
+          "She is moving to a new flat next month."
+        ],
+        "hintUk": "Is moving — Present Continuous + next month.",
+        "commonMistakeUk": "She moves to a new flat next month — для фіксованого плану природніше Present Continuous."
       }
     ],
     "dictation": [
@@ -3505,6 +3585,14 @@
       {
         "en": "The deadline is next Monday at noon.",
         "difficulty": "hard"
+      },
+      {
+        "en": "I have an appointment with the doctor on Monday morning.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "She is moving to a new flat next month.",
+        "difficulty": "medium"
       }
     ],
     "writingPrompt": {
@@ -3645,6 +3733,42 @@
         ],
         "hintUk": "Connection is bad.",
         "commonMistakeUk": "The connection is very badly — badly прислівник, потрібен прикметник bad."
+      },
+      {
+        "uk": "Не могли б ви з'єднати мене з додатковим номером 204?",
+        "en": "Could you connect me to extension 204, please?",
+        "acceptableVariants": [
+          "Could you connect me to extension 204, please?"
+        ],
+        "hintUk": "Could you + дієслово — ввічливе прохання.",
+        "commonMistakeUk": "Connect me with extension — краще прийменник to."
+      },
+      {
+        "uk": "Я хотів би дізнатися, чи він на місці.",
+        "en": "I would like to know if he is in the office.",
+        "acceptableVariants": [
+          "I would like to know if he is in the office."
+        ],
+        "hintUk": "Непряме питання: if + стверджувальний порядок слів.",
+        "commonMistakeUk": "I would like to know is he in the office — у непрямому питанні порядок слів прямий."
+      },
+      {
+        "uk": "Чи не могли б ви сказати мені, коли вона повернеться?",
+        "en": "Could you tell me when she will be back?",
+        "acceptableVariants": [
+          "Could you tell me when she will be back?"
+        ],
+        "hintUk": "Could you tell me + непряме питання (прямий порядок слів).",
+        "commonMistakeUk": "Could you tell me when will she be back — у непрямому питанні дієслово йде після підмета."
+      },
+      {
+        "uk": "Вибачте, я не розчула, що ви сказали.",
+        "en": "Sorry, I didn't catch what you said.",
+        "acceptableVariants": [
+          "Sorry, I didn't catch what you said."
+        ],
+        "hintUk": "Didn't catch — не розчути.",
+        "commonMistakeUk": "I didn't hear what you say — потрібен Past Simple said."
       }
     ],
     "dictation": [
@@ -3670,6 +3794,14 @@
       },
       {
         "en": "Could you tell me who's calling, please?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Could you connect me to extension 204, please?",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Could you tell me when she will be back?",
         "difficulty": "hard"
       }
     ],
@@ -3810,6 +3942,42 @@
         ],
         "hintUk": "Present Perfect Passive.",
         "commonMistakeUk": "The evidence hasn't found yet — пропущено been."
+      },
+      {
+        "uk": "Цей заголовок був опублікований на першій сторінці.",
+        "en": "This headline was published on the front page.",
+        "acceptableVariants": [
+          "This headline was published on the front page."
+        ],
+        "hintUk": "Was published — Passive, Past Simple.",
+        "commonMistakeUk": "This headline published — у пасиві потрібне was/were."
+      },
+      {
+        "uk": "Джерело цієї інформації не було розкрите.",
+        "en": "The source of this information wasn't revealed.",
+        "acceptableVariants": [
+          "The source of this information wasn't revealed."
+        ],
+        "hintUk": "Wasn't revealed — заперечний пасив.",
+        "commonMistakeUk": "The source wasn't reveal — потрібна форма дієприкметника revealed."
+      },
+      {
+        "uk": "Ця подія широко обговорюється в новинах.",
+        "en": "This event is being widely discussed in the news.",
+        "acceptableVariants": [
+          "This event is being widely discussed in the news."
+        ],
+        "hintUk": "Is being discussed — Present Continuous Passive.",
+        "commonMistakeUk": "This event is widely discuss — потрібна форма discussed."
+      },
+      {
+        "uk": "Про цю подію повідомили всі основні джерела новин.",
+        "en": "This event was reported by all major news sources.",
+        "acceptableVariants": [
+          "This event was reported by all major news sources."
+        ],
+        "hintUk": "Was reported by — пасив із виконавцем дії.",
+        "commonMistakeUk": "This event reported by — пропущено was."
       }
     ],
     "dictation": [
@@ -3835,6 +4003,14 @@
       },
       {
         "en": "The evidence hasn't been found yet.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The source of this information wasn't revealed.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "This event was reported by all major news sources.",
         "difficulty": "hard"
       }
     ],
@@ -3977,6 +4153,42 @@
         ],
         "hintUk": "Convince someone to do something.",
         "commonMistakeUk": "She convinced me try it — пропущено to."
+      },
+      {
+        "uk": "У нас були довгі дебати про це.",
+        "en": "We had a long debate about it.",
+        "acceptableVariants": [
+          "We had a long debate about it."
+        ],
+        "hintUk": "Have a debate — вести дебати/суперечку.",
+        "commonMistakeUk": "We did a debate — правильне дієслово have."
+      },
+      {
+        "uk": "Щодо мене, я не згодна з цим рішенням.",
+        "en": "As for me, I don't agree with this decision.",
+        "acceptableVariants": [
+          "As for me, I don't agree with this decision."
+        ],
+        "hintUk": "As for me — щодо мене.",
+        "commonMistakeUk": "For me, I don't agree — природніше as for me на початку речення."
+      },
+      {
+        "uk": "Я бачу твою точку зору, але в мене інша думка.",
+        "en": "I see your point of view, but I have a different opinion.",
+        "acceptableVariants": [
+          "I see your point of view, but I have a different opinion."
+        ],
+        "hintUk": "See someone's point of view — розуміти чиюсь позицію.",
+        "commonMistakeUk": "I have different opinion — потрібен артикль a перед different opinion."
+      },
+      {
+        "uk": "Чесно кажучи, я не впевнена, що погоджуюсь.",
+        "en": "To be honest, I'm not sure I agree.",
+        "acceptableVariants": [
+          "To be honest, I'm not sure I agree."
+        ],
+        "hintUk": "To be honest — чесно кажучи.",
+        "commonMistakeUk": "To be honestly — правильний вислів to be honest."
       }
     ],
     "dictation": [
@@ -4002,6 +4214,14 @@
       },
       {
         "en": "I understand your point, but I disagree.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I see your point of view, but I have a different opinion.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "To be honest, I'm not sure I agree.",
         "difficulty": "hard"
       }
     ],
@@ -4143,6 +4363,42 @@
         ],
         "hintUk": "Unlikely that.",
         "commonMistakeUk": "It's unlikely he late — пропущено will be."
+      },
+      {
+        "uk": "Експерти прогнозують зростання цін наступного року.",
+        "en": "Experts predict that prices will rise next year.",
+        "acceptableVariants": [
+          "Experts predict that prices will rise next year."
+        ],
+        "hintUk": "Predict that + will — прогнозувати майбутнє.",
+        "commonMistakeUk": "Experts predict prices will raise — потрібне неперехідне дієслово rise, а не raise."
+      },
+      {
+        "uk": "Цілком ймовірно, що вона отримає цю роботу.",
+        "en": "It's likely that she will get the job.",
+        "acceptableVariants": [
+          "It's likely that she will get the job."
+        ],
+        "hintUk": "It's likely that — цілком імовірно, що.",
+        "commonMistakeUk": "It's likely she get the job — потрібен will перед get."
+      },
+      {
+        "uk": "Це новий тренд серед молоді.",
+        "en": "This is a new trend among young people.",
+        "acceptableVariants": [
+          "This is a new trend among young people."
+        ],
+        "hintUk": "A new trend — новий тренд/тенденція.",
+        "commonMistakeUk": "This is new trend — потрібен артикль a."
+      },
+      {
+        "uk": "Я очікую, що завтра буде сонячно.",
+        "en": "I expect it will be sunny tomorrow.",
+        "acceptableVariants": [
+          "I expect it will be sunny tomorrow."
+        ],
+        "hintUk": "Expect + that-clause (that можна опустити).",
+        "commonMistakeUk": "I expect it to be sunny — теж можливо, але тут after expect зручніше will."
       }
     ],
     "dictation": [
@@ -4168,6 +4424,14 @@
       },
       {
         "en": "In the future, cars will probably fly.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "It's likely that she will get the job.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I expect it will be sunny tomorrow.",
         "difficulty": "hard"
       }
     ],
@@ -4308,6 +4572,42 @@
         ],
         "hintUk": "Result in — призводити до.",
         "commonMistakeUk": "This will result to a delay — потрібне in, не to."
+      },
+      {
+        "uk": "Якщо ти підготуєшся добре, ти досягнеш успіху на іспиті.",
+        "en": "If you prepare well, you will succeed in the exam.",
+        "acceptableVariants": [
+          "If you prepare well, you will succeed in the exam."
+        ],
+        "hintUk": "Succeed in — досягти успіху в чомусь.",
+        "commonMistakeUk": "You will succeed the exam — потрібен прийменник in."
+      },
+      {
+        "uk": "Це матиме серйозні наслідки, якщо ми не поспішимо.",
+        "en": "There will be serious consequences if we don't hurry.",
+        "acceptableVariants": [
+          "There will be serious consequences if we don't hurry."
+        ],
+        "hintUk": "There will be — буде/будуть.",
+        "commonMistakeUk": "It will be serious consequences — краще there will be для множини."
+      },
+      {
+        "uk": "Якщо вона прийме це рішення, все зміниться.",
+        "en": "If she makes this decision, everything will change.",
+        "acceptableVariants": [
+          "If she makes this decision, everything will change."
+        ],
+        "hintUk": "Make a decision — прийняти рішення.",
+        "commonMistakeUk": "If she does this decision — правильне дієслово make."
+      },
+      {
+        "uk": "За умови, що ти прийдеш вчасно, ми встигнемо на потяг.",
+        "en": "On condition that you arrive on time, we will catch the train.",
+        "acceptableVariants": [
+          "On condition that you arrive on time, we will catch the train."
+        ],
+        "hintUk": "On condition that — за умови, що.",
+        "commonMistakeUk": "On the condition you arrive — правильний вислів on condition that."
       }
     ],
     "dictation": [
@@ -4333,6 +4633,14 @@
       },
       {
         "en": "This will result in a delay if we don't hurry.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "If she makes this decision, everything will change.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "On condition that you arrive on time, we will catch the train.",
         "difficulty": "hard"
       }
     ],
@@ -4474,6 +4782,42 @@
         ],
         "hintUk": "While + Past Continuous (фон).",
         "commonMistakeUk": "The train arrived while we had breakfast — краще were having."
+      },
+      {
+        "uk": "Ми мало не спізнилися на літак, поки чекали на таксі.",
+        "en": "We almost missed our flight while we were waiting for a taxi.",
+        "acceptableVariants": [
+          "We almost missed our flight while we were waiting for a taxi."
+        ],
+        "hintUk": "Miss a flight — спізнитися на рейс.",
+        "commonMistakeUk": "We almost missed our flight while we waited — для фонової дії краще Past Continuous were waiting."
+      },
+      {
+        "uk": "Коли я приземлився, моя валіза вже загубилася.",
+        "en": "When I landed, my suitcase had already been lost.",
+        "acceptableVariants": [
+          "When I landed, my suitcase had already been lost."
+        ],
+        "hintUk": "Past Perfect Passive для дії, яка сталася раніше іншої.",
+        "commonMistakeUk": "My suitcase was already lost when I landed — теж можливо, але had been lost точніше показує, що це сталося раніше."
+      },
+      {
+        "uk": "Поки ми стояли в черзі, оголосили про затримку рейсу.",
+        "en": "While we were standing in the queue, the delay was announced.",
+        "acceptableVariants": [
+          "While we were standing in the queue, the delay was announced."
+        ],
+        "hintUk": "While + Past Continuous, + Past Simple Passive.",
+        "commonMistakeUk": "While we stood in the queue — для тривалої фонової дії краще Past Continuous."
+      },
+      {
+        "uk": "Я читав книжку, коли почули оголошення про посадку.",
+        "en": "I was reading a book when we heard the boarding announcement.",
+        "acceptableVariants": [
+          "I was reading a book when we heard the boarding announcement."
+        ],
+        "hintUk": "Was reading — тривала дія в минулому, перервана іншою.",
+        "commonMistakeUk": "I read a book when we heard — для фонової дії потрібен Past Continuous."
       }
     ],
     "dictation": [
@@ -4499,6 +4843,14 @@
       },
       {
         "en": "What were you doing when it happened?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "We almost missed our flight while we were waiting for a taxi.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "While we were standing in the queue, the delay was announced.",
         "difficulty": "hard"
       }
     ],
@@ -4640,6 +4992,42 @@
         ],
         "hintUk": "Used to + base verb.",
         "commonMistakeUk": "I used to working late — потрібен base verb work, не working."
+      },
+      {
+        "uk": "Я надіслав своє резюме минулого тижня.",
+        "en": "I sent my CV last week.",
+        "acceptableVariants": [
+          "I sent my CV last week."
+        ],
+        "hintUk": "Past Simple — конкретна минула дія з відомим часом.",
+        "commonMistakeUk": "I have sent my CV last week — з конкретним часом (last week) потрібен Past Simple, а не Present Perfect."
+      },
+      {
+        "uk": "Мій попередній роботодавець був дуже вимогливим.",
+        "en": "My previous employer was very demanding.",
+        "acceptableVariants": [
+          "My previous employer was very demanding."
+        ],
+        "hintUk": "Employer — роботодавець.",
+        "commonMistakeUk": "My previous employee was very demanding — employer (роботодавець), а не employee (працівник)."
+      },
+      {
+        "uk": "Я хочу побудувати кар'єру в маркетингу.",
+        "en": "I want to build a career in marketing.",
+        "acceptableVariants": [
+          "I want to build a career in marketing."
+        ],
+        "hintUk": "Build a career — будувати кар'єру.",
+        "commonMistakeUk": "I want to build career — потрібен артикль a."
+      },
+      {
+        "uk": "Я ніколи раніше не проходила співбесіду англійською.",
+        "en": "I have never had an interview in English before.",
+        "acceptableVariants": [
+          "I have never had an interview in English before."
+        ],
+        "hintUk": "Have never had — Present Perfect для досвіду.",
+        "commonMistakeUk": "I never had an interview in English — для досвіду до цього моменту краще Present Perfect."
       }
     ],
     "dictation": [
@@ -4665,6 +5053,14 @@
       },
       {
         "en": "I have developed many skills in my previous job.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "My previous employer was very demanding.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I have never had an interview in English before.",
         "difficulty": "hard"
       }
     ],
@@ -4805,6 +5201,42 @@
         ],
         "hintUk": "Has increased.",
         "commonMistakeUk": "My screen time increased since last month — для зв'язку з теперішнім краще has increased."
+      },
+      {
+        "uk": "Цей пристрій служить мені вже три роки.",
+        "en": "I have had this device for three years.",
+        "acceptableVariants": [
+          "I have had this device for three years."
+        ],
+        "hintUk": "Have had ... for — тривалість дії до теперішнього моменту.",
+        "commonMistakeUk": "I have this device for three years — для тривалості до тепер потрібен Present Perfect have had."
+      },
+      {
+        "uk": "Я під'єднана до вайфай відтоді, як прийшла додому.",
+        "en": "I have been connected to Wi-Fi since I got home.",
+        "acceptableVariants": [
+          "I have been connected to Wi-Fi since I got home."
+        ],
+        "hintUk": "Have been connected ... since — стан, що триває.",
+        "commonMistakeUk": "I am connected to Wi-Fi since I got home — зі since потрібен Present Perfect, а не Present Simple."
+      },
+      {
+        "uk": "Вона не оновлювала цей застосунок уже кілька місяців.",
+        "en": "She hasn't updated this app for several months.",
+        "acceptableVariants": [
+          "She hasn't updated this app for several months."
+        ],
+        "hintUk": "Hasn't updated ... for — заперечення з тривалістю.",
+        "commonMistakeUk": "She doesn't update this app for several months — потрібен Present Perfect hasn't updated."
+      },
+      {
+        "uk": "Скільки часу ти вже під'єднана до цієї мережі?",
+        "en": "How long have you been connected to this network?",
+        "acceptableVariants": [
+          "How long have you been connected to this network?"
+        ],
+        "hintUk": "How long have you been + дієприкметник III — тривалість до тепер.",
+        "commonMistakeUk": "How long are you connected — потрібен Present Perfect, а не Present Simple."
       }
     ],
     "dictation": [
@@ -4830,6 +5262,14 @@
       },
       {
         "en": "My screen time has increased since last month.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I have had this device for three years.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "How long have you been connected to this network?",
         "difficulty": "hard"
       }
     ],
@@ -4970,6 +5410,42 @@
         ],
         "hintUk": "Didn't use to drink.",
         "commonMistakeUk": "She usedn't drink water — неправильна форма, потрібне didn't use to."
+      },
+      {
+        "uk": "Курити було моєю поганою звичкою в минулому.",
+        "en": "Smoking used to be a bad habit of mine.",
+        "acceptableVariants": [
+          "Smoking used to be a bad habit of mine."
+        ],
+        "hintUk": "Used to be + іменник — колишній стан.",
+        "commonMistakeUk": "Smoking was used to be a bad habit — зайве was, потрібно used to be."
+      },
+      {
+        "uk": "Раніше я пропускала сніданок, а тепер завжди снідаю.",
+        "en": "I used to skip breakfast, but now I always have breakfast.",
+        "acceptableVariants": [
+          "I used to skip breakfast, but now I always have breakfast."
+        ],
+        "hintUk": "Used to + базове дієслово, контраст із now.",
+        "commonMistakeUk": "I use to skip breakfast — для минулої звички потрібне used to, не use to."
+      },
+      {
+        "uk": "Зараз я більше не їм фастфуд так часто, як раніше.",
+        "en": "Nowadays I don't eat fast food as often as I used to.",
+        "acceptableVariants": [
+          "Nowadays I don't eat fast food as often as I used to."
+        ],
+        "hintUk": "As often as I used to — так часто, як раніше.",
+        "commonMistakeUk": "As I use to — для минулої звички потрібне used to."
+      },
+      {
+        "uk": "Моя нова звичка — пити більше води щодня.",
+        "en": "My new habit is drinking more water every day.",
+        "acceptableVariants": [
+          "My new habit is drinking more water every day."
+        ],
+        "hintUk": "Habit is + герундій — опис звички.",
+        "commonMistakeUk": "My new habit is drink more water — після is потрібен герундій drinking."
       }
     ],
     "dictation": [
@@ -4995,6 +5471,14 @@
       },
       {
         "en": "Now I have a healthy morning routine.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I used to skip breakfast, but now I always have breakfast.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "My new habit is drinking more water every day.",
         "difficulty": "hard"
       }
     ],
@@ -5140,6 +5624,42 @@
         ],
         "hintUk": "That/which — для жанру (не людини).",
         "commonMistakeUk": "This is the genre who I like most — потрібне that/which."
+      },
+      {
+        "uk": "Сюжет, який мені найбільше сподобався, був дуже несподіваним.",
+        "en": "The plot that I liked most was very unexpected.",
+        "acceptableVariants": [
+          "The plot that I liked most was very unexpected."
+        ],
+        "hintUk": "That I liked most — означальне речення з that.",
+        "commonMistakeUk": "The plot which I liked it most — зайвий займенник it у реченні з which/that."
+      },
+      {
+        "uk": "Я читала рецензію, яку написав відомий критик.",
+        "en": "I read a review which a famous critic wrote.",
+        "acceptableVariants": [
+          "I read a review which a famous critic wrote."
+        ],
+        "hintUk": "Which + підмет + дієслово — означальне речення.",
+        "commonMistakeUk": "A review who a famous critic wrote — who вживається для людей, а не для речей (review)."
+      },
+      {
+        "uk": "Це фільм, який я б порекомендувала всім своїм друзям.",
+        "en": "This is a film that I would recommend to all my friends.",
+        "acceptableVariants": [
+          "This is a film that I would recommend to all my friends."
+        ],
+        "hintUk": "That I would recommend — означальне речення з означенням об'єкта.",
+        "commonMistakeUk": "A film which I would recommend it — зайвий займенник it."
+      },
+      {
+        "uk": "Персонаж, якого я найбільше запам'ятала, був дуже смішним.",
+        "en": "The character who I remembered most was very funny.",
+        "acceptableVariants": [
+          "The character who I remembered most was very funny."
+        ],
+        "hintUk": "Who + підмет + дієслово — для людей/персонажів.",
+        "commonMistakeUk": "The character which I remembered — who краще для персонажа, хоча which теж трапляється."
       }
     ],
     "dictation": [
@@ -5165,6 +5685,14 @@
       },
       {
         "en": "The actor who plays the main role is very talented.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I read a review which a famous critic wrote.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The character who I remembered most was very funny.",
         "difficulty": "hard"
       }
     ],
@@ -5305,6 +5833,42 @@
         ],
         "hintUk": "Imagine + could.",
         "commonMistakeUk": "Imagine you can live anywhere — для уявної ситуації краще could."
+      },
+      {
+        "uk": "Якби я мала мільйон доларів, я б подорожувала світом.",
+        "en": "If I had a million dollars, I would travel the world.",
+        "acceptableVariants": [
+          "If I had a million dollars, I would travel the world."
+        ],
+        "hintUk": "If + Past Simple, would + базове дієслово.",
+        "commonMistakeUk": "If I had million dollars — потрібен артикль a перед million."
+      },
+      {
+        "uk": "Уявімо, що ми вдаємо, ніби живемо на іншій планеті.",
+        "en": "Let's pretend we live on another planet.",
+        "acceptableVariants": [
+          "Let's pretend we live on another planet."
+        ],
+        "hintUk": "Pretend + Present Simple — уявляти, вдавати.",
+        "commonMistakeUk": "Let's pretend we are living — простий Present Simple після pretend звучить природніше тут."
+      },
+      {
+        "uk": "Яка твоя найбільша мрія?",
+        "en": "What is your biggest dream?",
+        "acceptableVariants": [
+          "What is your biggest dream?"
+        ],
+        "hintUk": "Biggest dream — найбільша мрія.",
+        "commonMistakeUk": "What is your more big dream — правильна форма biggest."
+      },
+      {
+        "uk": "Якби це все було несправжнім, що б ти зробила?",
+        "en": "If this were all unreal, what would you do?",
+        "acceptableVariants": [
+          "If this were all unreal, what would you do?"
+        ],
+        "hintUk": "If this were — другий умовний спосіб із were для всіх осіб.",
+        "commonMistakeUk": "If this was all unreal — у другому умовному способі частіше вживають were, особливо у формальному стилі."
       }
     ],
     "dictation": [
@@ -5330,6 +5894,14 @@
       },
       {
         "en": "I wish I had more free time.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Let's pretend we live on another planet.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "If this were all unreal, what would you do?",
         "difficulty": "hard"
       }
     ],
@@ -5476,6 +6048,42 @@
         ],
         "hintUk": "Promised + to + base verb.",
         "commonMistakeUk": "He promised help — пропущено to."
+      },
+      {
+        "uk": "Вона сказала, що приїде пізніше.",
+        "en": "She said she would arrive later.",
+        "acceptableVariants": [
+          "She said she would arrive later."
+        ],
+        "hintUk": "Said + would — переказ майбутньої дії (backshift will→would).",
+        "commonMistakeUk": "She said she will arrive later — у непрямій мові will зазвичай змінюється на would."
+      },
+      {
+        "uk": "Він розповів мені, що втратив ключі.",
+        "en": "He told me he had lost his keys.",
+        "acceptableVariants": [
+          "He told me he had lost his keys."
+        ],
+        "hintUk": "Had lost — Past Perfect для дії, що сталася раніше моменту мовлення.",
+        "commonMistakeUk": "He told me he lost his keys — теж можливо в розмовному стилі, але формально потрібен Past Perfect."
+      },
+      {
+        "uk": "Вона згадала, що бачила нас учора.",
+        "en": "She mentioned that she had seen us yesterday.",
+        "acceptableVariants": [
+          "She mentioned that she had seen us yesterday."
+        ],
+        "hintUk": "Mentioned that + Past Perfect.",
+        "commonMistakeUk": "She mentioned that she saw us — у формальній непрямій мові краще had seen."
+      },
+      {
+        "uk": "Він пояснив, чому запізнився.",
+        "en": "He explained why he had been late.",
+        "acceptableVariants": [
+          "He explained why he had been late."
+        ],
+        "hintUk": "Explained why + Past Perfect.",
+        "commonMistakeUk": "He explained why he was late — теж можливо, але had been підкреслює, що це сталося раніше."
       }
     ],
     "dictation": [
@@ -5501,6 +6109,14 @@
       },
       {
         "en": "He promised to help us tomorrow.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He told me he had lost his keys.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She mentioned that she had seen us yesterday.",
         "difficulty": "hard"
       }
     ],
@@ -5642,6 +6258,42 @@
         ],
         "hintUk": "Third Conditional (поглиблення).",
         "commonMistakeUk": "If I knew this earlier, I would study differently — для минулого нереального потрібен Third Conditional."
+      },
+      {
+        "uk": "Я відчуваю себе набагато впевненішою в розмовній англійській.",
+        "en": "I feel much more confident in spoken English.",
+        "acceptableVariants": [
+          "I feel much more confident in spoken English."
+        ],
+        "hintUk": "Feel confident — почуватися впевнено.",
+        "commonMistakeUk": "I feel more confidenter — порівняльний ступінь confident утворюється через more, а не -er."
+      },
+      {
+        "uk": "Моя вимова значно покращилась за цей рік.",
+        "en": "My pronunciation has improved a lot this year.",
+        "acceptableVariants": [
+          "My pronunciation has improved a lot this year."
+        ],
+        "hintUk": "Has improved — Present Perfect для результату, помітного зараз.",
+        "commonMistakeUk": "My pronunciation improved a lot this year — із this year (ще не завершився) краще Present Perfect."
+      },
+      {
+        "uk": "Судячи з того, як вона посміхається, вона, мабуть, здала іспит.",
+        "en": "Judging by her smile, she must have passed the exam.",
+        "acceptableVariants": [
+          "Judging by her smile, she must have passed the exam."
+        ],
+        "hintUk": "Must have + дієприкметник III — логічне припущення про минуле.",
+        "commonMistakeUk": "She must passed the exam — потрібна форма must have passed."
+      },
+      {
+        "uk": "Це не може бути правдою, вона тільки почала вчитися минулого місяця.",
+        "en": "It can't have been true, she only started studying last month.",
+        "acceptableVariants": [
+          "It can't have been true, she only started studying last month."
+        ],
+        "hintUk": "Can't have been — впевнене заперечення про минуле.",
+        "commonMistakeUk": "It can't be true in the past — для минулого потрібне can't have been, а не can't be."
       }
     ],
     "dictation": [
@@ -5667,6 +6319,14 @@
       },
       {
         "en": "This milestone was achieved through daily practice.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "My pronunciation has improved a lot this year.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Judging by her smile, she must have passed the exam.",
         "difficulty": "hard"
       }
     ],
