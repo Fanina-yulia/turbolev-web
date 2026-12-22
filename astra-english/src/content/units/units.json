@@ -8558,5 +8558,1120 @@
       "minWords": 60,
       "exampleAnswerEn": "A year ago, I used to feel nervous every time I had to speak English out loud. Now I'm nowhere near as nervous as I was then. The more lessons I complete, the more natural speaking feels. My vocabulary still isn't as wide as I'd like it to be, but overall, my confidence has improved significantly. The longer I keep practising every day, the less I think about grammar rules while I'm actually talking."
     }
+  },
+  {
+    "id": "b2-11",
+    "level": "B2",
+    "title": "Advice, preference, and things I'd rather do",
+    "titleUk": "Поради, уподобання і те, що я радше зробив(ла) б",
+    "goal": "Express advice, overdue urgency, and preferences using had better, it's time, would rather/sooner, and prefer.",
+    "grammarFocus": [
+      "had better (+ not) for strong advice/warning in a specific situation",
+      "it's (about) time + Past Simple (unreal present meaning) for things that should happen now",
+      "would rather/sooner + base verb (own action) vs would rather + Subject + Past Simple (someone else's action)",
+      "prefer + -ing/noun vs would prefer + to-infinitive; prefer X to Y vs would rather X than Y"
+    ],
+    "vocabulary": [
+      {
+        "word": "urgent",
+        "translationUk": "терміновий",
+        "exampleEn": "This is an urgent problem that needs fixing today."
+      },
+      {
+        "word": "warn",
+        "translationUk": "попереджати",
+        "exampleEn": "I warned her not to be late."
+      },
+      {
+        "word": "reluctant",
+        "translationUk": "неохочий",
+        "exampleEn": "He was reluctant to admit his mistake."
+      },
+      {
+        "word": "postpone",
+        "translationUk": "відкладати",
+        "exampleEn": "We shouldn't postpone this conversation any longer."
+      },
+      {
+        "word": "overdue",
+        "translationUk": "прострочений, запізнілий",
+        "exampleEn": "This decision is long overdue."
+      },
+      {
+        "word": "consequence",
+        "translationUk": "наслідок",
+        "exampleEn": "Ignoring the problem will have serious consequences."
+      },
+      {
+        "word": "alternative",
+        "translationUk": "альтернатива, варіант",
+        "exampleEn": "Is there an alternative we haven't considered?"
+      },
+      {
+        "word": "priority",
+        "translationUk": "пріоритет",
+        "exampleEn": "Finishing homework should be your priority tonight."
+      },
+      {
+        "word": "compromise",
+        "translationUk": "компроміс",
+        "exampleEn": "We need to find a compromise we both agree on."
+      },
+      {
+        "word": "insist",
+        "translationUk": "наполягати",
+        "exampleEn": "She insisted on paying for dinner herself."
+      }
+    ],
+    "scenario": "Ти обговорюєш із Еммою ситуацію, де треба дати комусь пораду або чітко сказати, чого ти хочеш/не хочеш, використовуючи had better, it's time, would rather/prefer.",
+    "successCriteria": [
+      "Правильно використовує had better (not) для сильної поради/попередження в конкретній ситуації",
+      "Будує речення з it's (about) time + Past Simple для вираження «давно пора»",
+      "Розрізняє would rather + базове дієслово (власна дія) і would rather + Subject + Past Simple (дія іншої людини)",
+      "Коректно використовує prefer X to Y і would rather X than Y"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Тобі краще вибачитися зараз, інакше буде гірше.",
+        "en": "You'd better apologise now, or it'll get worse.",
+        "acceptableVariants": [
+          "You'd better apologise now, or it'll get worse."
+        ],
+        "hintUk": "had better (not) + базове дієслово — сильна порада/попередження з натяком на наслідки.",
+        "commonMistakeUk": "You better to apologise — не вживаємо to після had better; лише базова форма дієслова."
+      },
+      {
+        "uk": "Тобі краще не запізнюватися на співбесіду.",
+        "en": "You'd better not be late for the interview.",
+        "acceptableVariants": [
+          "You'd better not be late for the interview."
+        ],
+        "hintUk": "had better not + базове дієслово — заперечна форма.",
+        "commonMistakeUk": "You hadn't better be late — заперечення ставиться після better (had better not), а не перед had."
+      },
+      {
+        "uk": "Давно вже час тобі почати практикувати вимову щодня.",
+        "en": "It's about time you started practising your pronunciation every day.",
+        "acceptableVariants": [
+          "It's about time you started practising your pronunciation every day."
+        ],
+        "hintUk": "it's (about) time + Subject + Past Simple — щось мало статися раніше, має статися зараз.",
+        "commonMistakeUk": "It's time you start — після it's time потрібен Past Simple (started), а не теперішній час."
+      },
+      {
+        "uk": "Час уже визнати, що план не спрацював.",
+        "en": "It's time to admit the plan didn't work.",
+        "acceptableVariants": [
+          "It's time to admit the plan didn't work."
+        ],
+        "hintUk": "it's time + to-infinitive — загальна порада без конкретного суб'єкта.",
+        "commonMistakeUk": "It's time admitting — після it's time у цій структурі потрібен to-infinitive, а не -ing."
+      },
+      {
+        "uk": "Я б радше залишився(лась) вдома сьогодні ввечері.",
+        "en": "I'd rather stay home tonight.",
+        "acceptableVariants": [
+          "I'd rather stay home tonight."
+        ],
+        "hintUk": "would rather + базове дієслово (без to) — власна перевага.",
+        "commonMistakeUk": "I'd rather to stay — після would rather дієслово йде без to."
+      },
+      {
+        "uk": "Я б радше, щоб ти сказав(ла) мені правду одразу.",
+        "en": "I'd rather you told me the truth straight away.",
+        "acceptableVariants": [
+          "I'd rather you told me the truth straight away."
+        ],
+        "hintUk": "would rather + Subject + Past Simple — перевага щодо дії іншої людини (тут значення теперішнє/майбутнє).",
+        "commonMistakeUk": "I'd rather you tell me — коли йдеться про дію іншої людини, після would rather потрібен Past Simple, а не базова форма."
+      },
+      {
+        "uk": "Вона б радше вчила граматику, ніж писала есе.",
+        "en": "She'd rather study grammar than write an essay.",
+        "acceptableVariants": [
+          "She'd rather study grammar than write an essay."
+        ],
+        "hintUk": "would rather + базове дієслово + than + базове дієслово — порівняння двох варіантів дій.",
+        "commonMistakeUk": "She'd rather studying grammar than writing — обидва дієслова мають бути в базовій формі, без -ing."
+      },
+      {
+        "uk": "Я надаю перевагу читанню книжок перегляду серіалів.",
+        "en": "I prefer reading books to watching series.",
+        "acceptableVariants": [
+          "I prefer reading books to watching series."
+        ],
+        "hintUk": "prefer + -ing + to + -ing — загальна перевага між двома діями.",
+        "commonMistakeUk": "I prefer reading books than watching — після prefer + -ing потрібен прийменник to, а не than."
+      },
+      {
+        "uk": "Я радше почав(ла) би урок зараз, ніж чекав(ла) до вечора.",
+        "en": "I'd prefer to start the lesson now rather than wait until evening.",
+        "acceptableVariants": [
+          "I'd prefer to start the lesson now rather than wait until evening."
+        ],
+        "hintUk": "would prefer + to-infinitive + rather than + базове дієслово — конкретна ситуативна перевага.",
+        "commonMistakeUk": "I'd prefer starting the lesson — із would (на відміну від загального prefer) частіше вживається to-infinitive, а не -ing."
+      },
+      {
+        "uk": "Він наполіг на тому, щоб ми знайшли компроміс.",
+        "en": "He insisted that we find a compromise.",
+        "acceptableVariants": [
+          "He insisted that we find a compromise."
+        ],
+        "hintUk": "insist that + базова форма дієслова (subjunctive) — наполягання на дії.",
+        "commonMistakeUk": "He insisted that we found — у цій структурі після insist that вживається базова форма дієслова (find), а не Past Simple."
+      },
+      {
+        "uk": "Це рішення давно назріло — не варто його більше відкладати.",
+        "en": "This decision is long overdue — we shouldn't postpone it any longer.",
+        "acceptableVariants": [
+          "This decision is long overdue — we shouldn't postpone it any longer."
+        ],
+        "hintUk": "overdue — прикметник для чогось, що мало статися раніше; postpone — відкладати.",
+        "commonMistakeUk": "This decision is long overdued — overdue вже прикметник, додавати -ed не потрібно."
+      },
+      {
+        "uk": "Враховуючи наслідки, тобі краще обрати обережнішу альтернативу.",
+        "en": "Given the consequences, you'd better choose a safer alternative.",
+        "acceptableVariants": [
+          "Given the consequences, you'd better choose a safer alternative."
+        ],
+        "hintUk": "given + noun — враховуючи щось; had better + базове дієслово — порада з урахуванням ризику.",
+        "commonMistakeUk": "You'd better to choose — повторна помилка: after had better без to."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "You'd better apologise now, or it'll get worse.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "It's about time you started practising every day.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I'd rather stay home tonight.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I'd rather you told me the truth straight away.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She'd rather study grammar than write an essay.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I prefer reading books to watching series.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He insisted that we find a compromise.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Given the consequences, you'd better choose a safer alternative.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши ситуацію, де тобі треба було дати комусь пораду або висловити чітку перевагу (3-5 речень), використовуючи хоча б had better, it's time та would rather/prefer.",
+      "promptEn": "Describe a situation where you had to give someone advice or express a clear preference (3-5 sentences), using at least had better, it's time, and would rather/prefer.",
+      "minWords": 50,
+      "exampleAnswerEn": "Last week my friend kept putting off her English homework, so I told her she'd better start now before the deadline. It's about time she took her studies seriously. I'd rather she asked for help than ignore the problem completely. Personally, I prefer studying a little every day to cramming everything the night before."
+    }
+  },
+  {
+    "id": "b2-12",
+    "level": "B2",
+    "title": "Linking ideas: contrast, cause and reason",
+    "titleUk": "Зв'язки думок: протиставлення, причина і наслідок",
+    "goal": "Connect ideas clearly using contrast and cause/reason linkers appropriate for formal and semi-formal speech and writing.",
+    "grammarFocus": [
+      "Although / though / even though + clause vs despite / in spite of + noun/-ing",
+      "because + clause vs because of / due to / owing to + noun/-ing",
+      "however vs nevertheless/nonetheless (sentence-initial contrast)",
+      "so...that / such...that for cause-effect emphasis"
+    ],
+    "vocabulary": [
+      {
+        "word": "despite",
+        "translationUk": "незважаючи на",
+        "exampleEn": "Despite the rain, we went for a walk."
+      },
+      {
+        "word": "nevertheless",
+        "translationUk": "проте, тим не менш",
+        "exampleEn": "The exam was hard; nevertheless, she passed."
+      },
+      {
+        "word": "owing to",
+        "translationUk": "через, завдяки (причина)",
+        "exampleEn": "The flight was delayed owing to bad weather."
+      },
+      {
+        "word": "exhausted",
+        "translationUk": "виснажений",
+        "exampleEn": "I was so exhausted that I fell asleep immediately."
+      },
+      {
+        "word": "determined",
+        "translationUk": "рішучий, сповнений рішучості",
+        "exampleEn": "She's determined to pass the exam this time."
+      },
+      {
+        "word": "obstacle",
+        "translationUk": "перешкода",
+        "exampleEn": "Lack of time is the main obstacle to practising daily."
+      },
+      {
+        "word": "achieve",
+        "translationUk": "досягати",
+        "exampleEn": "He finally achieved his goal of speaking fluently."
+      },
+      {
+        "word": "drawback",
+        "translationUk": "недолік",
+        "exampleEn": "The only drawback of online lessons is the internet connection."
+      },
+      {
+        "word": "given that",
+        "translationUk": "враховуючи, що",
+        "exampleEn": "Given that she just started, her English is impressive."
+      },
+      {
+        "word": "inevitable",
+        "translationUk": "неминучий",
+        "exampleEn": "Mistakes are inevitable when you're learning a language."
+      }
+    ],
+    "scenario": "Ти пояснюєш Еммі складну ситуацію чи досягнення, де потрібно чітко протиставити факти або пояснити причину, використовуючи although/despite/because/because of і so...that/such...that.",
+    "successCriteria": [
+      "Правильно обирає although/though/even though (+ речення) або despite/in spite of (+ іменник/-ing) залежно від структури",
+      "Розрізняє because (+ речення) і because of/due to/owing to (+ іменник/-ing)",
+      "Використовує so...that і such...that для підсилення причинно-наслідкового зв'язку",
+      "Доречно вживає however/nevertheless для протиставлення на початку речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Хоча я нервувала(вся), я все одно відповіла(в) на всі запитання.",
+        "en": "Although I was nervous, I still answered all the questions.",
+        "acceptableVariants": [
+          "Although I was nervous, I still answered all the questions."
+        ],
+        "hintUk": "although + Subject + Verb — протиставлення через підрядне речення.",
+        "commonMistakeUk": "Although of being nervous — after although вживається повне речення (Subject+Verb), а не іменникова фраза з of."
+      },
+      {
+        "uk": "Незважаючи на брак часу, вона щодня практикує англійську.",
+        "en": "Despite the lack of time, she practises English every day.",
+        "acceptableVariants": [
+          "Despite the lack of time, she practises English every day."
+        ],
+        "hintUk": "despite + іменникова фраза (без of після despite).",
+        "commonMistakeUk": "Despite of the lack of time — despite вживається без прийменника of; правильно просто despite + noun."
+      },
+      {
+        "uk": "Незважаючи на те, що він утомився, він закінчив урок.",
+        "en": "In spite of being tired, he finished the lesson.",
+        "acceptableVariants": [
+          "In spite of being tired, he finished the lesson."
+        ],
+        "hintUk": "in spite of + -ing — дія як причина протиставлення.",
+        "commonMistakeUk": "In spite he was tired — after in spite of потрібен іменник або -ing, а не ціле речення з підметом і дієсловом."
+      },
+      {
+        "uk": "Через погану погоду урок перенесли онлайн.",
+        "en": "The lesson was moved online because of the bad weather.",
+        "acceptableVariants": [
+          "The lesson was moved online because of the bad weather."
+        ],
+        "hintUk": "because of + іменникова фраза — причина, виражена іменником.",
+        "commonMistakeUk": "Because of it was bad weather — after because of потрібен іменник (the bad weather), а не ціле речення."
+      },
+      {
+        "uk": "Урок перенесли онлайн, бо погода була поганою.",
+        "en": "The lesson was moved online because the weather was bad.",
+        "acceptableVariants": [
+          "The lesson was moved online because the weather was bad."
+        ],
+        "hintUk": "because + Subject + Verb — причина, виражена повним реченням.",
+        "commonMistakeUk": "Because of the weather was bad — because of не поєднується з повним реченням; тут потрібне просто because."
+      },
+      {
+        "uk": "Завдяки регулярній практиці її вимова значно покращилась.",
+        "en": "Owing to regular practice, her pronunciation has improved a lot.",
+        "acceptableVariants": [
+          "Owing to regular practice, her pronunciation has improved a lot."
+        ],
+        "hintUk": "owing to + noun — офіційніший варіант because of, часто на початку речення.",
+        "commonMistakeUk": "Owing that she practised — owing to вимагає іменникової фрази, а не підрядного речення з that."
+      },
+      {
+        "uk": "Він був настільки втомлений, що заснув посеред речення.",
+        "en": "He was so tired that he fell asleep in the middle of a sentence.",
+        "acceptableVariants": [
+          "He was so tired that he fell asleep in the middle of a sentence."
+        ],
+        "hintUk": "so + прикметник + that — наслідок через підсилений прикметник.",
+        "commonMistakeUk": "He was such tired that — перед прикметником без іменника вживається so, а не such."
+      },
+      {
+        "uk": "Це був настільки складний тест, що навіть вчителька здивувалась.",
+        "en": "It was such a difficult test that even the teacher was surprised.",
+        "acceptableVariants": [
+          "It was such a difficult test that even the teacher was surprised."
+        ],
+        "hintUk": "such + (a/an) + прикметник + іменник + that — наслідок через іменникову фразу.",
+        "commonMistakeUk": "It was so difficult test — перед іменниковою фразою (a difficult test) потрібне such, а не so."
+      },
+      {
+        "uk": "Екзамен був важким; проте вона здала його з першого разу.",
+        "en": "The exam was hard; nevertheless, she passed it on the first try.",
+        "acceptableVariants": [
+          "The exam was hard; nevertheless, she passed it on the first try."
+        ],
+        "hintUk": "nevertheless — формальне протиставлення, часто після крапки з комою або як окреме речення.",
+        "commonMistakeUk": "The exam was hard, nevertheless she passed — nevertheless зазвичай відокремлюється комою після себе і ставиться після крапки з комою/крапки, а не поєднує частини простою комою без паузи."
+      },
+      {
+        "uk": "Відсутність практики — головна перешкода на шляху до вільної англійської.",
+        "en": "Lack of practice is the main obstacle to fluent English.",
+        "acceptableVariants": [
+          "Lack of practice is the main obstacle to fluent English."
+        ],
+        "hintUk": "obstacle to + noun/-ing — перешкода на шляху до чогось.",
+        "commonMistakeUk": "Obstacle for fluent English — правильний прийменник після obstacle — to, а не for."
+      },
+      {
+        "uk": "Враховуючи, що вона лише почала, її прогрес вражає.",
+        "en": "Given that she has only just started, her progress is impressive.",
+        "acceptableVariants": [
+          "Given that she has only just started, her progress is impressive."
+        ],
+        "hintUk": "given that + Subject + Verb — ввідна фраза «враховуючи, що».",
+        "commonMistakeUk": "Given she has only just started без that теж можливо неформально, але в писемному мовленні краще зберігати that для чіткості."
+      },
+      {
+        "uk": "Попри всі перешкоди, вона зрештою досягла своєї мети.",
+        "en": "Despite all the obstacles, she eventually achieved her goal.",
+        "acceptableVariants": [
+          "Despite all the obstacles, she eventually achieved her goal."
+        ],
+        "hintUk": "despite + noun phrase, повторення для закріплення конструкції.",
+        "commonMistakeUk": "Despite of all the obstacles — знову типова помилка з зайвим of після despite."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Although I was nervous, I still answered all the questions.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Despite the lack of time, she practises English every day.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "In spite of being tired, he finished the lesson.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The lesson was moved online because of the bad weather.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He was so tired that he fell asleep in the middle of a sentence.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It was such a difficult test that even the teacher was surprised.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The exam was hard; nevertheless, she passed it on the first try.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Despite all the obstacles, she eventually achieved her goal.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши ситуацію, де щось було складно, але ти впорався(лась) (4-5 речень), використовуючи хоча б although/despite, because/because of та so...that або such...that.",
+      "promptEn": "Describe a situation where something was difficult but you managed it anyway (4-5 sentences), using at least although/despite, because/because of, and so...that or such...that.",
+      "minWords": 55,
+      "exampleAnswerEn": "Although I was tired after a long day, I still did my English homework. I managed it mainly because of the short daily habit I've built up. The listening exercise was so fast that I had to replay it three times. Despite the difficulty, I eventually understood the whole conversation, and that felt like a real achievement."
+    }
+  },
+  {
+    "id": "b2-13",
+    "level": "B2",
+    "title": "Real and unlikely conditions: unless, as long as, in case",
+    "titleUk": "Реальні й малоймовірні умови: unless, as long as, in case",
+    "goal": "Use a wider range of conditional linkers beyond basic if, including unless, as long as, provided/providing that, and in case.",
+    "grammarFocus": [
+      "Zero/First Conditional review in context",
+      "unless + Present Simple (= if...not) for exceptions/conditions",
+      "as long as / provided (that) / providing (that) for necessary conditions",
+      "in case + Present Simple for precaution (different meaning from if)"
+    ],
+    "vocabulary": [
+      {
+        "word": "unless",
+        "translationUk": "якщо не, хіба що",
+        "exampleEn": "I won't go unless you come with me."
+      },
+      {
+        "word": "provided that",
+        "translationUk": "за умови, що",
+        "exampleEn": "You can use my notes, provided that you return them."
+      },
+      {
+        "word": "precaution",
+        "translationUk": "запобіжний захід",
+        "exampleEn": "Take an umbrella as a precaution, in case it rains."
+      },
+      {
+        "word": "guarantee",
+        "translationUk": "гарантувати; гарантія",
+        "exampleEn": "Practice doesn't guarantee perfection, but it helps a lot."
+      },
+      {
+        "word": "assuming",
+        "translationUk": "припускаючи, що",
+        "exampleEn": "Assuming the weather is good, we'll have the lesson outside."
+      },
+      {
+        "word": "backup",
+        "translationUk": "резервний варіант",
+        "exampleEn": "Always have a backup plan in case something goes wrong."
+      },
+      {
+        "word": "risk",
+        "translationUk": "ризик; ризикувати",
+        "exampleEn": "There's a risk of forgetting everything if you don't review."
+      },
+      {
+        "word": "permission",
+        "translationUk": "дозвіл",
+        "exampleEn": "You need permission before using someone else's notes."
+      },
+      {
+        "word": "condition",
+        "translationUk": "умова",
+        "exampleEn": "Finishing the vocabulary list is a condition for moving on."
+      },
+      {
+        "word": "consequence",
+        "translationUk": "наслідок",
+        "exampleEn": "Breaking the rule has a clear consequence."
+      }
+    ],
+    "scenario": "Ти домовляєшся з Еммою про умови уроку чи плану на тиждень — що станеться, якщо щось зміниться, і які запобіжні заходи варто мати, використовуючи unless, as long as, provided that, in case.",
+    "successCriteria": [
+      "Правильно використовує unless (= if...not) замість if not у відповідному контексті",
+      "Будує речення з as long as / provided (that) / providing (that) для вираження необхідної умови",
+      "Розрізняє if (можлива причина) і in case (запобіжний захід про всяк випадок)",
+      "Вживає Present Simple у підрядному реченні умови, навіть коли йдеться про майбутнє"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Я не прийду на урок, якщо ти мені не нагадаєш.",
+        "en": "I won't come to the lesson unless you remind me.",
+        "acceptableVariants": [
+          "I won't come to the lesson unless you remind me."
+        ],
+        "hintUk": "unless = if...not; після unless дія йде без заперечення, бо unless вже несе заперечний сенс.",
+        "commonMistakeUk": "I won't come unless you don't remind me — подвійне заперечення; unless вже означає «якщо не», друге not зайве."
+      },
+      {
+        "uk": "Ти можеш користуватися моїми нотатками за умови, що поверниш їх завтра.",
+        "en": "You can use my notes, provided that you return them tomorrow.",
+        "acceptableVariants": [
+          "You can use my notes, provided that you return them tomorrow."
+        ],
+        "hintUk": "provided (that) + Present Simple — необхідна умова для дозволу.",
+        "commonMistakeUk": "Provided that you will return — у підрядному реченні умови вживається Present Simple (return), а не will."
+      },
+      {
+        "uk": "За умови, що ти практикуєшся щодня, прогрес буде швидким.",
+        "en": "Providing you practise every day, your progress will be fast.",
+        "acceptableVariants": [
+          "Providing you practise every day, your progress will be fast."
+        ],
+        "hintUk": "providing (that) — синонім provided that; після нього теж Present Simple.",
+        "commonMistakeUk": "Providing that you will practise — та сама помилка з will у підрядному реченні умови."
+      },
+      {
+        "uk": "Візьми запасний зошит про всяк випадок, якщо загубиш цей.",
+        "en": "Take a spare notebook in case you lose this one.",
+        "acceptableVariants": [
+          "Take a spare notebook in case you lose this one."
+        ],
+        "hintUk": "in case + Present Simple — запобіжний захід «про всяк випадок», а не умова результату.",
+        "commonMistakeUk": "Take a spare notebook if you lose this one — if описує умову для дії в майбутньому (тоді купиш новий), а in case — запобіжний захід заздалегідь; тут потрібне саме in case."
+      },
+      {
+        "uk": "Я візьму парасольку про всяк випадок, навіть якщо прогноз хороший.",
+        "en": "I'll take an umbrella in case the forecast is wrong.",
+        "acceptableVariants": [
+          "I'll take an umbrella in case the forecast is wrong."
+        ],
+        "hintUk": "in case + Present Simple — дія виконується заздалегідь на випадок іншої ситуації.",
+        "commonMistakeUk": "I'll take an umbrella if the forecast is wrong — if тут означало б «тільки тоді, коли прогноз виявиться неправильним, я візьму парасольку», що логічно неможливо; потрібне in case."
+      },
+      {
+        "uk": "Якщо ти не закінчиш словник, ти не перейдеш до наступного юніту.",
+        "en": "Unless you finish the vocabulary, you won't move on to the next unit.",
+        "acceptableVariants": [
+          "Unless you finish the vocabulary, you won't move on to the next unit."
+        ],
+        "hintUk": "unless на початку речення — умова-виняток.",
+        "commonMistakeUk": "Unless you don't finish — знову подвійне заперечення; unless вже означає заперечення."
+      },
+      {
+        "uk": "Я допоможу тобі, за умови, що ти спробуєш спочатку сам(а).",
+        "en": "I'll help you, as long as you try by yourself first.",
+        "acceptableVariants": [
+          "I'll help you, as long as you try by yourself first."
+        ],
+        "hintUk": "as long as — необхідна умова, «за умови, що».",
+        "commonMistakeUk": "As long as you will try — у підрядному реченні умови з as long as теж потрібен Present Simple, а не will."
+      },
+      {
+        "uk": "Припускаючи, що погода буде хорошою, ми проведемо урок надворі.",
+        "en": "Assuming the weather is good, we'll have the lesson outside.",
+        "acceptableVariants": [
+          "Assuming the weather is good, we'll have the lesson outside."
+        ],
+        "hintUk": "assuming (that) — ввідна фраза «припускаючи, що», близька за змістом до if.",
+        "commonMistakeUk": "Assuming the weather will be good — після assuming (that) теж вживається Present Simple для майбутньої умови."
+      },
+      {
+        "uk": "Практика не гарантує ідеальної вимови, але значно допомагає.",
+        "en": "Practice doesn't guarantee perfect pronunciation, but it helps a lot.",
+        "acceptableVariants": [
+          "Practice doesn't guarantee perfect pronunciation, but it helps a lot."
+        ],
+        "hintUk": "guarantee + noun — твердження про результат/відсутність результату.",
+        "commonMistakeUk": "Practice doesn't guarantee to perfect pronunciation — guarantee вживається з іменником напряму (guarantee perfect pronunciation), без прийменника to перед іменником."
+      },
+      {
+        "uk": "Завжди май резервний план на випадок, якщо щось піде не так.",
+        "en": "Always have a backup plan in case something goes wrong.",
+        "acceptableVariants": [
+          "Always have a backup plan in case something goes wrong."
+        ],
+        "hintUk": "in case + Present Simple — ризик, який варто передбачити заздалегідь.",
+        "commonMistakeUk": "In case something will go wrong — у реченнях з in case не вживаємо will, лише Present Simple."
+      },
+      {
+        "uk": "Тобі потрібен дозвіл, перш ніж користуватися цим матеріалом.",
+        "en": "You need permission before using this material.",
+        "acceptableVariants": [
+          "You need permission before using this material."
+        ],
+        "hintUk": "need permission — потребувати дозволу; before + -ing — часова конструкція.",
+        "commonMistakeUk": "You need the permission — permission зазвичай вживається без означеного артикля в такому загальному значенні."
+      },
+      {
+        "uk": "Виконання словникового завдання — обов'язкова умова для переходу далі.",
+        "en": "Completing the vocabulary task is a necessary condition for moving on.",
+        "acceptableVariants": [
+          "Completing the vocabulary task is a necessary condition for moving on."
+        ],
+        "hintUk": "a condition for + -ing/noun — умова для чогось.",
+        "commonMistakeUk": "A condition to move on — правильний прийменник після condition у цьому значенні — for, а не to."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "I won't come to the lesson unless you remind me.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "You can use my notes, provided that you return them tomorrow.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Take a spare notebook in case you lose this one.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Unless you finish the vocabulary, you won't move on to the next unit.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I'll help you, as long as you try by yourself first.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Assuming the weather is good, we'll have the lesson outside.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Always have a backup plan in case something goes wrong.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Completing the vocabulary task is a necessary condition for moving on.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши план на завтра або на тиждень, включно з умовами й запобіжними заходами (4-5 речень), використовуючи хоча б unless, as long as/provided that та in case.",
+      "promptEn": "Describe a plan for tomorrow or for the week, including conditions and precautions (4-5 sentences), using at least unless, as long as/provided that, and in case.",
+      "minWords": 55,
+      "exampleAnswerEn": "Tomorrow I'll study for an hour unless something unexpected comes up. I'll keep my notes with me in case I need to check something quickly. As long as I finish the vocabulary list, I'll move on to the writing task. Provided that I have enough energy left, I might also review last week's grammar."
+    }
+  },
+  {
+    "id": "b2-14",
+    "level": "B2",
+    "title": "Emphasis and focus: it was... that, what I need is...",
+    "titleUk": "Виділення й фокус: it was... that, what I need is...",
+    "goal": "Emphasise a particular part of a sentence using cleft sentences and other focusing structures common in natural spoken and written English.",
+    "grammarFocus": [
+      "It + be + emphasised element + that/who clause (it-cleft)",
+      "What + clause + be + emphasised element (wh-cleft / pseudo-cleft)",
+      "All + Subject + want/need/did + is/was (reduced cleft)",
+      "Choosing that vs who in it-clefts for things vs people"
+    ],
+    "vocabulary": [
+      {
+        "word": "emphasis",
+        "translationUk": "наголос, акцент",
+        "exampleEn": "I want to put the emphasis on speaking, not just grammar."
+      },
+      {
+        "word": "genuinely",
+        "translationUk": "по-справжньому, щиро",
+        "exampleEn": "She's genuinely interested in improving her pronunciation."
+      },
+      {
+        "word": "remarkable",
+        "translationUk": "визначний, вражаючий",
+        "exampleEn": "His progress this month has been remarkable."
+      },
+      {
+        "word": "frustrating",
+        "translationUk": "дратівний, що викликає розчарування",
+        "exampleEn": "It's frustrating when I forget a word I knew yesterday."
+      },
+      {
+        "word": "precisely",
+        "translationUk": "точно, саме",
+        "exampleEn": "That's precisely the mistake I keep making."
+      },
+      {
+        "word": "motivate",
+        "translationUk": "мотивувати",
+        "exampleEn": "A clear goal really motivates me to keep practising."
+      },
+      {
+        "word": "breakthrough",
+        "translationUk": "прорив, значний успіх",
+        "exampleEn": "Yesterday's lesson felt like a real breakthrough."
+      },
+      {
+        "word": "underestimate",
+        "translationUk": "недооцінювати",
+        "exampleEn": "Don't underestimate how much small daily practice adds up."
+      },
+      {
+        "word": "stand out",
+        "translationUk": "вирізнятися",
+        "exampleEn": "Her pronunciation really stands out compared to last year."
+      },
+      {
+        "word": "genuine",
+        "translationUk": "справжній, щирий",
+        "exampleEn": "That was a genuine improvement, not just luck."
+      }
+    ],
+    "scenario": "Ти хочеш особливо підкреслити, що саме для тебе найважливіше чи найскладніше в навчанні англійської, використовуючи it-cleft і what-cleft конструкції.",
+    "successCriteria": [
+      "Будує it-cleft речення (It is/was + елемент + that/who...) для виділення конкретної частини думки",
+      "Будує what-cleft речення (What + речення + is/was + елемент) для акцентування на дії чи потребі",
+      "Використовує reduced cleft із all (All I need is...) природно в розмовному контексті",
+      "Розрізняє, коли емфаза підсилює сенс, а коли звучить надмірно у простому реченні"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Саме вимова найбільше мене турбує, а не граматика.",
+        "en": "It's pronunciation that worries me the most, not grammar.",
+        "acceptableVariants": [
+          "It's pronunciation that worries me the most, not grammar."
+        ],
+        "hintUk": "It is/was + елемент + that — виділення конкретної частини речення.",
+        "commonMistakeUk": "It's pronunciation what worries me — у it-cleft для неживих предметів використовується that, а не what."
+      },
+      {
+        "uk": "Саме Емма переконала мене спробувати ще раз.",
+        "en": "It was Emma who convinced me to try again.",
+        "acceptableVariants": [
+          "It was Emma who convinced me to try again."
+        ],
+        "hintUk": "It was + особа + who — виділення особи в it-cleft.",
+        "commonMistakeUk": "It was Emma that convinced — для людей природніше who, хоча that теж іноді трапляється; у навчальному контексті обираємо who."
+      },
+      {
+        "uk": "Те, що мені справді потрібно, — це більше практики розмови.",
+        "en": "What I really need is more speaking practice.",
+        "acceptableVariants": [
+          "What I really need is more speaking practice."
+        ],
+        "hintUk": "What + Subject + Verb + is/was + елемент — what-cleft для акценту на потребі.",
+        "commonMistakeUk": "What I really need it is — зайве it всередині конструкції; елемент одразу йде після is/was."
+      },
+      {
+        "uk": "Те, що мене мотивує, — це бачити реальний прогрес щотижня.",
+        "en": "What motivates me is seeing real progress every week.",
+        "acceptableVariants": [
+          "What motivates me is seeing real progress every week."
+        ],
+        "hintUk": "What + Verb (motivates) + is + -ing — what-cleft із дієсловом у ролі підмета підрядного речення.",
+        "commonMistakeUk": "What motivates me is see real progress — після is у цій структурі природніше вжити -ing (seeing), а не базову форму дієслова."
+      },
+      {
+        "uk": "Усе, що тобі треба зробити, — це практикуватися щодня.",
+        "en": "All you need to do is practise every day.",
+        "acceptableVariants": [
+          "All you need to do is practise every day."
+        ],
+        "hintUk": "All + Subject + need to do + is + базова форма — редукована cleft-конструкція.",
+        "commonMistakeUk": "All you need to do is to practise — після all...is у розмовному стилі частіше опускають to перед дієсловом (is practise), хоча обидва варіанти трапляються."
+      },
+      {
+        "uk": "Саме минулого тижня стався справжній прорив у моїй вимові.",
+        "en": "It was last week that I had a real breakthrough in my pronunciation.",
+        "acceptableVariants": [
+          "It was last week that I had a real breakthrough in my pronunciation."
+        ],
+        "hintUk": "It was + час + that — виділення обставини часу через it-cleft.",
+        "commonMistakeUk": "It was last week what I had — знову типова плутанина that/what: для часу/обставин потрібне that."
+      },
+      {
+        "uk": "Саме через брак часу я не повторюю слова щодня.",
+        "en": "It's the lack of time that stops me from reviewing words daily.",
+        "acceptableVariants": [
+          "It's the lack of time that stops me from reviewing words daily."
+        ],
+        "hintUk": "It's + причина + that — виділення причини.",
+        "commonMistakeUk": "It's the lack of time which stops — which також граматично можливий варіант, але у стандартному it-cleft для цього рівня навчаємо that як основний варіант."
+      },
+      {
+        "uk": "Те, що по-справжньому дратує, — це забувати слово, яке знав(ла) вчора.",
+        "en": "What's genuinely frustrating is forgetting a word you knew yesterday.",
+        "acceptableVariants": [
+          "What's genuinely frustrating is forgetting a word you knew yesterday."
+        ],
+        "hintUk": "What's + прикметник + is + -ing — what-cleft для вираження почуття/реакції.",
+        "commonMistakeUk": "What's genuinely frustrating is forget a word — після is у what-cleft природніше -ing (forgetting), а не базова форма."
+      },
+      {
+        "uk": "Не варто недооцінювати те, наскільки допомагає коротка щоденна практика.",
+        "en": "You shouldn't underestimate how much a short daily practice helps.",
+        "acceptableVariants": [
+          "You shouldn't underestimate how much a short daily practice helps."
+        ],
+        "hintUk": "underestimate + how much + clause — непряме підрядне питання як додаток.",
+        "commonMistakeUk": "Underestimate how much does it help — у непрямому питанні порядок слів прямий (it helps), без допоміжного does."
+      },
+      {
+        "uk": "Саме її прогрес справді вирізняється на тлі інших учнів.",
+        "en": "It's her progress that genuinely stands out among the other students.",
+        "acceptableVariants": [
+          "It's her progress that genuinely stands out among the other students."
+        ],
+        "hintUk": "stand out among — вирізнятися серед когось; it-cleft знову для акценту.",
+        "commonMistakeUk": "Stands out between the other students — для групи з більш ніж двох природніше among, а не between."
+      },
+      {
+        "uk": "Саме складні тексти найбільше допомагають розширити словниковий запас.",
+        "en": "It's challenging texts that help the most to expand your vocabulary.",
+        "acceptableVariants": [
+          "It's challenging texts that help the most to expand your vocabulary."
+        ],
+        "hintUk": "it-cleft + that help the most — акцент на засобі досягнення результату.",
+        "commonMistakeUk": "It's challenging texts what help the most — повторна плутанина that/what у неживих іменниках."
+      },
+      {
+        "uk": "Усе, чого я справді хочу, — це говорити впевнено без перекладу в голові.",
+        "en": "All I really want is to speak confidently without translating in my head.",
+        "acceptableVariants": [
+          "All I really want is to speak confidently without translating in my head."
+        ],
+        "hintUk": "All I want is + to-infinitive — ціль/бажання через редуковану cleft-конструкцію.",
+        "commonMistakeUk": "All I really want is speak confidently — після is у цій структурі з want природніше вжити to-infinitive (to speak), на відміну від need, де можливі обидва варіанти."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "It's pronunciation that worries me the most, not grammar.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "It was Emma who convinced me to try again.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "What I really need is more speaking practice.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "What motivates me is seeing real progress every week.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "All you need to do is practise every day.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It was last week that I had a real breakthrough.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "What's genuinely frustrating is forgetting a word you knew yesterday.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "All I really want is to speak confidently without translating in my head.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши, що для тебе найважливіше або найскладніше у вивченні англійської (4-5 речень), використовуючи хоча б одну it-cleft (It is/was...that) та одну what-cleft (What... is/was...) конструкцію.",
+      "promptEn": "Describe what matters most to you, or what's hardest, in learning English (4-5 sentences), using at least one it-cleft (It is/was...that) and one what-cleft (What... is/was...) construction.",
+      "minWords": 55,
+      "exampleAnswerEn": "It's speaking, not grammar, that makes me nervous the most. What really helps is talking to Emma every single day, even for a few minutes. It was last month that I noticed a real breakthrough in my confidence. All I want now is to keep that progress going without giving up when it gets hard."
+    }
+  },
+  {
+    "id": "b2-15",
+    "level": "B2",
+    "title": "Quantifiers and determiners in everyday English",
+    "titleUk": "Квантифікатори і визначники в повсякденній англійській",
+    "goal": "Use quantifiers and determiners precisely to talk about amount, frequency, and groups: few/a few, little/a little, enough, too much/many, both/neither/either, every/each/all.",
+    "grammarFocus": [
+      "few/a few (countable) vs little/a little (uncountable) — negative vs positive meaning",
+      "enough (+ noun / adjective + enough) and too much/too many",
+      "both...and, neither...nor, either...or",
+      "every vs each vs all (vs most/most of)"
+    ],
+    "vocabulary": [
+      {
+        "word": "sufficient",
+        "translationUk": "достатній",
+        "exampleEn": "Is an hour of practice sufficient for one day?"
+      },
+      {
+        "word": "shortage",
+        "translationUk": "нестача",
+        "exampleEn": "There's a shortage of time before the exam."
+      },
+      {
+        "word": "handful",
+        "translationUk": "жменя, невелика кількість",
+        "exampleEn": "Only a handful of students reached this level so fast."
+      },
+      {
+        "word": "split",
+        "translationUk": "розділяти, ділити",
+        "exampleEn": "We split the lesson into three parts."
+      },
+      {
+        "word": "simultaneously",
+        "translationUk": "одночасно",
+        "exampleEn": "You can't focus on grammar and speaking simultaneously at first."
+      },
+      {
+        "word": "average",
+        "translationUk": "середній; середнє значення",
+        "exampleEn": "On average, she studies four times a week."
+      },
+      {
+        "word": "majority",
+        "translationUk": "більшість",
+        "exampleEn": "The majority of mistakes come from direct translation."
+      },
+      {
+        "word": "minority",
+        "translationUk": "меншість",
+        "exampleEn": "Only a minority of learners practise every single day."
+      },
+      {
+        "word": "overall",
+        "translationUk": "загальний; загалом",
+        "exampleEn": "The overall result this month is really positive."
+      },
+      {
+        "word": "distribute",
+        "translationUk": "розподіляти",
+        "exampleEn": "We distributed the vocabulary across the whole week."
+      }
+    ],
+    "scenario": "Ти обговорюєш із Еммою, скільки часу чи зусиль у тебе є на навчання, порівнюючи кількість, частоту і групи завдань, використовуючи few/a few, little/a little, enough, both/neither/either, every/each/all.",
+    "successCriteria": [
+      "Розрізняє few/a few (мало/трохи з обчислюваними) і little/a little (мало/трохи з необчислюваними) за змістом (негативний/позитивний відтінок)",
+      "Правильно використовує enough (після іменника чи перед ним, і adjective + enough) і too much/too many відповідно до типу іменника",
+      "Будує паралельні конструкції both...and, neither...nor, either...or",
+      "Доречно обирає every/each/all/most залежно від того, чи йдеться про групу загалом, чи про кожного окремо"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "У мене є лише кілька хвилин перед уроком, тож повторімо швидко.",
+        "en": "I only have a few minutes before the lesson, so let's review quickly.",
+        "acceptableVariants": [
+          "I only have a few minutes before the lesson, so let's review quickly."
+        ],
+        "hintUk": "a few + злічуваний іменник у множині — «трохи, декілька» (позитивний відтінок).",
+        "commonMistakeUk": "A few minute — після a few іменник має бути в множині (minutes), навіть якщо число невелике."
+      },
+      {
+        "uk": "У мене залишилось мало часу сьогодні, тому зосередьмося на головному.",
+        "en": "I have little time today, so let's focus on the main points.",
+        "acceptableVariants": [
+          "I have little time today, so let's focus on the main points."
+        ],
+        "hintUk": "little + незлічуваний іменник — «мало» (негативний відтінок, майже немає).",
+        "commonMistakeUk": "I have a little time, so let's focus — a little тут означало б «трохи є, і цього достатньо», що суперечить сенсу речення; для «майже немає» потрібне little без a."
+      },
+      {
+        "uk": "У мене є трохи вільного часу ввечері — можемо позайматись довше.",
+        "en": "I have a little free time in the evening — we can study a bit longer.",
+        "acceptableVariants": [
+          "I have a little free time in the evening — we can study a bit longer."
+        ],
+        "hintUk": "a little + незлічуваний іменник — «трохи є» (позитивний відтінок, є якась кількість).",
+        "commonMistakeUk": "I have little free time, we can study longer — little (без a) означає «майже немає», що суперечить логіці продовжити заняття; тут потрібне a little."
+      },
+      {
+        "uk": "Мало учнів практикуються щодня, саме тому прогрес повільний.",
+        "en": "Few students practise every day, which is why progress is slow.",
+        "acceptableVariants": [
+          "Few students practise every day, which is why progress is slow."
+        ],
+        "hintUk": "few + злічуваний іменник у множині — «мало» (негативний відтінок).",
+        "commonMistakeUk": "A few students practise, which is why progress is slow — a few означало б «декілька практикуються», що не пояснює повільний прогрес; для негативного сенсу потрібне few без a."
+      },
+      {
+        "uk": "У тебе достатньо слів для написання хорошого есе.",
+        "en": "You have enough words to write a good essay.",
+        "acceptableVariants": [
+          "You have enough words to write a good essay."
+        ],
+        "hintUk": "enough + іменник — достатня кількість.",
+        "commonMistakeUk": "You have words enough — enough перед іменником, а не після нього, коли воно означає кількість."
+      },
+      {
+        "uk": "Твоя вимова вже достатньо чітка для розмови з носіями мови.",
+        "en": "Your pronunciation is clear enough for talking to native speakers.",
+        "acceptableVariants": [
+          "Your pronunciation is clear enough for talking to native speakers."
+        ],
+        "hintUk": "прикметник + enough — enough йде після прикметника, а не перед ним.",
+        "commonMistakeUk": "Your pronunciation is enough clear — enough завжди стоїть після прикметника (clear enough), а не перед ним."
+      },
+      {
+        "uk": "Ти намагаєшся вивчити забагато слів одночасно — зроби менші порції.",
+        "en": "You're trying to learn too many words simultaneously — split them into smaller chunks.",
+        "acceptableVariants": [
+          "You're trying to learn too many words simultaneously — split them into smaller chunks."
+        ],
+        "hintUk": "too many + злічуваний іменник — надмірна кількість предметів, які можна порахувати.",
+        "commonMistakeUk": "Too much words — перед злічуваним іменником у множині потрібне too many, а не too much."
+      },
+      {
+        "uk": "Ти витрачаєш забагато часу на один вид вправ.",
+        "en": "You're spending too much time on one type of exercise.",
+        "acceptableVariants": [
+          "You're spending too much time on one type of exercise."
+        ],
+        "hintUk": "too much + незлічуваний іменник — надмірна кількість того, що не рахують одиницями.",
+        "commonMistakeUk": "Too many time — перед незлічуваним іменником (time) потрібне too much, а не too many."
+      },
+      {
+        "uk": "І словниковий запас, і вимова покращились цього місяця.",
+        "en": "Both your vocabulary and your pronunciation have improved this month.",
+        "acceptableVariants": [
+          "Both your vocabulary and your pronunciation have improved this month."
+        ],
+        "hintUk": "both X and Y — паралельна конструкція з однорідними елементами.",
+        "commonMistakeUk": "Both your vocabulary and pronunciation has improved — коли both...and поєднує два підмети, дієслово узгоджується з множиною (have), а не з однини (has)."
+      },
+      {
+        "uk": "Ані граматика, ані вимова не є головною проблемою — проблема в практиці.",
+        "en": "Neither grammar nor pronunciation is the main problem — the problem is practice.",
+        "acceptableVariants": [
+          "Neither grammar nor pronunciation is the main problem — the problem is practice."
+        ],
+        "hintUk": "neither X nor Y — заперечна паралельна конструкція; дієслово зазвичай узгоджується з найближчим елементом (pronunciation → is).",
+        "commonMistakeUk": "Neither grammar nor pronunciation are the problem — за стандартним правилом дієслово узгоджується з найближчим іменником (pronunciation, однина), тож потрібне is."
+      },
+      {
+        "uk": "Ти можеш позайматися або вранці, або ввечері — обери, що зручніше.",
+        "en": "You can study either in the morning or in the evening — choose whichever suits you.",
+        "acceptableVariants": [
+          "You can study either in the morning or in the evening — choose whichever suits you."
+        ],
+        "hintUk": "either X or Y — паралельна конструкція вибору з двох варіантів.",
+        "commonMistakeUk": "Either in the morning or evening — для збереження паралельності краще повторити прийменник (or in the evening), а не опускати його лише в другій частині."
+      },
+      {
+        "uk": "Кожен юніт має свою граматичну тему, але загалом вони всі пов'язані.",
+        "en": "Each unit has its own grammar topic, but overall they're all connected.",
+        "acceptableVariants": [
+          "Each unit has its own grammar topic, but overall they're all connected."
+        ],
+        "hintUk": "each + однина — акцент на кожному елементі окремо; overall — загалом, підсумок.",
+        "commonMistakeUk": "Each unit have its own grammar topic — each завжди узгоджується з дієсловом в однині (has), навіть коли йдеться про багато юнітів загалом."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "I only have a few minutes before the lesson.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I have little time today, so let's focus on the main points.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I have a little free time in the evening.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Few students practise every day, which is why progress is slow.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Your pronunciation is clear enough for talking to native speakers.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "You're trying to learn too many words simultaneously.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Neither grammar nor pronunciation is the main problem.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Each unit has its own grammar topic, but overall they're all connected.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши, скільки часу й зусиль у тебе є на навчання цього тижня (4-5 речень), використовуючи хоча б одну пару few/a few або little/a little, enough/too much/too many, і both/neither/either.",
+      "promptEn": "Describe how much time and effort you have for studying this week (4-5 sentences), using at least one few/a few or little/a little pair, enough/too much/too many, and both/neither/either.",
+      "minWords": 55,
+      "exampleAnswerEn": "This week I only have a little free time because of school, but I'm trying to use it well. I have enough energy for a short lesson every evening, though sometimes I try to learn too many words at once. Both my listening and my speaking have improved, even though neither of them is perfect yet. A few extra minutes of review each day really make a difference."
+    }
   }
 ]

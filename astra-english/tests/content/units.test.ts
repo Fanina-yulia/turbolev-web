@@ -52,9 +52,9 @@ describe("units content", () => {
     }
   });
 
-  it("has all 10 full B2 units with 12 sentenceConstructor / 8 dictation items (Q4-Q5 done)", () => {
+  it("has all 15 full B2 units with 12 sentenceConstructor / 8 dictation items (Q4-Q6 done)", () => {
     const b2 = units.filter((u) => u.level === "B2");
-    expect(b2.length, "B2 units").toBe(10);
+    expect(b2.length, "B2 units").toBe(15);
     for (const u of b2) {
       expect(u.status, `${u.id} status`).toBe("full");
       expect(u.sentenceConstructor?.length, `${u.id} sentenceConstructor`).toBe(12);
