@@ -11,14 +11,14 @@ const TOTAL_QUESTIONS = 7;
 
 export type DiagLevel = "A1" | "A2" | "B1" | "B2";
 
-// B1/B2 would start in B1 units, but those are still skeletons (no content).
-// Until B1 is written, a stronger student starts in the later A2 stretch instead
-// of being dropped into empty units.
+// A1/A2 both start at the beginning of the A2 track. B1 and B2 now both have
+// full written content (units.json), so a student graded at that level starts
+// directly in their own level's units instead of being parked in A2.
 const LEVEL_START_UNIT: Record<DiagLevel, string> = {
   A1: "a2-01",
   A2: "a2-01",
-  B1: "a2-11",
-  B2: "a2-11",
+  B1: "b1-01",
+  B2: "b2-01",
 };
 
 const MIN_ANSWERS_TO_GRADE = 4;

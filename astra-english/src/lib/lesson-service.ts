@@ -364,8 +364,9 @@ export async function finishLesson(lessonId: number): Promise<FinishConversation
   await addWordsFromReport(report.newWords, lesson.unitId);
 
   if (nextPhase === "done") {
-    // No v1.1 content on this unit (future B2/C1 skeletons): fall back to the
-    // original conversation-only pass/advance behaviour.
+    // No v1.1 content on this unit (e.g. a skeleton, if one is ever reintroduced):
+    // fall back to the original conversation-only pass/advance behaviour.
+    // All A2/B1/B2/C1 units are "full" as of Q1-Q9, so this path is dormant today.
     if (isUnitPassed(report, unit)) {
       const next = nextUnit(unit.id);
       if (next && next.status === "full") await setSetting("currentUnitId", next.id);
