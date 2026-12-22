@@ -30,6 +30,13 @@ describe("units content", () => {
     }
   });
 
+  it("every A2 unit has 8 dictation items", () => {
+    const a2 = units.filter((u) => u.level === "A2");
+    for (const u of a2) {
+      expect(u.dictation?.length, `${u.id} dictation`).toBe(8);
+    }
+  });
+
   it("every B1 unit has 8 dictation items", () => {
     // B1 dictation expansion (Q3 in the automation queue) is not done yet;
     // until then B1 units keep the original 6 dictation items.

@@ -197,6 +197,14 @@
       {
         "en": "I speak Ukrainian and a little English.",
         "difficulty": "hard"
+      },
+      {
+        "en": "My name is Sofia and I am from Ukraine.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Who is your new friend at school?",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -403,6 +411,14 @@
       },
       {
         "en": "Mondays are always busy for me.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I do my homework after school.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I usually go to bed before eleven o'clock.",
         "difficulty": "hard"
       }
     ],
@@ -611,6 +627,14 @@
       {
         "en": "Do you have any sweet things?",
         "difficulty": "hard"
+      },
+      {
+        "en": "Can we order some vegetables, please?",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I'd like to see the menu before we order.",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -815,6 +839,14 @@
       {
         "en": "Do you have this in a bigger size?",
         "difficulty": "hard"
+      },
+      {
+        "en": "I need a smaller size, please.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Can I pay by card and get some change?",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -1016,6 +1048,14 @@
       },
       {
         "en": "Is there a kitchen next to your bedroom?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I share my bedroom with my sister.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "The furniture in the kitchen is old but comfortable.",
         "difficulty": "hard"
       }
     ],
@@ -1222,6 +1262,14 @@
       {
         "en": "Have you got any brothers or sisters?",
         "difficulty": "hard"
+      },
+      {
+        "en": "We often spend time together on Sundays.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "My sister looks like our mother, but I don't.",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -1426,6 +1474,14 @@
       {
         "en": "I spend most of my free time with my friends.",
         "difficulty": "hard"
+      },
+      {
+        "en": "I like to watch interesting films at the weekend.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Can you dance, or is that not your hobby?",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -1629,6 +1685,14 @@
       {
         "en": "What did you do last weekend?",
         "difficulty": "hard"
+      },
+      {
+        "en": "We stayed at home and cooked dinner together.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "I walked to school because the bus was late.",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -1829,6 +1893,14 @@
       },
       {
         "en": "What happened after that?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "She made a cake for my birthday.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He took a photo just before it happened.",
         "difficulty": "hard"
       }
     ],
@@ -2034,6 +2106,14 @@
       {
         "en": "She wants to study abroad next year.",
         "difficulty": "hard"
+      },
+      {
+        "en": "I am going to relax on the beach all day.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Next year we are planning a trip to the mountains.",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -2236,6 +2316,14 @@
       {
         "en": "There is a small problem with the shower.",
         "difficulty": "hard"
+      },
+      {
+        "en": "Excuse me, where is the reception, please?",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Could I have a quiet room, please?",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -2437,6 +2525,14 @@
       },
       {
         "en": "Excuse me, I think I am lost.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Is the station far from here?",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Go straight, then turn left near the bridge.",
         "difficulty": "hard"
       }
     ],
@@ -2644,6 +2740,14 @@
       {
         "en": "It is too windy for a picnic today.",
         "difficulty": "hard"
+      },
+      {
+        "en": "It often snows here in winter.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Summer is the warmest season of the year.",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -2847,6 +2951,14 @@
       {
         "en": "I feel much better today, thank you.",
         "difficulty": "hard"
+      },
+      {
+        "en": "You should take some medicine and rest.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Does your throat still hurt today?",
+        "difficulty": "hard"
       }
     ],
     "writingPrompt": {
@@ -3049,6 +3161,14 @@
       },
       {
         "en": "What is she doing right now at work?",
+        "difficulty": "hard"
+      },
+      {
+        "en": "My dream job is to be a teacher.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Engineers usually earn a good salary.",
         "difficulty": "hard"
       }
     ],
