@@ -2,23 +2,27 @@
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
+import { base64ToUrl } from "@/lib/audio-client";
 import { api } from "@/lib/client";
 import { checkAgainstVariants } from "@/lib/lesson";
 import type { ListeningExercise, ListeningUnit } from "@/lib/curriculum-listening";
 
 const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5] as const;
-/** Baseline reading pace at 1x, in words per second (roughly natural speech). */
+/** Baseline reading pace at 1x, in words per second (roughly natural speech) — used for the timed read-along fallback. */
 const BASE_WORDS_PER_SECOND = 2.2;
 const MIN_LINE_MS = 900;
 
 type Phase = "script" | "exercises" | "summary";
 
 /**
- * Listening Academy player — Q16 of "Черга автоматизації". Real generated
- * audio is Q17; until then, the transcript stays visible and "playback" is a
- * timed, speed-adjustable read-along highlight, so the speed/replay controls
- * already do something useful and only need an `<audio>` element wired in
- * underneath once real TTS audio exists.
+ * Listening Academy player — Q16 (this view) + Q17 (real audio) of "Черга
+ * автоматизації". "Playback" tries real generated speech first
+ * (`/api/listening/audio`, one teacher-voice line at a time, cached per
+ * line in this component and by the browser's own HTTP cache); if that
+ * line can't be synthesized right now (daily/monthly budget cap reached, or
+ * the TTS call itself fails) it falls back to the original timed,
+ * speed-adjustable read-along highlight for the rest of the session, so the
+ * lesson never gets stuck — it just loses the real voice.
  */
 export function ListeningPlayer({ unitId }: { unitId: string }) {
   const [unit, setUnit] = useState<ListeningUnit | null>(null);
@@ -58,14 +62,39 @@ export function ListeningPlayer({ unitId }: { unitId: string }) {
   return <SummaryView unit={unit} onRestart={() => setPhase("script")} />;
 }
 
+/** Unknown: haven't tried yet. "real": line 0 synthesized fine, keep using real audio. "fallback": real audio isn't available this session, use the timed highlight for every line. */
+type AudioMode = "unknown" | "real" | "fallback";
+
 function ScriptView({ unit, onDone }: { unit: ListeningUnit; onDone: () => void }) {
   const [speed, setSpeed] = useState<(typeof SPEEDS)[number]>(1);
   const [playing, setPlaying] = useState(false);
   const [activeLine, setActiveLine] = useState<number | null>(null);
+  const [loadingAudio, setLoadingAudio] = useState(false);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const audioModeRef = useRef<AudioMode>("unknown");
+  const audioElRef = useRef<HTMLAudioElement | null>(null);
+  const urlCacheRef = useRef<Map<number, string>>(new Map());
+  const speedRef = useRef(speed);
+  const playTokenRef = useRef(0);
 
   const speakerName = (id: string) =>
     unit.audioScript.speakers.find((s) => s.id === id)?.nameUk ?? id;
+
+  // Reset everything when a new unit loads: cached object URLs belong to the
+  // previous unit's audio and must not leak into this one.
+  useEffect(() => {
+    audioModeRef.current = "unknown";
+    for (const url of urlCacheRef.current.values()) URL.revokeObjectURL(url);
+    urlCacheRef.current = new Map();
+    return () => {
+      for (const url of urlCacheRef.current.values()) URL.revokeObjectURL(url);
+    };
+  }, [unit]);
+
+  useEffect(() => {
+    speedRef.current = speed;
+    if (audioElRef.current) audioElRef.current.playbackRate = speed;
+  }, [speed]);
 
   const clearTimer = () => {
     if (timerRef.current) {
@@ -74,7 +103,15 @@ function ScriptView({ unit, onDone }: { unit: ListeningUnit; onDone: () => void 
     }
   };
 
-  const advance = (index: number, currentSpeed: number) => {
+  const stopAudio = () => {
+    if (audioElRef.current) {
+      audioElRef.current.pause();
+      audioElRef.current.onended = null;
+    }
+  };
+
+  /** Timed read-along highlight — used whenever real audio isn't available. */
+  const advanceTimed = (index: number, token: number) => {
     if (index >= unit.audioScript.lines.length) {
       setPlaying(false);
       setActiveLine(null);
@@ -82,29 +119,100 @@ function ScriptView({ unit, onDone }: { unit: ListeningUnit; onDone: () => void 
     }
     setActiveLine(index);
     const words = unit.audioScript.lines[index].en.trim().split(/\s+/).length;
-    const ms = Math.max(MIN_LINE_MS, (words / (BASE_WORDS_PER_SECOND * currentSpeed)) * 1000);
-    timerRef.current = setTimeout(() => advance(index + 1, currentSpeed), ms);
+    const ms = Math.max(MIN_LINE_MS, (words / (BASE_WORDS_PER_SECOND * speedRef.current)) * 1000);
+    timerRef.current = setTimeout(() => {
+      if (token === playTokenRef.current) advanceTimed(index + 1, token);
+    }, ms);
   };
 
-  const play = () => {
-    clearTimer();
-    setPlaying(true);
-    advance(0, speed);
+  const fallbackToTimed = (index: number, token: number) => {
+    audioModeRef.current = "fallback";
+    stopAudio();
+    setLoadingAudio(false);
+    advanceTimed(index, token);
   };
+
+  /** Real-audio playback: fetch (or reuse a cached) line, play it, then move to the next one. */
+  const advanceReal = async (index: number, token: number) => {
+    if (index >= unit.audioScript.lines.length) {
+      setPlaying(false);
+      setActiveLine(null);
+      return;
+    }
+    setActiveLine(index);
+    let url = urlCacheRef.current.get(index);
+    if (!url) {
+      setLoadingAudio(true);
+      try {
+        const data = await api<{ audioB64: string }>(
+          `/api/listening/audio?id=${encodeURIComponent(unit.id)}&line=${index}`,
+        );
+        if (token !== playTokenRef.current) return; // superseded by pause/replay/unit change
+        url = base64ToUrl(data.audioB64);
+        urlCacheRef.current.set(index, url);
+      } catch {
+        if (token === playTokenRef.current) fallbackToTimed(index, token);
+        return;
+      } finally {
+        setLoadingAudio(false);
+      }
+    }
+    if (token !== playTokenRef.current) return;
+
+    const audio = audioElRef.current ?? new Audio();
+    audioElRef.current = audio;
+    audio.src = url;
+    audio.playbackRate = speedRef.current;
+    audio.onended = () => {
+      if (token === playTokenRef.current) void advanceReal(index + 1, token);
+    };
+    try {
+      await audio.play();
+      audioModeRef.current = "real";
+    } catch {
+      if (token === playTokenRef.current) fallbackToTimed(index, token);
+    }
+  };
+
+  const startFrom = (index: number) => {
+    clearTimer();
+    stopAudio();
+    const token = ++playTokenRef.current;
+    setPlaying(true);
+    if (audioModeRef.current === "fallback") {
+      advanceTimed(index, token);
+    } else {
+      void advanceReal(index, token);
+    }
+  };
+
+  const play = () => startFrom(activeLine !== null && activeLine < unit.audioScript.lines.length - 1 ? activeLine : 0);
 
   const pause = () => {
+    playTokenRef.current++; // invalidate any in-flight fetch/timer callback
     clearTimer();
+    stopAudio();
+    setLoadingAudio(false);
     setPlaying(false);
   };
 
   const replay = () => {
+    playTokenRef.current++;
     clearTimer();
+    stopAudio();
+    setLoadingAudio(false);
     setActiveLine(null);
-    setPlaying(true);
-    advance(0, speed);
+    startFrom(0);
   };
 
-  useEffect(() => clearTimer, []);
+  useEffect(
+    () => () => {
+      playTokenRef.current++;
+      clearTimer();
+      stopAudio();
+    },
+    [],
+  );
 
   return (
     <div className="flex flex-col gap-4">
@@ -142,12 +250,12 @@ function ScriptView({ unit, onDone }: { unit: ListeningUnit; onDone: () => void 
         <div className="flex items-center justify-between gap-2">
           <div className="flex gap-2">
             {!playing ? (
-              <button type="button" className="btn px-4 py-2 text-sm" onClick={play}>
-                ▶️ Відтворити
+              <button type="button" className="btn px-4 py-2 text-sm" onClick={play} disabled={loadingAudio}>
+                {loadingAudio ? "⏳ Завантажую…" : "▶️ Відтворити"}
               </button>
             ) : (
               <button type="button" className="btn btn-quiet px-4 py-2 text-sm" onClick={pause}>
-                ⏸ Пауза
+                {loadingAudio ? "⏳ Завантажую…" : "⏸ Пауза"}
               </button>
             )}
             <button type="button" className="btn btn-quiet px-3 py-2 text-sm" onClick={replay}>
