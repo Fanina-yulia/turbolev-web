@@ -11930,5 +11930,1145 @@
       "minWords": 60,
       "exampleAnswerEn": "Whatever happens tomorrow, I want you to remember how much you've already achieved. However nervous you feel, just take a deep breath and start. No matter what the result is, I'll still be proud of you. Whoever else is in that room, you deserve to be there just as much as they do."
     }
+  },
+  {
+    "id": "c1-11",
+    "level": "C1",
+    "title": "What really helped was practice — cleft sentences",
+    "titleUk": "Розщеплені речення для емфази: it-cleft, what-cleft, all-cleft",
+    "goal": "Use it-cleft (It was X that/who...), what-cleft (What I need is...) and all-cleft (All you need to do is...) to put emphasis on a particular part of a sentence.",
+    "grammarFocus": [
+      "It-cleft: It is/was + emphasised part + that/who + rest of the clause (It was Emma who helped me.)",
+      "What-cleft: What + subject + verb + is/was + emphasised part (What I need is more practice.)",
+      "What-cleft with doing: What she did was (to) apologise.",
+      "All-cleft: All + subject + verb + is/was (+ to) + emphasised part (All you need to do is ask.)",
+      "Choosing between it-cleft (emphasising a noun/person/time/place) and what-cleft (emphasising an action or a whole idea)."
+    ],
+    "vocabulary": [
+      {
+        "word": "emphasis",
+        "translationUk": "наголос, акцент",
+        "exampleEn": "What I want to say is this: practice matters most."
+      },
+      {
+        "word": "struggle",
+        "translationUk": "боротьба, труднощі",
+        "exampleEn": "It was the grammar, not the vocabulary, that she struggled with."
+      },
+      {
+        "word": "realise",
+        "translationUk": "усвідомити",
+        "exampleEn": "What she realised was that mistakes are part of learning."
+      },
+      {
+        "word": "progress",
+        "translationUk": "прогрес",
+        "exampleEn": "It was her progress, not her mistakes, that the teacher mentioned."
+      },
+      {
+        "word": "motivate",
+        "translationUk": "мотивувати",
+        "exampleEn": "What motivates her most is seeing real results."
+      },
+      {
+        "word": "apologise",
+        "translationUk": "вибачатися",
+        "exampleEn": "What he did was apologise straight away."
+      },
+      {
+        "word": "convince",
+        "translationUk": "переконати",
+        "exampleEn": "It was Emma who convinced her to keep practising speaking."
+      },
+      {
+        "word": "effort",
+        "translationUk": "зусилля",
+        "exampleEn": "All it takes is a little effort every day."
+      },
+      {
+        "word": "confidence",
+        "translationUk": "впевненість",
+        "exampleEn": "What built her confidence was speaking every single day."
+      },
+      {
+        "word": "achieve",
+        "translationUk": "досягати",
+        "exampleEn": "It was consistency, not talent, that helped her achieve this level."
+      }
+    ],
+    "scenario": "Ти пояснюєш, що саме допомогло тобі в навчанні англійської, виділяючи найважливішу частину думки (не вчителька сама, а саме практика; не що сталось, а що саме допомогло).",
+    "successCriteria": [
+      "Будує it-cleft: It is/was + виділена частина + that/who + решта речення",
+      "Будує what-cleft: What + підмет + дієслово + is/was + виділена частина",
+      "Будує what-cleft з дієсловом дії: What she did was (to) + інфінітив",
+      "Будує all-cleft: All + підмет + дієслово + is/was (+ to) + виділена частина",
+      "Правильно обирає it-cleft для виділення іменника/особи/часу/місця і what-cleft для дії чи цілої ідеї",
+      "Не додає зайвий допоміжний дієслово чи займенник після that/who у it-cleft"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Саме Emma допомогла мені найбільше.",
+        "en": "It was Emma who helped me most.",
+        "acceptableVariants": [
+          "It was Emma who helped me most.",
+          "It was Emma that helped me most."
+        ],
+        "hintUk": "It was + особа + who/that + решта речення — виділяємо, хто саме допоміг.",
+        "commonMistakeUk": "It was Emma who she helped me most. — після who/that йде звичайне речення без зайвого займенника she; дієслово вже має власний підмет it-cleft."
+      },
+      {
+        "uk": "Те, що мені потрібно, — це більше практики.",
+        "en": "What I need is more practice.",
+        "acceptableVariants": [
+          "What I need is more practice."
+        ],
+        "hintUk": "What + підмет + дієслово + is + виділена частина — структура what-cleft.",
+        "commonMistakeUk": "What I need is to more practice. — після is тут іменникова фраза (more practice), без зайвого to."
+      },
+      {
+        "uk": "Те, що вона зробила, — це вибачилась одразу.",
+        "en": "What she did was apologise straight away.",
+        "acceptableVariants": [
+          "What she did was apologise straight away.",
+          "What she did was to apologise straight away."
+        ],
+        "hintUk": "What she did was + базова форма (або to + базова форма) — виділяємо саму дію.",
+        "commonMistakeUk": "What she did was apologised straight away. — після was дієслово ставиться в базовій формі (apologise) або з to, а не в минулому часі."
+      },
+      {
+        "uk": "Усе, що тобі потрібно зробити, — це запитати.",
+        "en": "All you need to do is ask.",
+        "acceptableVariants": [
+          "All you need to do is ask.",
+          "All you need to do is to ask."
+        ],
+        "hintUk": "All + підмет + need to do + is (+ to) + базова форма дієслова.",
+        "commonMistakeUk": "All you need to do is asking. — після is тут базова форма дієслова (ask) або to ask, а не герундій."
+      },
+      {
+        "uk": "Саме граматика, а не словниковий запас, була для неї проблемою.",
+        "en": "It was the grammar, not the vocabulary, that she struggled with.",
+        "acceptableVariants": [
+          "It was the grammar, not the vocabulary, that she struggled with."
+        ],
+        "hintUk": "It was X, not Y, that... — виділяємо й протиставляємо дві речі.",
+        "commonMistakeUk": "It was the grammar, not the vocabulary, what she struggled with. — у it-cleft після виділеної частини вживається that/who, а не what."
+      },
+      {
+        "uk": "Те, що вона усвідомила, — це те, що помилки є частиною навчання.",
+        "en": "What she realised was that mistakes are part of learning.",
+        "acceptableVariants": [
+          "What she realised was that mistakes are part of learning."
+        ],
+        "hintUk": "What-cleft тут продовжується ще одним that-реченням, бо виділена частина — ціла думка.",
+        "commonMistakeUk": "What she realised was mistakes are part of learning. — коли виділена частина — це ціле речення (думка), перед ним потрібне that."
+      },
+      {
+        "uk": "Саме Emma переконала її продовжувати практикувати розмовну мову.",
+        "en": "It was Emma who convinced her to keep practising speaking.",
+        "acceptableVariants": [
+          "It was Emma who convinced her to keep practising speaking.",
+          "It was Emma that convinced her to keep practising speaking."
+        ],
+        "hintUk": "It was + особа + who/that + решта — так само, як і в першому реченні уроку.",
+        "commonMistakeUk": "It was Emma who convinced she to keep practising. — після convinced потрібен об'єктний займенник (her), а не підметний (she)."
+      },
+      {
+        "uk": "Усе, що для цього потрібно, — це трохи зусиль щодня.",
+        "en": "All it takes is a little effort every day.",
+        "acceptableVariants": [
+          "All it takes is a little effort every day."
+        ],
+        "hintUk": "All it takes is + іменникова фраза — усталена конструкція all-cleft.",
+        "commonMistakeUk": "All it takes is a little effort every day it. — після виділеної частини (a little effort every day) більше нічого не додається, зайве it наприкінці — помилка."
+      },
+      {
+        "uk": "Те, що зміцнило її впевненість, — це щоденна розмовна практика.",
+        "en": "What built her confidence was speaking every single day.",
+        "acceptableVariants": [
+          "What built her confidence was speaking every single day."
+        ],
+        "hintUk": "What + підмет (тут сама дія built her confidence) + was + виділена частина (speaking...).",
+        "commonMistakeUk": "What built her confidence was to speak every single day. — після was тут природніше герундій (speaking), бо йдеться про регулярну звичку/процес."
+      },
+      {
+        "uk": "Саме послідовність, а не талант, допомогла їй досягти цього рівня.",
+        "en": "It was consistency, not talent, that helped her achieve this level.",
+        "acceptableVariants": [
+          "It was consistency, not talent, that helped her achieve this level."
+        ],
+        "hintUk": "It was X, not Y, that + дієслово — протиставлення двох причин.",
+        "commonMistakeUk": "It was consistency, not talent, which helped her achieve this level. — у it-cleft про людей чи абстрактні речі зазвичай вживають that (або who для людей), which тут звучить штучно."
+      },
+      {
+        "uk": "Саме це я хочу сказати: практика важлива найбільше.",
+        "en": "What I want to say is this: practice matters most.",
+        "acceptableVariants": [
+          "What I want to say is this: practice matters most."
+        ],
+        "hintUk": "What I want to say is + виділена частина — вводимо головну думку.",
+        "commonMistakeUk": "What I want to say it is this. — зайвий займенник it перед is у what-cleft, is вже має власний підмет what I want to say."
+      },
+      {
+        "uk": "Саме її прогрес, а не помилки, згадала вчителька.",
+        "en": "It was her progress, not her mistakes, that the teacher mentioned.",
+        "acceptableVariants": [
+          "It was her progress, not her mistakes, that the teacher mentioned."
+        ],
+        "hintUk": "It was X, not Y, that + підмет + дієслово — ще один приклад протиставлення.",
+        "commonMistakeUk": "It was her progress, not her mistakes, what the teacher mentioned. — знову ж, у it-cleft потрібне that, а не what."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "It was Emma who helped me most.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "What I need is more practice.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "What she did was apologise straight away.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "All you need to do is ask.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It was the grammar, not the vocabulary, that she struggled with.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "What she realised was that mistakes are part of learning.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "All it takes is a little effort every day.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "It was consistency, not talent, that helped her achieve this level.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши, що саме допомогло тобі покращити англійську за останній місяць (4-6 речень), використовуючи щонайменше два типи розщеплених речень з цього уроку (it-cleft, what-cleft, all-cleft).",
+      "promptEn": "Describe what exactly has helped you improve your English over the last month (4-6 sentences), using at least two cleft-sentence types from this lesson (it-cleft, what-cleft, all-cleft).",
+      "minWords": 60,
+      "exampleAnswerEn": "What really helped me this month was speaking every single day, even for just ten minutes. It was Emma's patience, not any app, that made the biggest difference. All it takes is consistency, and I finally understood that. What I realised was that mistakes don't matter as much as showing up."
+    }
+  },
+  {
+    "id": "c1-12",
+    "level": "C1",
+    "title": "Whatever you decide is fine with me — nominal relative clauses",
+    "titleUk": "Іменникові підрядні речення: what, whatever, whoever, wherever як підмет чи додаток",
+    "goal": "Use what, whatever, whoever, whichever and wherever as noun clauses (acting as the subject or object of a sentence), without a separate noun before them.",
+    "grammarFocus": [
+      "what = 'the thing(s) that', used as subject or object (What she said surprised me.)",
+      "whatever = 'anything that' / 'it doesn't matter what', as subject or object (Whatever you decide is fine with me.)",
+      "whoever = 'the person who' / 'anyone who', as subject or object (Whoever broke the vase should tell me.)",
+      "whichever/whatever + noun = 'any ... that' (Take whichever seat you like.)",
+      "wherever/however as noun-like adverbial clauses (She lives wherever she wants.)"
+    ],
+    "vocabulary": [
+      {
+        "word": "decide",
+        "translationUk": "вирішувати",
+        "exampleEn": "Whatever you decide is fine with me."
+      },
+      {
+        "word": "surprise",
+        "translationUk": "дивувати",
+        "exampleEn": "What she said surprised me."
+      },
+      {
+        "word": "break",
+        "translationUk": "зламати, розбити",
+        "exampleEn": "Whoever broke the vase should tell me."
+      },
+      {
+        "word": "matter",
+        "translationUk": "мати значення",
+        "exampleEn": "What matters most is that you tried."
+      },
+      {
+        "word": "available",
+        "translationUk": "доступний",
+        "exampleEn": "Take whichever seat is available."
+      },
+      {
+        "word": "trust",
+        "translationUk": "довіряти",
+        "exampleEn": "I'll go with whoever you trust."
+      },
+      {
+        "word": "prefer",
+        "translationUk": "надавати перевагу",
+        "exampleEn": "Choose whatever option you prefer."
+      },
+      {
+        "word": "belong",
+        "translationUk": "належати",
+        "exampleEn": "What belongs to her stays in her room."
+      },
+      {
+        "word": "achieve",
+        "translationUk": "досягати",
+        "exampleEn": "Whatever she achieves, she stays humble."
+      },
+      {
+        "word": "settle",
+        "translationUk": "оселитися, облаштуватися",
+        "exampleEn": "She lives wherever she feels at home."
+      }
+    ],
+    "scenario": "Ти обговорюєш з другом гнучке рішення — хто б не вирішив, що б не сталось, куди б не поїхала — без конкретизації наперед, кого саме чи що саме.",
+    "successCriteria": [
+      "Будує what-підрядне речення як підмет (What she said surprised me.)",
+      "Будує what-підрядне речення як додаток (I don't understand what she means.)",
+      "Будує whatever-підрядне речення як підмет чи додаток у значенні 'неважливо що'",
+      "Будує whoever-підрядне речення у значенні 'той, хто' / 'будь-хто, хто'",
+      "Будує whichever + іменник у значенні 'будь-який з (обмеженого набору)'",
+      "Відрізняє ці іменникові підрядні речення від звичайних означальних (relative) речень, де потрібен іменник перед which/who"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Те, що вона сказала, здивувало мене.",
+        "en": "What she said surprised me.",
+        "acceptableVariants": [
+          "What she said surprised me."
+        ],
+        "hintUk": "What + підмет + дієслово — все підрядне речення виконує роль підмета головного речення.",
+        "commonMistakeUk": "That she said surprised me. — тут потрібне what (= 'те, що'), а не that, бо немає окремого іменника перед підрядним."
+      },
+      {
+        "uk": "Я не розумію, що вона має на увазі.",
+        "en": "I don't understand what she means.",
+        "acceptableVariants": [
+          "I don't understand what she means."
+        ],
+        "hintUk": "What тут — додаток дієслова understand, у значенні 'те, що'.",
+        "commonMistakeUk": "I don't understand that she means. — that не може замінити what у значенні 'те, що' як іменникове підрядне речення."
+      },
+      {
+        "uk": "Що б ти не вирішила, мене це влаштовує.",
+        "en": "Whatever you decide is fine with me.",
+        "acceptableVariants": [
+          "Whatever you decide is fine with me."
+        ],
+        "hintUk": "Whatever + підмет + дієслово на початку речення — підрядне виконує роль підмета.",
+        "commonMistakeUk": "Whatever you decide it is fine with me. — зайвий займенник it: все підрядне речення (Whatever you decide) вже і є підметом, is не потребує окремого підмета."
+      },
+      {
+        "uk": "Хто б не розбив вазу, має мені сказати.",
+        "en": "Whoever broke the vase should tell me.",
+        "acceptableVariants": [
+          "Whoever broke the vase should tell me."
+        ],
+        "hintUk": "Whoever + дієслово — 'та людина, яка' / 'будь-хто, хто'.",
+        "commonMistakeUk": "Whoever broke the vase, he should tell me. — зайвий займенник he: Whoever broke the vase вже і є повним підметом."
+      },
+      {
+        "uk": "Найважливіше те, що ти намагалась.",
+        "en": "What matters most is that you tried.",
+        "acceptableVariants": [
+          "What matters most is that you tried."
+        ],
+        "hintUk": "What matters most is + that-речення — виділена частина тут ціла думка, тому потрібне that.",
+        "commonMistakeUk": "What matters most is you tried. — коли виділена частина (після is) — ціле речення, зазвичай додають сполучник that."
+      },
+      {
+        "uk": "Візьми будь-яке вільне місце.",
+        "en": "Take whichever seat is available.",
+        "acceptableVariants": [
+          "Take whichever seat is available."
+        ],
+        "hintUk": "Whichever + іменник (seat) — вибір з обмеженої кількості варіантів.",
+        "commonMistakeUk": "Take whatever seat is available. — можливо, але якщо варіантів явно обмежена кількість (конкретні місця в кімнаті), природніше whichever, а не whatever."
+      },
+      {
+        "uk": "Я піду з ким завгодно, кому ти довіряєш.",
+        "en": "I'll go with whoever you trust.",
+        "acceptableVariants": [
+          "I'll go with whoever you trust."
+        ],
+        "hintUk": "Whoever тут — додаток прийменника with, у значенні 'та людина, якій'.",
+        "commonMistakeUk": "I'll go with whomever you trust. — whomever формально правильно, але в розмовній сучасній англійській whoever вживається і як підмет, і як додаток; обидва прийнятні, whoever простіше й природніше тут."
+      },
+      {
+        "uk": "Обери будь-який варіант, якому надаєш перевагу.",
+        "en": "Choose whatever option you prefer.",
+        "acceptableVariants": [
+          "Choose whatever option you prefer."
+        ],
+        "hintUk": "Whatever + іменник (option) — 'будь-який з (необмеженого набору)'.",
+        "commonMistakeUk": "Choose whichever option you prefer. — теж можливо; whatever тут природніше, якщо варіантів багато і вони не перелічені наперед."
+      },
+      {
+        "uk": "Те, що належить їй, залишається в її кімнаті.",
+        "en": "What belongs to her stays in her room.",
+        "acceptableVariants": [
+          "What belongs to her stays in her room."
+        ],
+        "hintUk": "What + дієслово (belongs) — підрядне речення як підмет головного речення stays.",
+        "commonMistakeUk": "That belongs to her stays in her room. — знову ж, that не замінює what як іменникове підрядне речення без окремого іменника перед ним."
+      },
+      {
+        "uk": "Чого б вона не досягла, вона залишається скромною.",
+        "en": "Whatever she achieves, she stays humble.",
+        "acceptableVariants": [
+          "Whatever she achieves, she stays humble."
+        ],
+        "hintUk": "Whatever + підмет + дієслово на початку, кома, потім головне речення — концесивне значення 'незалежно від того, чого'.",
+        "commonMistakeUk": "However she achieves, she stays humble. — however вживається з прикметником/прислівником (how + adjective/adverb), а не самостійно перед дієсловом achieves; тут потрібне whatever."
+      },
+      {
+        "uk": "Вона живе там, де хоче.",
+        "en": "She lives wherever she wants.",
+        "acceptableVariants": [
+          "She lives wherever she wants."
+        ],
+        "hintUk": "Wherever тут вводить підрядне речення місця як додаток дієслова lives.",
+        "commonMistakeUk": "She lives where she wants. — where теж можливо, але wherever підкреслює 'будь-яке місце, яке вона забажає', а не одне конкретне місце."
+      },
+      {
+        "uk": "Хто б не прийшов першим, отримає приз.",
+        "en": "Whoever arrives first will get the prize.",
+        "acceptableVariants": [
+          "Whoever arrives first will get the prize."
+        ],
+        "hintUk": "Whoever + дієслово в Present Simple (arrives), хоч йдеться про майбутнє — як і в інших -ever реченнях.",
+        "commonMistakeUk": "Whoever will arrive first will get the prize. — у підрядному з whoever про майбутнє вживається Present Simple (arrives), а не will + дієслово, так само, як із whatever/whenever."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "What she said surprised me.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I don't understand what she means.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Whatever you decide is fine with me.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Whoever broke the vase should tell me.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "What matters most is that you tried.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Take whichever seat is available.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Whatever she achieves, she stays humble.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "Whoever arrives first will get the prize.",
+        "difficulty": "hard"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши свій гнучкий підхід до якогось рішення в житті (куди поїхати, з ким працювати, що обрати) (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (what, whatever, whoever, whichever, wherever як іменникові підрядні речення).",
+      "promptEn": "Describe a flexible approach you take to some decision in life (where to travel, who to work with, what to choose) (4-6 sentences), using at least two structures from this lesson (what, whatever, whoever, whichever, wherever as noun clauses).",
+      "minWords": 60,
+      "exampleAnswerEn": "What matters most to me when I travel is meeting new people, not visiting famous places. Whatever city I end up in, I try to talk to locals first. I'll go with whoever shares that same curiosity. Whichever plan works best on the day is the one I follow — I don't like fixed schedules."
+    }
+  },
+  {
+    "id": "c1-13",
+    "level": "C1",
+    "title": "You needn't have worried — advanced modal nuance",
+    "titleUk": "Тонкощі модальних дієслів: needn't have, didn't need to, may/might as well, would rather have",
+    "goal": "Distinguish fine shades of meaning between advanced modal perfect forms: needn't have done vs didn't need to do, may/might as well, and would rather + past perfect for past preference.",
+    "grammarFocus": [
+      "needn't have + past participle = did something unnecessary, with hindsight (You needn't have brought an umbrella — it didn't rain.)",
+      "didn't need to + base verb = it wasn't necessary, and we don't know / it's irrelevant whether it was done (She didn't need to study — the test was cancelled.)",
+      "may/might as well + base verb = 'there's no good reason not to', often a resigned suggestion (We may as well leave now.)",
+      "would rather + subject + past simple/past perfect for a different present/past preference about someone else's action (I'd rather you hadn't told him.)",
+      "can't/couldn't possibly + base verb, for strong refusal or disbelief (I couldn't possibly accept this.)"
+    ],
+    "vocabulary": [
+      {
+        "word": "unnecessary",
+        "translationUk": "непотрібний, зайвий",
+        "exampleEn": "You needn't have worried about the exam."
+      },
+      {
+        "word": "cancel",
+        "translationUk": "скасувати",
+        "exampleEn": "She didn't need to study — the test was cancelled."
+      },
+      {
+        "word": "resigned",
+        "translationUk": "змирений, покірний",
+        "exampleEn": "We may as well leave now; the bus won't come for an hour."
+      },
+      {
+        "word": "preference",
+        "translationUk": "перевага, уподобання",
+        "exampleEn": "I'd rather you hadn't told him about the surprise."
+      },
+      {
+        "word": "accept",
+        "translationUk": "приймати",
+        "exampleEn": "I couldn't possibly accept this gift."
+      },
+      {
+        "word": "hindsight",
+        "translationUk": "знання заднім числом, ретроспектива",
+        "exampleEn": "With hindsight, she needn't have panicked."
+      },
+      {
+        "word": "refuse",
+        "translationUk": "відмовлятися",
+        "exampleEn": "He couldn't possibly refuse such a kind offer."
+      },
+      {
+        "word": "pointless",
+        "translationUk": "безглуздий, марний",
+        "exampleEn": "It felt pointless, but she needn't have worried."
+      },
+      {
+        "word": "reschedule",
+        "translationUk": "перенести (на інший час)",
+        "exampleEn": "We might as well reschedule the lesson."
+      },
+      {
+        "word": "assume",
+        "translationUk": "припускати",
+        "exampleEn": "I'd rather you hadn't assumed the worst."
+      }
+    ],
+    "scenario": "Ти обговорюєш ситуації заднім числом — виявляється, якась дія була непотрібною, або пропонуєш змирену альтернативу, або висловлюєш, що воліла б, аби хтось вчинив інакше.",
+    "successCriteria": [
+      "Будує needn't have + past participle для дії, яка виявилась непотрібною (заднім числом)",
+      "Будує didn't need to + базове дієслово для дії, необхідність якої невідома/неважлива",
+      "Відрізняє needn't have done (дію зроблено, але даремно) від didn't need to do (просто не було потреби)",
+      "Будує may/might as well + базове дієслово для змиреної пропозиції",
+      "Будує would rather + підмет + Past Simple/Past Perfect для вподобання щодо чужої дії в теперішньому/минулому",
+      "Будує can't/couldn't possibly + базове дієслово для рішучої відмови чи недовіри"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Тобі не треба було хвилюватись про іспит.",
+        "en": "You needn't have worried about the exam.",
+        "acceptableVariants": [
+          "You needn't have worried about the exam."
+        ],
+        "hintUk": "needn't have + дієприкметник минулого часу (worried) — дія відбулась (ти хвилювалась), але заднім числом виявилось, що не було потреби.",
+        "commonMistakeUk": "You didn't need to worry about the exam, but you worried anyway. — так теж можна сказати, але needn't have worried коротше й точніше передає саме 'ти даремно хвилювалась'."
+      },
+      {
+        "uk": "Їй не треба було вчитись — тест скасували.",
+        "en": "She didn't need to study — the test was cancelled.",
+        "acceptableVariants": [
+          "She didn't need to study — the test was cancelled."
+        ],
+        "hintUk": "didn't need to + базове дієслово — просто констатуємо факт відсутності потреби, без акценту на тому, вчилась вона чи ні.",
+        "commonMistakeUk": "She needn't have studied — the test was cancelled. — можливо, якщо відомо, що вона все-таки вчилась; але якщо йдеться просто про факт скасування (незалежно, вчилась вона чи ні), природніше didn't need to."
+      },
+      {
+        "uk": "Ми можемо з тим самим успіхом піти зараз.",
+        "en": "We may as well leave now.",
+        "acceptableVariants": [
+          "We may as well leave now.",
+          "We might as well leave now."
+        ],
+        "hintUk": "may/might as well + базове дієслово — змирена пропозиція 'немає сенсу чекати/не робити цього'.",
+        "commonMistakeUk": "We may as well to leave now. — після as well йде базова форма дієслова (leave), без to."
+      },
+      {
+        "uk": "Я б воліла, аби ти не розповідав йому про сюрприз.",
+        "en": "I'd rather you hadn't told him about the surprise.",
+        "acceptableVariants": [
+          "I'd rather you hadn't told him about the surprise."
+        ],
+        "hintUk": "would rather + підмет + Past Perfect (hadn't told) — вподобання щодо минулої дії іншої людини.",
+        "commonMistakeUk": "I'd rather you didn't tell him about the surprise. — didn't tell тут звучить так, ніби сюрприз ще можна зберегти (про майбутнє/теперішнє); якщо він УЖЕ розповів, потрібен Past Perfect (hadn't told)."
+      },
+      {
+        "uk": "Я б ніяк не могла прийняти цей подарунок.",
+        "en": "I couldn't possibly accept this gift.",
+        "acceptableVariants": [
+          "I couldn't possibly accept this gift."
+        ],
+        "hintUk": "couldn't possibly + базове дієслово — ввічлива, але рішуча відмова.",
+        "commonMistakeUk": "I couldn't possible accept this gift. — потрібне прислівник possibly (не прикметник possible) перед дієсловом accept."
+      },
+      {
+        "uk": "Заднім числом, їй не треба було панікувати.",
+        "en": "With hindsight, she needn't have panicked.",
+        "acceptableVariants": [
+          "With hindsight, she needn't have panicked."
+        ],
+        "hintUk": "With hindsight — вступна фраза 'заднім числом/озираючись назад', типова для needn't have.",
+        "commonMistakeUk": "With hindsight, she didn't need to panic. — тут факт, що вона панікувала, важливий (вона це зробила даремно), тому потрібне needn't have panicked, а не didn't need to panic."
+      },
+      {
+        "uk": "Він ніяк не міг відмовитись від такої люб'язної пропозиції.",
+        "en": "He couldn't possibly refuse such a kind offer.",
+        "acceptableVariants": [
+          "He couldn't possibly refuse such a kind offer."
+        ],
+        "hintUk": "couldn't possibly + базове дієслово (refuse) — тут радше 'не наважився б/не зміг би морально відмовитись'.",
+        "commonMistakeUk": "He couldn't possibly refused such a kind offer. — після couldn't possibly йде базова форма дієслова (refuse), а не минулий час."
+      },
+      {
+        "uk": "Це здавалось безглуздим, але їй не треба було хвилюватись.",
+        "en": "It felt pointless, but she needn't have worried.",
+        "acceptableVariants": [
+          "It felt pointless, but she needn't have worried."
+        ],
+        "hintUk": "needn't have worried — та сама структура, що й у першому реченні уроку, у новому контексті.",
+        "commonMistakeUk": "It felt pointless, but she needn't worry. — без have це звучить як порада на майбутнє ('не варто хвилюватись'), а не як оцінка заднім числом; потрібне needn't HAVE worried."
+      },
+      {
+        "uk": "Ми могли б із тим самим успіхом перенести урок.",
+        "en": "We might as well reschedule the lesson.",
+        "acceptableVariants": [
+          "We might as well reschedule the lesson."
+        ],
+        "hintUk": "might as well — той самий відтінок значення, що й may as well, трохи більш невимушений варіант.",
+        "commonMistakeUk": "We might as well to reschedule the lesson. — знову ж, базова форма без to після as well."
+      },
+      {
+        "uk": "Я б воліла, аби ти не припускав найгіршого.",
+        "en": "I'd rather you hadn't assumed the worst.",
+        "acceptableVariants": [
+          "I'd rather you hadn't assumed the worst."
+        ],
+        "hintUk": "would rather + підмет + Past Perfect (hadn't assumed) — ще один приклад вподобання щодо минулої дії іншої людини.",
+        "commonMistakeUk": "I'd rather you don't assume the worst. — тут дія вже сталась у минулому (він уже припустив), тому потрібен Past Perfect (hadn't assumed), а не Present Simple."
+      },
+      {
+        "uk": "Їй не треба було приносити парасольку — не було дощу.",
+        "en": "You needn't have brought an umbrella — it didn't rain.",
+        "acceptableVariants": [
+          "You needn't have brought an umbrella — it didn't rain."
+        ],
+        "hintUk": "needn't have brought — класичний приклад: дію зроблено (парасольку принесли), але вона виявилась зайвою.",
+        "commonMistakeUk": "You didn't need to bring an umbrella — it didn't rain. — можна й так, але якщо людина ФАКТИЧНО принесла парасольку даремно, needn't have brought точніше описує саме цю ситуацію з жалем/іронією."
+      },
+      {
+        "uk": "Ми можемо з тим самим успіхом замовити піцу — на кухні нічого немає.",
+        "en": "We may as well order pizza — there's nothing in the kitchen.",
+        "acceptableVariants": [
+          "We may as well order pizza — there's nothing in the kitchen.",
+          "We might as well order pizza — there's nothing in the kitchen."
+        ],
+        "hintUk": "may/might as well знову у звичному контексті змиреної практичної пропозиції.",
+        "commonMistakeUk": "We may as well ordering pizza. — після as well потрібна базова форма дієслова (order), а не герундій."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "You needn't have worried about the exam.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She didn't need to study — the test was cancelled.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "We may as well leave now.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "I'd rather you hadn't told him about the surprise.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "I couldn't possibly accept this gift.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "With hindsight, she needn't have panicked.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He couldn't possibly refuse such a kind offer.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "We might as well reschedule the lesson.",
+        "difficulty": "easy"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Опиши ситуацію, коли заднім числом виявилось, що хвилюватись чи готуватись не треба було (4-6 речень), використовуючи щонайменше дві конструкції з цього уроку (needn't have, didn't need to, may/might as well, would rather have).",
+      "promptEn": "Describe a situation where, with hindsight, it turned out there was no need to worry or prepare so much (4-6 sentences), using at least two structures from this lesson (needn't have, didn't need to, may/might as well, would rather have).",
+      "minWords": 60,
+      "exampleAnswerEn": "Last month I needn't have worried so much about my speaking test. I spent three days practising every possible question, but the examiner only asked about my daily routine. With hindsight, I didn't need to prepare that much. I'd rather I hadn't stressed my family out about it too, to be honest."
+    }
+  },
+  {
+    "id": "c1-14",
+    "level": "C1",
+    "title": "Moreover, that said, consequently — formal discourse markers",
+    "titleUk": "Формальні дискурсивні маркери: moreover, that said, consequently, as a result, on the other hand",
+    "goal": "Use formal discourse markers to add a point (moreover, furthermore, in addition), to soften or contrast (that said, having said that, on the other hand) and to show result (consequently, as a result, therefore) in clear, well-organised formal writing or speech.",
+    "grammarFocus": [
+      "Additive markers for formal writing: moreover, furthermore, in addition (to this) — adding a stronger point, usually at the start of a sentence followed by a comma",
+      "Softening/contrastive markers: that said, having said that, on the other hand — introducing a balancing or slightly contrasting point",
+      "Resultive markers: consequently, as a result (of this), therefore — showing a logical result, more formal than 'so'",
+      "Punctuation: these markers are usually followed by a comma, and the clause before them typically ends with a full stop or semicolon, not 'and'",
+      "Choosing the right marker for the logical relationship (addition vs contrast vs result) rather than overusing 'but' and 'so' in formal register"
+    ],
+    "vocabulary": [
+      {
+        "word": "moreover",
+        "translationUk": "більше того",
+        "exampleEn": "Moreover, the course is completely free for students."
+      },
+      {
+        "word": "furthermore",
+        "translationUk": "крім того, надалі",
+        "exampleEn": "Furthermore, attendance has improved significantly."
+      },
+      {
+        "word": "consequently",
+        "translationUk": "відповідно, внаслідок цього",
+        "exampleEn": "She missed the deadline; consequently, her application was rejected."
+      },
+      {
+        "word": "nevertheless",
+        "translationUk": "проте, незважаючи на це",
+        "exampleEn": "The weather was terrible; nevertheless, the event went ahead."
+      },
+      {
+        "word": "significant",
+        "translationUk": "значний, суттєвий",
+        "exampleEn": "There has been a significant improvement in her speaking."
+      },
+      {
+        "word": "outcome",
+        "translationUk": "результат, наслідок",
+        "exampleEn": "As a result of this, the outcome was better than expected."
+      },
+      {
+        "word": "balance",
+        "translationUk": "рівновага; збалансувати",
+        "exampleEn": "That said, we should balance ambition with realism."
+      },
+      {
+        "word": "contribute",
+        "translationUk": "сприяти, робити внесок",
+        "exampleEn": "In addition, regular practice contributes to faster progress."
+      },
+      {
+        "word": "rejected",
+        "translationUk": "відхилений",
+        "exampleEn": "Her first application was rejected, but the second succeeded."
+      },
+      {
+        "word": "reconsider",
+        "translationUk": "переглянути, передумати",
+        "exampleEn": "Having said that, it's worth reconsidering the original plan."
+      }
+    ],
+    "scenario": "Ти пишеш чи виголошуєш формальний текст (есе, звіт, виступ) і хочеш чітко структурувати думки: додати аргумент, трохи збалансувати попередню тезу, або показати логічний наслідок.",
+    "successCriteria": [
+      "Будує речення з moreover/furthermore/in addition для додавання сильнішого аргументу",
+      "Будує речення з that said/having said that/on the other hand для збалансування чи легкого контрасту",
+      "Будує речення з consequently/as a result/therefore для показу логічного наслідку",
+      "Ставить кому після дискурсивного маркера на початку речення",
+      "Відділяє попередню думку крапкою з комою чи крапкою, а не сполучником and, перед формальним маркером",
+      "Обирає правильний тип маркера (додавання/контраст/наслідок) залежно від логічного зв'язку між думками"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Більше того, курс повністю безкоштовний для студентів.",
+        "en": "Moreover, the course is completely free for students.",
+        "acceptableVariants": [
+          "Moreover, the course is completely free for students."
+        ],
+        "hintUk": "Moreover, + кома + решта речення — додаємо сильніший аргумент на початку.",
+        "commonMistakeUk": "Moreover the course is completely free for students. — після Moreover на початку речення потрібна кома."
+      },
+      {
+        "uk": "Крім того, відвідуваність значно покращилась.",
+        "en": "Furthermore, attendance has improved significantly.",
+        "acceptableVariants": [
+          "Furthermore, attendance has improved significantly."
+        ],
+        "hintUk": "Furthermore — більш формальний синонім moreover, також із комою після нього.",
+        "commonMistakeUk": "Furthermore, attendance has been improved significantly. — тут пасивний стан не підходить, бо йдеться про сам процес/стан (has improved — неперехідне значення, саме покращилась), без зайвого been."
+      },
+      {
+        "uk": "Вона пропустила дедлайн; відповідно, її заявку відхилили.",
+        "en": "She missed the deadline; consequently, her application was rejected.",
+        "acceptableVariants": [
+          "She missed the deadline; consequently, her application was rejected."
+        ],
+        "hintUk": "крапка з комою перед consequently, потім кома після нього — типова пунктуація для резюмуючого маркера.",
+        "commonMistakeUk": "She missed the deadline, consequently, her application was rejected. — перед consequently в такому реченні краще крапка з комою або крапка, а не звичайна кома (щоб уникнути comma splice)."
+      },
+      {
+        "uk": "Погода була жахливою; проте, захід все одно відбувся.",
+        "en": "The weather was terrible; nevertheless, the event went ahead.",
+        "acceptableVariants": [
+          "The weather was terrible; nevertheless, the event went ahead."
+        ],
+        "hintUk": "nevertheless — формальний контрастний маркер 'незважаючи на це', також із крапкою з комою перед ним.",
+        "commonMistakeUk": "The weather was terrible, nevertheless, the event went ahead. — так само, як і з consequently, перед nevertheless тут краще крапка з комою, а не кома."
+      },
+      {
+        "uk": "Крім того, регулярна практика сприяє швидшому прогресу.",
+        "en": "In addition, regular practice contributes to faster progress.",
+        "acceptableVariants": [
+          "In addition, regular practice contributes to faster progress."
+        ],
+        "hintUk": "In addition, на початку речення — ще один формальний додатковий маркер.",
+        "commonMistakeUk": "In addition to, regular practice contributes to faster progress. — in addition (без to) вживається самостійно на початку речення; in addition to вимагає іменника чи герундія одразу після себе (in addition to regular practice)."
+      },
+      {
+        "uk": "Проте варто переглянути початковий план.",
+        "en": "Having said that, it's worth reconsidering the original plan.",
+        "acceptableVariants": [
+          "Having said that, it's worth reconsidering the original plan."
+        ],
+        "hintUk": "Having said that, — вступна фраза, що трохи пом'якшує чи балансує попередню думку.",
+        "commonMistakeUk": "Having said that it's worth reconsidering the original plan. — після Having said that потрібна кома."
+      },
+      {
+        "uk": "Внаслідок цього результат виявився кращим, ніж очікувалось.",
+        "en": "As a result of this, the outcome was better than expected.",
+        "acceptableVariants": [
+          "As a result of this, the outcome was better than expected."
+        ],
+        "hintUk": "As a result of this, — показує наслідок попередньо згаданої причини.",
+        "commonMistakeUk": "As a result of this the outcome was better than expected. — після цього вступного звороту потрібна кома."
+      },
+      {
+        "uk": "Проте варто збалансувати амбіції з реалізмом.",
+        "en": "That said, we should balance ambition with realism.",
+        "acceptableVariants": [
+          "That said, we should balance ambition with realism."
+        ],
+        "hintUk": "That said, — коротший формальний синонім having said that.",
+        "commonMistakeUk": "That said we should balance ambition with realism. — після That said потрібна кома."
+      },
+      {
+        "uk": "Її першу заявку відхилили, але друга вдалась.",
+        "en": "Her first application was rejected, but the second succeeded.",
+        "acceptableVariants": [
+          "Her first application was rejected, but the second succeeded."
+        ],
+        "hintUk": "Просте протиставлення зі сполучником but — для порівняння з формальнішими маркерами з цього уроку.",
+        "commonMistakeUk": "Her first application was rejected, but the second was succeeded. — succeed тут неперехідне дієслово (succeeded), пасивний стан (was succeeded) не вживається."
+      },
+      {
+        "uk": "Значне покращення відбулось у її розмовній мові.",
+        "en": "There has been a significant improvement in her speaking.",
+        "acceptableVariants": [
+          "There has been a significant improvement in her speaking."
+        ],
+        "hintUk": "There has been a significant improvement — типова формальна конструкція для опису змін у звітах/есе.",
+        "commonMistakeUk": "It has been a significant improvement in her speaking. — тут потрібне There has been (вказуючи на існування/появу покращення), а не It has been."
+      },
+      {
+        "uk": "Отже, рекомендуємо продовжити програму ще на один семестр.",
+        "en": "Therefore, we recommend continuing the programme for another semester.",
+        "acceptableVariants": [
+          "Therefore, we recommend continuing the programme for another semester."
+        ],
+        "hintUk": "Therefore, на початку речення — формальний резюмуючий маркер, типовий для висновків.",
+        "commonMistakeUk": "Therefore, we recommend to continue the programme for another semester. — після recommend вживається герундій (continuing) або that-речення, а не to + інфінітив."
+      },
+      {
+        "uk": "З іншого боку, деякі студенти вважають курс занадто швидким.",
+        "en": "On the other hand, some students find the course too fast-paced.",
+        "acceptableVariants": [
+          "On the other hand, some students find the course too fast-paced."
+        ],
+        "hintUk": "On the other hand, — вводить протилежну точку зору чи аспект після попередньої думки.",
+        "commonMistakeUk": "From other hand, some students find the course too fast-paced. — правильний формальний вислів — on the other hand, а не from other hand."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "Moreover, the course is completely free for students.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "Furthermore, attendance has improved significantly.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "She missed the deadline; consequently, her application was rejected.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "The weather was terrible; nevertheless, the event went ahead.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "In addition, regular practice contributes to faster progress.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "That said, we should balance ambition with realism.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Therefore, we recommend continuing the programme for another semester.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "On the other hand, some students find the course too fast-paced.",
+        "difficulty": "medium"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Напиши короткий формальний абзац (есе чи звіт) про переваги й недоліки вивчення мови онлайн (4-6 речень), використовуючи щонайменше три дискурсивні маркери з цього уроку (додавання, контраст, наслідок).",
+      "promptEn": "Write a short formal paragraph (essay or report style) about the advantages and disadvantages of learning a language online (4-6 sentences), using at least three discourse markers from this lesson (addition, contrast, result).",
+      "minWords": 60,
+      "exampleAnswerEn": "Online language learning offers clear advantages, such as flexibility and lower cost. Moreover, students can revisit recorded lessons as often as they need. On the other hand, some learners miss the accountability of a physical classroom. Consequently, a blended approach, combining online lessons with occasional in-person practice, is often the most effective solution."
+    }
+  },
+  {
+    "id": "c1-15",
+    "level": "C1",
+    "title": "She admitted having forgotten — advanced reported speech",
+    "titleUk": "Просунута непряма мова: reporting verb + -ing, reporting verb + об'єкт + to-infinitive, збереження/зміна часу",
+    "goal": "Report what people said with advanced patterns: reporting verb + -ing (admit/deny + having done), reporting verb + object + to-infinitive (persuade/warn/remind someone to do), and judge when to keep or shift verb tense based on whether the statement is still true.",
+    "grammarFocus": [
+      "admit/deny/suggest/recall + -ing or + having + past participle, for a reported action before the reporting verb (She admitted having forgotten the meeting.)",
+      "persuade/warn/remind/advise/encourage + object + to-infinitive, for reporting instructions or advice directed at someone (He warned her not to be late.)",
+      "accuse/blame + object + of + -ing (He accused her of cheating.)",
+      "Backshift is optional (not automatic) when the reported statement is still true or a general fact (She said the earth goes round the sun. / She said water boils at 100°C.)",
+      "Time and place expressions shift in reported speech from a different time/place (today → that day, here → there, tomorrow → the next day), unless reporting is done on the same day/in the same place"
+    ],
+    "vocabulary": [
+      {
+        "word": "admit",
+        "translationUk": "визнавати",
+        "exampleEn": "She admitted having forgotten the meeting."
+      },
+      {
+        "word": "deny",
+        "translationUk": "заперечувати",
+        "exampleEn": "He denied having broken the window."
+      },
+      {
+        "word": "persuade",
+        "translationUk": "переконати",
+        "exampleEn": "They persuaded her to apply for the scholarship."
+      },
+      {
+        "word": "warn",
+        "translationUk": "попереджати",
+        "exampleEn": "He warned her not to be late."
+      },
+      {
+        "word": "accuse",
+        "translationUk": "звинувачувати",
+        "exampleEn": "He accused her of cheating."
+      },
+      {
+        "word": "remind",
+        "translationUk": "нагадувати",
+        "exampleEn": "She reminded him to bring his passport."
+      },
+      {
+        "word": "recall",
+        "translationUk": "пригадувати",
+        "exampleEn": "He recalled meeting her years before."
+      },
+      {
+        "word": "encourage",
+        "translationUk": "заохочувати",
+        "exampleEn": "The teacher encouraged her to keep speaking."
+      },
+      {
+        "word": "backshift",
+        "translationUk": "зсув часу (у непрямій мові)",
+        "exampleEn": "Backshift isn't necessary when the fact is still true."
+      },
+      {
+        "word": "fact",
+        "translationUk": "факт",
+        "exampleEn": "She said water boils at 100 degrees Celsius."
+      }
+    ],
+    "scenario": "Ти переказуєш, що хтось сказав чи зробив — зізнання, звинувачення, попередження чи пораду — правильно обираючи конструкцію й вирішуючи, чи потрібно зсувати час дієслова.",
+    "successCriteria": [
+      "Будує admit/deny + -ing або + having + past participle для дії, що відбулась до моменту визнання",
+      "Будує persuade/warn/remind/advise/encourage + об'єкт + to-infinitive для переказу порад/інструкцій",
+      "Будує accuse/blame + об'єкт + of + -ing",
+      "Правильно вирішує, чи потрібен backshift (зсув часу), залежно від того, чи твердження досі правдиве",
+      "Змінює вирази часу й місця (today→that day, here→there) при переказі в іншому часі/місці",
+      "Не плутає репортуючі дієслова, що вимагають to-infinitive, з тими, що вимагають -ing чи that-речення"
+    ],
+    "status": "full",
+    "sentenceConstructor": [
+      {
+        "uk": "Вона визнала, що забула про зустріч.",
+        "en": "She admitted having forgotten the meeting.",
+        "acceptableVariants": [
+          "She admitted having forgotten the meeting.",
+          "She admitted forgetting the meeting."
+        ],
+        "hintUk": "admit + having + past participle (або просто -ing) — дія (забула) відбулась до моменту визнання.",
+        "commonMistakeUk": "She admitted to have forgotten the meeting. — після admit вживається -ing форма (having forgotten / forgetting), а не to + інфінітив."
+      },
+      {
+        "uk": "Він заперечив, що розбив вікно.",
+        "en": "He denied having broken the window.",
+        "acceptableVariants": [
+          "He denied having broken the window.",
+          "He denied breaking the window."
+        ],
+        "hintUk": "deny + having + past participle — так само, як admit, дія сталась раніше за заперечення.",
+        "commonMistakeUk": "He denied to break the window. — deny теж вимагає -ing форму, а не to + інфінітив."
+      },
+      {
+        "uk": "Вони переконали її подати заявку на стипендію.",
+        "en": "They persuaded her to apply for the scholarship.",
+        "acceptableVariants": [
+          "They persuaded her to apply for the scholarship."
+        ],
+        "hintUk": "persuade + об'єкт (her) + to-infinitive (to apply) — репортуюче дієслово з об'єктом і інфінітивом.",
+        "commonMistakeUk": "They persuaded her applying for the scholarship. — persuade вимагає об'єкт + to-infinitive, а не об'єкт + -ing."
+      },
+      {
+        "uk": "Він попередив її не запізнюватись.",
+        "en": "He warned her not to be late.",
+        "acceptableVariants": [
+          "He warned her not to be late."
+        ],
+        "hintUk": "warn + об'єкт + not to + базове дієслово — заперечення ставиться перед to.",
+        "commonMistakeUk": "He warned her to not be late. — заперечна частка not має стояти перед to (not to be), а не після нього."
+      },
+      {
+        "uk": "Він звинуватив її у обмані.",
+        "en": "He accused her of cheating.",
+        "acceptableVariants": [
+          "He accused her of cheating."
+        ],
+        "hintUk": "accuse + об'єкт + of + -ing — ще одна конструкція репортуючого дієслова з прийменником of.",
+        "commonMistakeUk": "He accused her for cheating. — accuse вживається з прийменником of, а не for."
+      },
+      {
+        "uk": "Вона нагадала йому взяти з собою паспорт.",
+        "en": "She reminded him to bring his passport.",
+        "acceptableVariants": [
+          "She reminded him to bring his passport."
+        ],
+        "hintUk": "remind + об'єкт + to-infinitive — так само, як persuade/warn.",
+        "commonMistakeUk": "She reminded him bringing his passport. — remind вимагає об'єкт + to-infinitive, а не -ing."
+      },
+      {
+        "uk": "Він пригадав, що зустрічав її багато років тому.",
+        "en": "He recalled meeting her years before.",
+        "acceptableVariants": [
+          "He recalled meeting her years before.",
+          "He recalled having met her years before."
+        ],
+        "hintUk": "recall + -ing (або having + past participle) — дія в минулому, пригадана пізніше.",
+        "commonMistakeUk": "He recalled to meet her years before. — recall вживається з -ing формою, а не з to + інфінітив."
+      },
+      {
+        "uk": "Вчителька заохотила її продовжувати говорити.",
+        "en": "The teacher encouraged her to keep speaking.",
+        "acceptableVariants": [
+          "The teacher encouraged her to keep speaking."
+        ],
+        "hintUk": "encourage + об'єкт + to-infinitive — та сама модель, що й persuade/remind/warn.",
+        "commonMistakeUk": "The teacher encouraged her keep speaking. — після encourage + об'єкт обов'язкове to перед дієсловом (to keep)."
+      },
+      {
+        "uk": "Зсув часу не обов'язковий, якщо факт досі правдивий.",
+        "en": "Backshift isn't necessary when the fact is still true.",
+        "acceptableVariants": [
+          "Backshift isn't necessary when the fact is still true."
+        ],
+        "hintUk": "Загальне правило цього уроку — коли твердження й досі правдиве, можна не зсувати час.",
+        "commonMistakeUk": "Backshift is not necessary when the fact was still true. — якщо йдеться про загальну істину, що й досі (зараз) правдива, друга частина речення має бути в теперішньому часі (is), а не в минулому (was)."
+      },
+      {
+        "uk": "Вона сказала, що вода кипить при 100 градусах Цельсія.",
+        "en": "She said water boils at 100 degrees Celsius.",
+        "acceptableVariants": [
+          "She said water boils at 100 degrees Celsius.",
+          "She said that water boils at 100 degrees Celsius."
+        ],
+        "hintUk": "Наукові факти в непрямій мові зазвичай залишаються в Present Simple (boils), без зсуву в минулий час.",
+        "commonMistakeUk": "She said water boiled at 100 degrees Celsius. — наукові факти, що залишаються правдивими завжди, зазвичай НЕ зсувають у минулий час; boils тут правильніше, ніж boiled."
+      },
+      {
+        "uk": "Він сказав, що приїде наступного дня.",
+        "en": "He said he would arrive the next day.",
+        "acceptableVariants": [
+          "He said he would arrive the next day."
+        ],
+        "hintUk": "tomorrow у прямій мові стає the next day у непрямій, якщо переказ відбувається пізніше/в інший день.",
+        "commonMistakeUk": "He said he would arrive tomorrow. — якщо переказ відбувається не того самого дня, що й оригінальна заява, tomorrow потрібно замінити на the next day/the following day."
+      },
+      {
+        "uk": "Вона сказала, що зустрінеться зі мною там, а не тут.",
+        "en": "She said she would meet me there, not here.",
+        "acceptableVariants": [
+          "She said she would meet me there, not here."
+        ],
+        "hintUk": "here у прямій мові стає there у непрямій, якщо переказуємо не з того самого місця.",
+        "commonMistakeUk": "She said she would meet me here, not there. — якщо переказ відбувається в іншому місці, ніж оригінальна розмова, here з прямої мови має стати there."
+      }
+    ],
+    "dictation": [
+      {
+        "en": "She admitted having forgotten the meeting.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He denied having broken the window.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "They persuaded her to apply for the scholarship.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "He warned her not to be late.",
+        "difficulty": "easy"
+      },
+      {
+        "en": "He accused her of cheating.",
+        "difficulty": "medium"
+      },
+      {
+        "en": "Backshift isn't necessary when the fact is still true.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "She said water boils at 100 degrees Celsius.",
+        "difficulty": "hard"
+      },
+      {
+        "en": "He said he would arrive the next day.",
+        "difficulty": "medium"
+      }
+    ],
+    "writingPrompt": {
+      "promptUk": "Перекажи коротку розмову чи суперечку між двома людьми (хто що визнав, заперечив, пообіцяв чи порадив) (4-6 речень), використовуючи щонайменше три конструкції з цього уроку (admit/deny + -ing, persuade/warn/remind + to-infinitive, accuse of + -ing).",
+      "promptEn": "Report a short conversation or disagreement between two people (who admitted, denied, promised or advised what) (4-6 sentences), using at least three structures from this lesson (admit/deny + -ing, persuade/warn/remind + to-infinitive, accuse of + -ing).",
+      "minWords": 60,
+      "exampleAnswerEn": "My sister admitted having eaten the last piece of cake, even though she'd denied it all morning. My mum accused her of hiding the plate, which made everyone laugh. In the end, my dad persuaded her to bake a new one for the weekend, and he reminded her to buy extra flour this time."
+    }
   }
 ]

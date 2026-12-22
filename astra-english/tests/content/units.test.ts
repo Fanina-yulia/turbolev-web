@@ -62,9 +62,9 @@ describe("units content", () => {
     }
   });
 
-  it("has at least 10 full C1 units with 12 sentenceConstructor / 8 dictation items (Q7-Q8 done, Q9 adds the rest)", () => {
+  it("has all 15 full C1 units with 12 sentenceConstructor / 8 dictation items (Q7-Q9 done)", () => {
     const c1 = units.filter((u) => u.level === "C1");
-    expect(c1.length, "C1 units").toBeGreaterThanOrEqual(10);
+    expect(c1.length, "C1 units").toBe(15);
     for (const u of c1) {
       expect(u.status, `${u.id} status`).toBe("full");
       expect(u.sentenceConstructor?.length, `${u.id} sentenceConstructor`).toBe(12);
