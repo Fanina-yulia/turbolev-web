@@ -9,23 +9,52 @@
     "audioScript": {
       "kind": "dialogue",
       "speakers": [
-        { "id": "barista", "nameUk": "Бариста" },
-        { "id": "customer", "nameUk": "Клієнтка" }
+        {
+          "id": "barista",
+          "nameUk": "Бариста"
+        },
+        {
+          "id": "customer",
+          "nameUk": "Клієнтка"
+        }
       ],
       "lines": [
-        { "speakerId": "barista", "en": "Hi! What would you like to drink?" },
-        { "speakerId": "customer", "en": "A small coffee, please." },
-        { "speakerId": "barista", "en": "Would you like milk or sugar?" },
-        { "speakerId": "customer", "en": "Just a little milk, no sugar." },
-        { "speakerId": "barista", "en": "That's three dollars, please." },
-        { "speakerId": "customer", "en": "Here you are. Thank you!" }
+        {
+          "speakerId": "barista",
+          "en": "Hi! What would you like to drink?"
+        },
+        {
+          "speakerId": "customer",
+          "en": "A small coffee, please."
+        },
+        {
+          "speakerId": "barista",
+          "en": "Would you like milk or sugar?"
+        },
+        {
+          "speakerId": "customer",
+          "en": "Just a little milk, no sugar."
+        },
+        {
+          "speakerId": "barista",
+          "en": "That's three dollars, please."
+        },
+        {
+          "speakerId": "customer",
+          "en": "Here you are. Thank you!"
+        }
       ]
     },
     "exercises": [
       {
         "type": "multiple-choice",
         "questionUk": "Що замовляє клієнтка?",
-        "options": ["Великий чай", "Маленьку каву", "Велику каву з цукром", "Сік"],
+        "options": [
+          "Великий чай",
+          "Маленьку каву",
+          "Велику каву з цукром",
+          "Сік"
+        ],
         "correctIndex": 1,
         "explanationUk": "Клієнтка каже: «A small coffee, please» — маленьку каву."
       },
@@ -33,8 +62,18 @@
         "type": "gap-filling",
         "textWithGaps": "A small ___, please. That's three ___, please.",
         "gaps": [
-          { "answers": ["coffee"], "hintUk": "Напій, який замовляє клієнтка." },
-          { "answers": ["dollars"], "hintUk": "Валюта, якою платять у діалозі." }
+          {
+            "answers": [
+              "coffee"
+            ],
+            "hintUk": "Напій, який замовляє клієнтка."
+          },
+          {
+            "answers": [
+              "dollars"
+            ],
+            "hintUk": "Валюта, якою платять у діалозі."
+          }
         ]
       },
       {
@@ -54,6 +93,519 @@
           "Клієнтка замовила маленьку каву",
           "Вона попросила трохи молока, без цукру",
           "Кава коштувала три долари"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la2-02",
+    "level": "A2",
+    "title": "At the market",
+    "titleUk": "На ринку",
+    "topic": "shopping for fruit at an outdoor market",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "vendor",
+          "nameUk": "Продавчиня"
+        },
+        {
+          "id": "customer",
+          "nameUk": "Покупець"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "vendor",
+          "en": "Good morning! What would you like today?"
+        },
+        {
+          "speakerId": "customer",
+          "en": "Good morning! How much are the apples?"
+        },
+        {
+          "speakerId": "vendor",
+          "en": "Two dollars for one kilo."
+        },
+        {
+          "speakerId": "customer",
+          "en": "I'll take two kilos, please."
+        },
+        {
+          "speakerId": "vendor",
+          "en": "Anything else? The bananas are very fresh."
+        },
+        {
+          "speakerId": "customer",
+          "en": "Yes, one kilo of bananas too."
+        },
+        {
+          "speakerId": "vendor",
+          "en": "That's six dollars in total."
+        },
+        {
+          "speakerId": "customer",
+          "en": "Here you are. Thank you, have a nice day!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Скільки кілограмів яблук купує покупець?",
+        "options": [
+          "Один",
+          "Два",
+          "Три",
+          "Жодного"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Покупець каже: «I'll take two kilos, please» — два кілограми."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Two ___ for one kilo. The bananas are very ___.",
+        "gaps": [
+          {
+            "answers": [
+              "dollars"
+            ],
+            "hintUk": "Валюта, якою платять за яблука."
+          },
+          {
+            "answers": [
+              "fresh"
+            ],
+            "hintUk": "Так продавчиня хвалить банани."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "That's six dollars in total."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Покупець купує лише яблука.",
+        "answer": false,
+        "explanationUk": "Він купує і яблука, і банани."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи своїми словами розмову на ринку.",
+        "keyPointsUk": [
+          "Покупець запитав ціну яблук",
+          "Він купив два кілограми яблук і один кілограм бананів",
+          "Загальна сума — шість доларів"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la2-03",
+    "level": "A2",
+    "title": "Weekend plans",
+    "titleUk": "Плани на вихідні",
+    "topic": "making plans with a friend for the weekend",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "olena",
+          "nameUk": "Олена"
+        },
+        {
+          "id": "dmytro",
+          "nameUk": "Дмитро"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "olena",
+          "en": "What are you going to do this weekend?"
+        },
+        {
+          "speakerId": "dmytro",
+          "en": "I'm going to watch a new movie at the cinema. Do you want to come?"
+        },
+        {
+          "speakerId": "olena",
+          "en": "Sure! What time does it start?"
+        },
+        {
+          "speakerId": "dmytro",
+          "en": "It starts at six o'clock on Saturday."
+        },
+        {
+          "speakerId": "olena",
+          "en": "Great, let's meet at the cinema at half past five."
+        },
+        {
+          "speakerId": "dmytro",
+          "en": "Perfect. After the movie, we can get some pizza."
+        },
+        {
+          "speakerId": "olena",
+          "en": "I love that idea!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що Дмитро планує робити у суботу?",
+        "options": [
+          "Піти на роботу",
+          "Дивитися фільм у кінотеатрі",
+          "Готувати піцу вдома",
+          "Їхати на море"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Дмитро каже: «I'm going to watch a new movie at the cinema»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "It starts at six o'clock on ___. After the movie, we can get some ___.",
+        "gaps": [
+          {
+            "answers": [
+              "Saturday"
+            ],
+            "hintUk": "День тижня, коли починається фільм."
+          },
+          {
+            "answers": [
+              "pizza"
+            ],
+            "hintUk": "Що вони з'їдять після кіно."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "Let's meet at the cinema at half past five."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Фільм починається о сьомій годині.",
+        "answer": false,
+        "explanationUk": "Фільм починається о шостій (six o'clock), не о сьомій."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, що Олена і Дмитро вирішили робити на вихідних.",
+        "keyPointsUk": [
+          "Вони підуть у кінотеатр у суботу",
+          "Фільм починається о шостій",
+          "Зустрінуться о пів на шосту",
+          "Після фільму з'їдять піцу"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la2-04",
+    "level": "A2",
+    "title": "Finding the way",
+    "titleUk": "Як знайти дорогу",
+    "topic": "asking for and giving simple directions",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "tourist",
+          "nameUk": "Турист"
+        },
+        {
+          "id": "local",
+          "nameUk": "Місцевий мешканець"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "tourist",
+          "en": "Excuse me, how do I get to the train station?"
+        },
+        {
+          "speakerId": "local",
+          "en": "Go straight ahead and turn left at the bank."
+        },
+        {
+          "speakerId": "tourist",
+          "en": "Turn left at the bank, okay. Is it far?"
+        },
+        {
+          "speakerId": "local",
+          "en": "No, it's only five minutes on foot."
+        },
+        {
+          "speakerId": "tourist",
+          "en": "Thank you very much!"
+        },
+        {
+          "speakerId": "local",
+          "en": "You're welcome. Have a safe trip!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Де турист має повернути ліворуч?",
+        "options": [
+          "Біля банку",
+          "Біля кав'ярні",
+          "Біля школи",
+          "Біля парку"
+        ],
+        "correctIndex": 0,
+        "explanationUk": "Місцевий мешканець каже: «turn left at the bank»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Go straight ahead and turn left at the ___. It's only five minutes on ___.",
+        "gaps": [
+          {
+            "answers": [
+              "bank"
+            ],
+            "hintUk": "Будівля, де тримають гроші."
+          },
+          {
+            "answers": [
+              "foot"
+            ],
+            "hintUk": "Як туди дістатися без транспорту."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "How do I get to the train station?"
+      },
+      {
+        "type": "true-false",
+        "statementUk": "До вокзалу треба йти двадцять хвилин.",
+        "answer": false,
+        "explanationUk": "Місцевий мешканець каже, що це лише п'ять хвилин пішки."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, як пояснили туристу дорогу до вокзалу.",
+        "keyPointsUk": [
+          "Турист запитав дорогу до вокзалу",
+          "Треба йти прямо і повернути ліворуч біля банку",
+          "Дорога займає п'ять хвилин пішки"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la2-05",
+    "level": "A2",
+    "title": "Today's weather",
+    "titleUk": "Сьогоднішня погода",
+    "topic": "a short weather forecast",
+    "status": "full",
+    "audioScript": {
+      "kind": "monologue",
+      "speakers": [
+        {
+          "id": "presenter",
+          "nameUk": "Ведуча прогнозу погоди"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "presenter",
+          "en": "Good morning, everyone! Here is today's weather."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "This morning it is cold and cloudy, with a light wind from the north."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "In the afternoon, the sun will come out, and it will be warmer, about fifteen degrees."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "But be careful, because in the evening it may rain a little, so take an umbrella with you."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "Drive carefully if the roads are wet after the rain."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "Tomorrow will be sunny and warm all day, which is perfect for a walk in the park."
+        },
+        {
+          "speakerId": "presenter",
+          "en": "That is all for today. Have a wonderful day, and see you again tomorrow!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Якою буде погода завтра, за словами ведучої?",
+        "options": [
+          "Холодно і дощитиме цілий день",
+          "Сонячно і тепло цілий день",
+          "Сніжитиме",
+          "Буде дуже вітряно"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Ведуча каже: «Tomorrow will be sunny and warm all day»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "In the afternoon, the sun will come out, and it will be warmer, about fifteen ___. Take an ___ with you.",
+        "gaps": [
+          {
+            "answers": [
+              "degrees"
+            ],
+            "hintUk": "Одиниця виміру температури."
+          },
+          {
+            "answers": [
+              "umbrella"
+            ],
+            "hintUk": "Річ, яка захищає від дощу."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "This morning it is cold and cloudy, with a light wind from the north."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "Увечері точно не буде дощу.",
+        "answer": false,
+        "explanationUk": "Ведуча каже: «in the evening it may rain a little» — увечері може трохи дощити."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи прогноз погоди на сьогодні й завтра.",
+        "keyPointsUk": [
+          "Вранці холодно і хмарно, вітер з півночі",
+          "Вдень потепліє приблизно до п'ятнадцяти градусів",
+          "Увечері може йти невеликий дощ",
+          "Завтра цілий день сонячно і тепло"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "la2-06",
+    "level": "A2",
+    "title": "A visit to the doctor",
+    "titleUk": "Візит до лікаря",
+    "topic": "describing symptoms and getting simple medical advice",
+    "status": "full",
+    "audioScript": {
+      "kind": "dialogue",
+      "speakers": [
+        {
+          "id": "doctor",
+          "nameUk": "Лікар"
+        },
+        {
+          "id": "patient",
+          "nameUk": "Пацієнт"
+        }
+      ],
+      "lines": [
+        {
+          "speakerId": "doctor",
+          "en": "Hello! What's the problem today?"
+        },
+        {
+          "speakerId": "patient",
+          "en": "I have a headache and a sore throat."
+        },
+        {
+          "speakerId": "doctor",
+          "en": "Do you have a fever too?"
+        },
+        {
+          "speakerId": "patient",
+          "en": "Yes, a little. I feel very tired."
+        },
+        {
+          "speakerId": "doctor",
+          "en": "I think it's just a cold. Drink a lot of water and rest."
+        },
+        {
+          "speakerId": "patient",
+          "en": "Should I take any medicine?"
+        },
+        {
+          "speakerId": "doctor",
+          "en": "Yes, take this medicine twice a day, after meals."
+        },
+        {
+          "speakerId": "patient",
+          "en": "Thank you, doctor. I hope I feel better soon."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "questionUk": "Що турбує пацієнта?",
+        "options": [
+          "Біль у нозі",
+          "Головний біль і біль у горлі",
+          "Біль у зубі",
+          "Нежить"
+        ],
+        "correctIndex": 1,
+        "explanationUk": "Пацієнт каже: «I have a headache and a sore throat»."
+      },
+      {
+        "type": "gap-filling",
+        "textWithGaps": "Drink a lot of ___ and rest. Take this medicine twice a day, after ___.",
+        "gaps": [
+          {
+            "answers": [
+              "water"
+            ],
+            "hintUk": "Що лікар радить пити більше."
+          },
+          {
+            "answers": [
+              "meals"
+            ],
+            "hintUk": "Коли приймати ліки."
+          }
+        ]
+      },
+      {
+        "type": "dictation",
+        "en": "I have a headache and a sore throat."
+      },
+      {
+        "type": "true-false",
+        "statementUk": "У пацієнта немає температури.",
+        "answer": false,
+        "explanationUk": "Пацієнт каже: «Yes, a little» — у нього трохи підвищена температура."
+      },
+      {
+        "type": "retelling",
+        "promptUk": "Перекажи, що порадив лікар пацієнту.",
+        "keyPointsUk": [
+          "У пацієнта болить голова і горло, трохи підвищена температура",
+          "Лікар каже, що це застуда",
+          "Треба пити багато води й відпочивати",
+          "Приймати ліки двічі на день після їжі"
         ]
       }
     ]

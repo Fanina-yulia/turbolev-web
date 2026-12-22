@@ -6,64 +6,89 @@ import {
 } from "@/lib/curriculum-listening";
 
 /**
- * Listening Academy schema guardrails (Q12 of "Черга автоматизації").
+ * Listening Academy schema guardrails (Q12-Q13 of "Черга автоматизації").
  *
- * Q12 is a prep step only: a Zod schema for the new listening track plus one
- * example A2 unit as a format reference. Content for all levels is Q13-Q15,
- * the player UI is Q16, real TTS audio is Q17. These tests only confirm the
- * schema and the one example unit parse correctly and shape the 5 required
- * exercise types.
+ * Q12 added a prep-only schema plus one example A2 unit (la2-01) as a format
+ * reference. Q13 added 5 more full A2 units (la2-02..la2-06) per that schema,
+ * so there are now 6 full A2 listening units in total. Content for B1/B2/C1
+ * is Q14-Q15, the player UI is Q16, real TTS audio is Q17.
  */
-describe("listening academy schema (Q12)", () => {
+describe("listening academy schema (Q12-Q13)", () => {
   it("parses listening-units.json without throwing, and finds the example unit", () => {
     const units = getListeningUnits();
     expect(units.length).toBeGreaterThanOrEqual(1);
     expect(units.some((u) => u.id === "la2-01")).toBe(true);
   });
 
-  it("example unit la2-01 is A2, status full, with a cafe-ordering topic", () => {
-    const unit = getListeningUnit("la2-01");
-    expect(unit.level).toBe("A2");
-    expect(unit.status).toBe("full");
-    expect(unit.topic.length).toBeGreaterThan(0);
-  });
-
-  it("dialogue has 4-6 lines, each referencing a declared speaker", () => {
-    const unit = getListeningUnit("la2-01");
-    expect(unit.audioScript.kind).toBe("dialogue");
-    expect(unit.audioScript.lines.length).toBeGreaterThanOrEqual(4);
-    expect(unit.audioScript.lines.length).toBeLessThanOrEqual(6);
-    const speakerIds = new Set(unit.audioScript.speakers.map((s) => s.id));
-    for (const line of unit.audioScript.lines) {
-      expect(speakerIds.has(line.speakerId), `unknown speakerId ${line.speakerId}`).toBe(true);
+  it("has exactly 6 full A2 listening units (la2-01 example + la2-02..la2-06 from Q13)", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    expect(a2).toHaveLength(6);
+    const ids = a2.map((u) => u.id).sort();
+    expect(ids).toEqual(["la2-01", "la2-02", "la2-03", "la2-04", "la2-05", "la2-06"]);
+    for (const u of a2) {
+      expect(u.status, `${u.id} status`).toBe("full");
+      expect(u.topic.length, `${u.id} topic`).toBeGreaterThan(0);
     }
   });
 
-  it("has exactly one exercise of each of the 5 required types", () => {
-    const unit = getListeningUnit("la2-01");
-    const types = unit.exercises.map((e) => e.type).sort();
-    expect(types).toEqual(["dictation", "gap-filling", "multiple-choice", "retelling", "true-false"]);
-  });
-
-  it("multiple-choice correctIndex points at a real option", () => {
-    const unit = getListeningUnit("la2-01");
-    const mc = unit.exercises.find((e) => e.type === "multiple-choice");
-    expect(mc).toBeDefined();
-    if (mc?.type === "multiple-choice") {
-      expect(mc.correctIndex).toBeGreaterThanOrEqual(0);
-      expect(mc.correctIndex).toBeLessThan(mc.options.length);
+  it("every A2 dialogue has 4-10 lines (4-6 for the Q12 example, 6-10 for Q13 content), each line referencing a declared speaker", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    for (const u of a2) {
+      if (u.audioScript.kind !== "dialogue") continue;
+      expect(u.audioScript.lines.length, `${u.id} line count`).toBeGreaterThanOrEqual(4);
+      expect(u.audioScript.lines.length, `${u.id} line count`).toBeLessThanOrEqual(10);
+      const speakerIds = new Set(u.audioScript.speakers.map((s) => s.id));
+      for (const line of u.audioScript.lines) {
+        expect(speakerIds.has(line.speakerId), `${u.id}: unknown speakerId ${line.speakerId}`).toBe(true);
+      }
     }
   });
 
-  it("gap-filling has at least one gap, each with a non-empty answer", () => {
-    const unit = getListeningUnit("la2-01");
-    const gap = unit.exercises.find((e) => e.type === "gap-filling");
-    expect(gap).toBeDefined();
-    if (gap?.type === "gap-filling") {
-      expect(gap.gaps.length).toBeGreaterThan(0);
-      for (const g of gap.gaps) {
-        expect(g.answers.length).toBeGreaterThan(0);
-        expect(g.answers[0].trim().length).toBeGreaterThan(0);
+  it("every A2 monologue has roughly 80-120 words, from a single declared speaker", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    const monologues = a2.filter((u) => u.audioScript.kind === "monologue");
+    expect(monologues.length, "at least one monologue unit (Q13 asked for a dialogue/monologue mix)").toBeGreaterThan(0);
+    for (const u of monologues) {
+      expect(u.audioScript.speakers, `${u.id} speaker count`).toHaveLength(1);
+      const wordCount = u.audioScript.lines
+        .map((l) => l.en.trim().split(/\s+/).length)
+        .reduce((a, b) => a + b, 0);
+      expect(wordCount, `${u.id} word count`).toBeGreaterThanOrEqual(80);
+      expect(wordCount, `${u.id} word count`).toBeLessThanOrEqual(120);
+    }
+  });
+
+  it("every A2 unit has exactly one exercise of each of the 5 required types", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    for (const u of a2) {
+      const types = u.exercises.map((e) => e.type).sort();
+      expect(types, u.id).toEqual(["dictation", "gap-filling", "multiple-choice", "retelling", "true-false"]);
+    }
+  });
+
+  it("every A2 multiple-choice correctIndex points at a real option", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    for (const u of a2) {
+      const mc = u.exercises.find((e) => e.type === "multiple-choice");
+      expect(mc, `${u.id} has a multiple-choice exercise`).toBeDefined();
+      if (mc?.type === "multiple-choice") {
+        expect(mc.correctIndex, `${u.id} correctIndex`).toBeGreaterThanOrEqual(0);
+        expect(mc.correctIndex, `${u.id} correctIndex`).toBeLessThan(mc.options.length);
+      }
+    }
+  });
+
+  it("every A2 gap-filling exercise has at least one gap, each with a non-empty answer", () => {
+    const a2 = getListeningUnits().filter((u) => u.level === "A2");
+    for (const u of a2) {
+      const gap = u.exercises.find((e) => e.type === "gap-filling");
+      expect(gap, `${u.id} has a gap-filling exercise`).toBeDefined();
+      if (gap?.type === "gap-filling") {
+        expect(gap.gaps.length, `${u.id} gap count`).toBeGreaterThan(0);
+        for (const g of gap.gaps) {
+          expect(g.answers.length, `${u.id} gap answers`).toBeGreaterThan(0);
+          expect(g.answers[0].trim().length, `${u.id} gap answer text`).toBeGreaterThan(0);
+        }
       }
     }
   });
