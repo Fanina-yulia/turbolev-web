@@ -5,6 +5,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 const NAV = [
   { href: "/", label: "Урок", icon: "🎙️" },
   { href: "/plan", label: "План", icon: "🗺️" },
+  { href: "/listening", label: "Аудіювання", icon: "🎧" },
   { href: "/vocabulary", label: "Словник", icon: "📒" },
   { href: "/mistakes", label: "Помилки", icon: "✏️" },
   { href: "/progress", label: "Прогрес", icon: "📈" },

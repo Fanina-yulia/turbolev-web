@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getUnit, getUnits, nextUnit } from "@/lib/curriculum";
+import { getListeningUnits } from "@/lib/curriculum-listening";
 
 /**
  * Progression guardrails (Q10): with all 60 units (15 A2 + 15 B1 + 15 B2 + 15 C1)
@@ -74,6 +75,33 @@ describe("curriculum progression", () => {
   it("getUnit resolves every id returned by getUnits()", () => {
     for (const u of units) {
       expect(getUnit(u.id).id).toBe(u.id);
+    }
+  });
+});
+
+/**
+ * Q18 guardrail: Listening Academy is an additional, parallel track and must
+ * never leak into the main conversational progression (getUnits/nextUnit) or
+ * vice versa — the two id namespaces (a2-/b1-/b2-/c1- vs l*-) must stay
+ * disjoint, and nextUnit's walk must still visit exactly the 60 conversational
+ * units even though 21 listening units now also exist in the project.
+ */
+describe("Listening Academy stays a separate track (Q18)", () => {
+  it("conversational and listening unit ids never collide", () => {
+    const conversationalIds = new Set(getUnits().map((u) => u.id));
+    const listeningIds = getListeningUnits().map((u) => u.id);
+    expect(listeningIds.length).toBeGreaterThan(0);
+    for (const id of listeningIds) {
+      expect(conversationalIds.has(id), `listening id ${id} must not shadow a conversational unit`).toBe(false);
+    }
+  });
+
+  it("nextUnit() never returns a listening unit id", () => {
+    const listeningIds = new Set(getListeningUnits().map((u) => u.id));
+    let current = nextUnit(null);
+    while (current) {
+      expect(listeningIds.has(current.id)).toBe(false);
+      current = nextUnit(current.id);
     }
   });
 });

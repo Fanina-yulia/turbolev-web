@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { api } from "@/lib/client";
 
 type PlanUnit = {
@@ -48,6 +49,23 @@ export default function PlanPage() {
         Пройдені теми позначені галочкою, поточна — підсвічена, наступні відкриються
         після 70%+ за урок.
       </p>
+      <Link
+        href="/listening"
+        className="card flex items-center gap-3 p-3"
+        style={{ borderColor: "var(--accent)" }}
+      >
+        <div className="text-xl">🎧</div>
+        <div className="flex-1">
+          <div className="font-semibold">Аудіювання</div>
+          <div className="text-xs" style={{ color: "var(--ink-soft)" }}>
+            Окремий трек: діалоги й монологи з вправами, у будь-якому порядку —
+            не пов&apos;язаний з прогресом нижче
+          </div>
+        </div>
+        <div className="text-sm" style={{ color: "var(--accent)" }}>
+          Перейти →
+        </div>
+      </Link>
       {[...groups.entries()].map(([level, levelUnits]) => (
         <section key={level} className="flex flex-col gap-2">
           <h2 className="text-sm font-semibold" style={{ color: "var(--ink-soft)" }}>
